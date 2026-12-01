@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-01",
+  "status": "PASS_CPU_ONLY",
+  "input_pairs": 100,
+  "target_texts": 10,
+  "initial_states": 500,
+  "planned_branches": 500,
+  "expected_score_slots": 2440,
+  "actual_model_files_sha256_checked": 47,
+  "raw_draws": 100,
+  "actual_gpu_jobs": 0,
+  "actual_asr_calls": 0,
+  "new_gpu_hours": 0,
+  "input_seal_sha256": "1da1db6b00ba2f9dff88c2b2b040b249c73f002b269d80669702433f57fa716a",
+  "prepare_wall_seconds": 80.5,
+  "prepare_cpu_user_seconds": 38.49,
+  "prepare_cpu_system_seconds": 6.86,
+  "verify_stdout": "CPU seal/model-cache verification passed; no GPU release implied",
+  "hardware_probe": "nvidia-smi only; four local cards observed, logical cuda:4..7 unavailable on this host; eight-GPU execution not tested",
+  "test_counts": {
+    "analysis": 15,
+    "core": 14,
+    "selector": 5,
+    "launcher": 14,
+    "engine": 29
+  },
+  "test_result": "all passed; component suites and final targeted reruns, without real models or CUDA",
+  "independent_review": "No unresolved material findings; two runtime unknown-handling issues fixed and independently reproduced",
+  "scope": "Incumbent preparation rehearsal only; no calibration selection or formal experimental result",
+  "historical_budget_unchanged": {
+    "spent_gpu_hours": 28.51,
+    "cap_gpu_hours": 30,
+    "remaining_gpu_hours": 1.49
+  }
+}

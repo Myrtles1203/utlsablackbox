@@ -1,0 +1,6 @@
+{
+  "base": "/ABSOLUTE/PATH/TO/whisper-base",
+  "small": "/ABSOLUTE/PATH/TO/whisper-small",
+  "medium": "/ABSOLUTE/PATH/TO/whisper-medium",
+  "large-v3": "/ABSOLUTE/PATH/TO/whisper-large-v3"
+}
