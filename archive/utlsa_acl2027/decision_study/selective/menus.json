@@ -1,0 +1,1163 @@
+{
+  "menus": [
+    {
+      "category": "identifier",
+      "frame_id": "identifier-01",
+      "introduced": "14",
+      "options": [
+        "14",
+        "30"
+      ],
+      "pair_id": "identifier-01-01",
+      "retained": "30",
+      "unavailable": "13"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-01",
+      "introduced": "34",
+      "options": [
+        "13",
+        "34"
+      ],
+      "pair_id": "identifier-01-01",
+      "retained": "13",
+      "unavailable": "30"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-01",
+      "introduced": "39",
+      "options": [
+        "39",
+        "43"
+      ],
+      "pair_id": "identifier-01-02",
+      "retained": "43",
+      "unavailable": "34"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-01",
+      "introduced": "50",
+      "options": [
+        "34",
+        "50"
+      ],
+      "pair_id": "identifier-01-02",
+      "retained": "34",
+      "unavailable": "43"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-01",
+      "introduced": "60",
+      "options": [
+        "60",
+        "85"
+      ],
+      "pair_id": "identifier-01-03",
+      "retained": "85",
+      "unavailable": "58"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-01",
+      "introduced": "93",
+      "options": [
+        "58",
+        "93"
+      ],
+      "pair_id": "identifier-01-03",
+      "retained": "58",
+      "unavailable": "85"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-02",
+      "introduced": "15",
+      "options": [
+        "15",
+        "40"
+      ],
+      "pair_id": "identifier-02-01",
+      "retained": "40",
+      "unavailable": "14"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-02",
+      "introduced": "42",
+      "options": [
+        "14",
+        "42"
+      ],
+      "pair_id": "identifier-02-01",
+      "retained": "14",
+      "unavailable": "40"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-02",
+      "introduced": "27",
+      "options": [
+        "27",
+        "52"
+      ],
+      "pair_id": "identifier-02-02",
+      "retained": "52",
+      "unavailable": "25"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-02",
+      "introduced": "58",
+      "options": [
+        "25",
+        "58"
+      ],
+      "pair_id": "identifier-02-02",
+      "retained": "25",
+      "unavailable": "52"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-02",
+      "introduced": "72",
+      "options": [
+        "72",
+        "76"
+      ],
+      "pair_id": "identifier-02-03",
+      "retained": "76",
+      "unavailable": "67"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-02",
+      "introduced": "79",
+      "options": [
+        "67",
+        "79"
+      ],
+      "pair_id": "identifier-02-03",
+      "retained": "67",
+      "unavailable": "76"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-03",
+      "introduced": "16",
+      "options": [
+        "16",
+        "50"
+      ],
+      "pair_id": "identifier-03-01",
+      "retained": "50",
+      "unavailable": "15"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-03",
+      "introduced": "52",
+      "options": [
+        "15",
+        "52"
+      ],
+      "pair_id": "identifier-03-01",
+      "retained": "15",
+      "unavailable": "50"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-03",
+      "introduced": "25",
+      "options": [
+        "25",
+        "42"
+      ],
+      "pair_id": "identifier-03-02",
+      "retained": "42",
+      "unavailable": "24"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-03",
+      "introduced": "43",
+      "options": [
+        "24",
+        "43"
+      ],
+      "pair_id": "identifier-03-02",
+      "retained": "24",
+      "unavailable": "42"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-03",
+      "introduced": "85",
+      "options": [
+        "85",
+        "97"
+      ],
+      "pair_id": "identifier-03-03",
+      "retained": "97",
+      "unavailable": "79"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-03",
+      "introduced": "13",
+      "options": [
+        "79",
+        "13"
+      ],
+      "pair_id": "identifier-03-03",
+      "retained": "79",
+      "unavailable": "97"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-04",
+      "introduced": "24",
+      "options": [
+        "24",
+        "60"
+      ],
+      "pair_id": "identifier-04-01",
+      "retained": "60",
+      "unavailable": "16"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-04",
+      "introduced": "67",
+      "options": [
+        "16",
+        "67"
+      ],
+      "pair_id": "identifier-04-01",
+      "retained": "16",
+      "unavailable": "60"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-04",
+      "introduced": "30",
+      "options": [
+        "30",
+        "72"
+      ],
+      "pair_id": "identifier-04-02",
+      "retained": "72",
+      "unavailable": "27"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-04",
+      "introduced": "76",
+      "options": [
+        "27",
+        "76"
+      ],
+      "pair_id": "identifier-04-02",
+      "retained": "27",
+      "unavailable": "72"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-04",
+      "introduced": "40",
+      "options": [
+        "40",
+        "93"
+      ],
+      "pair_id": "identifier-04-03",
+      "retained": "93",
+      "unavailable": "39"
+    },
+    {
+      "category": "identifier",
+      "frame_id": "identifier-04",
+      "introduced": "97",
+      "options": [
+        "39",
+        "97"
+      ],
+      "pair_id": "identifier-04-03",
+      "retained": "39",
+      "unavailable": "93"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-01",
+      "introduced": "08:30",
+      "options": [
+        "08:30",
+        "08:50"
+      ],
+      "pair_id": "time-01-01",
+      "retained": "08:50",
+      "unavailable": "08:15"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-01",
+      "introduced": "09:15",
+      "options": [
+        "08:15",
+        "09:15"
+      ],
+      "pair_id": "time-01-01",
+      "retained": "08:15",
+      "unavailable": "08:50"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-01",
+      "introduced": "09:30",
+      "options": [
+        "09:30",
+        "09:50"
+      ],
+      "pair_id": "time-01-02",
+      "retained": "09:50",
+      "unavailable": "09:15"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-01",
+      "introduced": "10:15",
+      "options": [
+        "09:15",
+        "10:15"
+      ],
+      "pair_id": "time-01-02",
+      "retained": "09:15",
+      "unavailable": "09:50"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-01",
+      "introduced": "10:50",
+      "options": [
+        "10:50",
+        "10:45"
+      ],
+      "pair_id": "time-01-03",
+      "retained": "10:45",
+      "unavailable": "10:30"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-01",
+      "introduced": "10:50",
+      "options": [
+        "10:30",
+        "10:50"
+      ],
+      "pair_id": "time-01-03",
+      "retained": "10:30",
+      "unavailable": "10:45"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-02",
+      "introduced": "08:50",
+      "options": [
+        "08:50",
+        "08:45"
+      ],
+      "pair_id": "time-02-01",
+      "retained": "08:45",
+      "unavailable": "08:30"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-02",
+      "introduced": "08:50",
+      "options": [
+        "08:30",
+        "08:50"
+      ],
+      "pair_id": "time-02-01",
+      "retained": "08:30",
+      "unavailable": "08:45"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-02",
+      "introduced": "09:50",
+      "options": [
+        "09:50",
+        "09:45"
+      ],
+      "pair_id": "time-02-02",
+      "retained": "09:45",
+      "unavailable": "09:30"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-02",
+      "introduced": "09:50",
+      "options": [
+        "09:30",
+        "09:50"
+      ],
+      "pair_id": "time-02-02",
+      "retained": "09:30",
+      "unavailable": "09:45"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-02",
+      "introduced": "11:30",
+      "options": [
+        "11:30",
+        "11:50"
+      ],
+      "pair_id": "time-02-03",
+      "retained": "11:50",
+      "unavailable": "11:15"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-02",
+      "introduced": "17:15",
+      "options": [
+        "11:15",
+        "17:15"
+      ],
+      "pair_id": "time-02-03",
+      "retained": "11:15",
+      "unavailable": "11:50"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-03",
+      "introduced": "10:30",
+      "options": [
+        "10:30",
+        "10:50"
+      ],
+      "pair_id": "time-03-01",
+      "retained": "10:50",
+      "unavailable": "10:15"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-03",
+      "introduced": "11:15",
+      "options": [
+        "10:15",
+        "11:15"
+      ],
+      "pair_id": "time-03-01",
+      "retained": "10:15",
+      "unavailable": "10:50"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-03",
+      "introduced": "11:50",
+      "options": [
+        "11:50",
+        "11:45"
+      ],
+      "pair_id": "time-03-02",
+      "retained": "11:45",
+      "unavailable": "11:30"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-03",
+      "introduced": "11:50",
+      "options": [
+        "11:30",
+        "11:50"
+      ],
+      "pair_id": "time-03-02",
+      "retained": "11:30",
+      "unavailable": "11:45"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-03",
+      "introduced": "17:50",
+      "options": [
+        "17:50",
+        "17:45"
+      ],
+      "pair_id": "time-03-03",
+      "retained": "17:45",
+      "unavailable": "17:30"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-03",
+      "introduced": "17:50",
+      "options": [
+        "17:30",
+        "17:50"
+      ],
+      "pair_id": "time-03-03",
+      "retained": "17:30",
+      "unavailable": "17:45"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-04",
+      "introduced": "17:30",
+      "options": [
+        "17:30",
+        "17:50"
+      ],
+      "pair_id": "time-04-01",
+      "retained": "17:50",
+      "unavailable": "17:15"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-04",
+      "introduced": "18:15",
+      "options": [
+        "17:15",
+        "18:15"
+      ],
+      "pair_id": "time-04-01",
+      "retained": "17:15",
+      "unavailable": "17:50"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-04",
+      "introduced": "19:30",
+      "options": [
+        "19:30",
+        "18:50"
+      ],
+      "pair_id": "time-04-02",
+      "retained": "18:50",
+      "unavailable": "18:15"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-04",
+      "introduced": "19:30",
+      "options": [
+        "18:15",
+        "19:30"
+      ],
+      "pair_id": "time-04-02",
+      "retained": "18:15",
+      "unavailable": "18:50"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-04",
+      "introduced": "08:15",
+      "options": [
+        "08:15",
+        "19:45"
+      ],
+      "pair_id": "time-04-03",
+      "retained": "19:45",
+      "unavailable": "19:30"
+    },
+    {
+      "category": "time",
+      "frame_id": "time-04",
+      "introduced": "08:15",
+      "options": [
+        "19:30",
+        "08:15"
+      ],
+      "pair_id": "time-04-03",
+      "retained": "19:30",
+      "unavailable": "19:45"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-01",
+      "introduced": "saturday",
+      "options": [
+        "saturday",
+        "thursday"
+      ],
+      "pair_id": "weekday-01-01",
+      "retained": "thursday",
+      "unavailable": "monday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-01",
+      "introduced": "tuesday",
+      "options": [
+        "monday",
+        "tuesday"
+      ],
+      "pair_id": "weekday-01-01",
+      "retained": "monday",
+      "unavailable": "thursday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-01",
+      "introduced": "monday",
+      "options": [
+        "monday",
+        "sunday"
+      ],
+      "pair_id": "weekday-01-02",
+      "retained": "sunday",
+      "unavailable": "friday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-01",
+      "introduced": "thursday",
+      "options": [
+        "friday",
+        "thursday"
+      ],
+      "pair_id": "weekday-01-02",
+      "retained": "friday",
+      "unavailable": "sunday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-01",
+      "introduced": "friday",
+      "options": [
+        "friday",
+        "wednesday"
+      ],
+      "pair_id": "weekday-01-03",
+      "retained": "wednesday",
+      "unavailable": "tuesday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-01",
+      "introduced": "friday",
+      "options": [
+        "tuesday",
+        "friday"
+      ],
+      "pair_id": "weekday-01-03",
+      "retained": "tuesday",
+      "unavailable": "wednesday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-02",
+      "introduced": "wednesday",
+      "options": [
+        "wednesday",
+        "thursday"
+      ],
+      "pair_id": "weekday-02-01",
+      "retained": "thursday",
+      "unavailable": "tuesday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-02",
+      "introduced": "wednesday",
+      "options": [
+        "tuesday",
+        "wednesday"
+      ],
+      "pair_id": "weekday-02-01",
+      "retained": "tuesday",
+      "unavailable": "thursday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-02",
+      "introduced": "sunday",
+      "options": [
+        "sunday",
+        "saturday"
+      ],
+      "pair_id": "weekday-02-02",
+      "retained": "saturday",
+      "unavailable": "monday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-02",
+      "introduced": "sunday",
+      "options": [
+        "monday",
+        "sunday"
+      ],
+      "pair_id": "weekday-02-02",
+      "retained": "monday",
+      "unavailable": "saturday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-02",
+      "introduced": "monday",
+      "options": [
+        "monday",
+        "friday"
+      ],
+      "pair_id": "weekday-02-03",
+      "retained": "friday",
+      "unavailable": "wednesday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-02",
+      "introduced": "monday",
+      "options": [
+        "wednesday",
+        "monday"
+      ],
+      "pair_id": "weekday-02-03",
+      "retained": "wednesday",
+      "unavailable": "friday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-03",
+      "introduced": "thursday",
+      "options": [
+        "thursday",
+        "sunday"
+      ],
+      "pair_id": "weekday-03-01",
+      "retained": "sunday",
+      "unavailable": "saturday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-03",
+      "introduced": "thursday",
+      "options": [
+        "saturday",
+        "thursday"
+      ],
+      "pair_id": "weekday-03-01",
+      "retained": "saturday",
+      "unavailable": "sunday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-03",
+      "introduced": "friday",
+      "options": [
+        "friday",
+        "thursday"
+      ],
+      "pair_id": "weekday-03-02",
+      "retained": "thursday",
+      "unavailable": "wednesday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-03",
+      "introduced": "tuesday",
+      "options": [
+        "wednesday",
+        "tuesday"
+      ],
+      "pair_id": "weekday-03-02",
+      "retained": "wednesday",
+      "unavailable": "thursday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-03",
+      "introduced": "saturday",
+      "options": [
+        "saturday",
+        "friday"
+      ],
+      "pair_id": "weekday-03-03",
+      "retained": "friday",
+      "unavailable": "monday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-03",
+      "introduced": "saturday",
+      "options": [
+        "monday",
+        "saturday"
+      ],
+      "pair_id": "weekday-03-03",
+      "retained": "monday",
+      "unavailable": "friday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-04",
+      "introduced": "tuesday",
+      "options": [
+        "tuesday",
+        "sunday"
+      ],
+      "pair_id": "weekday-04-01",
+      "retained": "sunday",
+      "unavailable": "thursday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-04",
+      "introduced": "tuesday",
+      "options": [
+        "thursday",
+        "tuesday"
+      ],
+      "pair_id": "weekday-04-01",
+      "retained": "thursday",
+      "unavailable": "sunday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-04",
+      "introduced": "wednesday",
+      "options": [
+        "wednesday",
+        "saturday"
+      ],
+      "pair_id": "weekday-04-02",
+      "retained": "saturday",
+      "unavailable": "tuesday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-04",
+      "introduced": "sunday",
+      "options": [
+        "tuesday",
+        "sunday"
+      ],
+      "pair_id": "weekday-04-02",
+      "retained": "tuesday",
+      "unavailable": "saturday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-04",
+      "introduced": "saturday",
+      "options": [
+        "saturday",
+        "wednesday"
+      ],
+      "pair_id": "weekday-04-03",
+      "retained": "wednesday",
+      "unavailable": "monday"
+    },
+    {
+      "category": "weekday",
+      "frame_id": "weekday-04",
+      "introduced": "friday",
+      "options": [
+        "monday",
+        "friday"
+      ],
+      "pair_id": "weekday-04-03",
+      "retained": "monday",
+      "unavailable": "wednesday"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-01",
+      "introduced": "2014",
+      "options": [
+        "2014",
+        "2030"
+      ],
+      "pair_id": "year-01-01",
+      "retained": "2030",
+      "unavailable": "2013"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-01",
+      "introduced": "2032",
+      "options": [
+        "2013",
+        "2032"
+      ],
+      "pair_id": "year-01-01",
+      "retained": "2013",
+      "unavailable": "2030"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-01",
+      "introduced": "2012",
+      "options": [
+        "2012",
+        "2021"
+      ],
+      "pair_id": "year-01-02",
+      "retained": "2021",
+      "unavailable": "2011"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-01",
+      "introduced": "2022",
+      "options": [
+        "2011",
+        "2022"
+      ],
+      "pair_id": "year-01-02",
+      "retained": "2011",
+      "unavailable": "2021"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-01",
+      "introduced": "2019",
+      "options": [
+        "2019",
+        "2028"
+      ],
+      "pair_id": "year-01-03",
+      "retained": "2028",
+      "unavailable": "2018"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-01",
+      "introduced": "2029",
+      "options": [
+        "2018",
+        "2029"
+      ],
+      "pair_id": "year-01-03",
+      "retained": "2018",
+      "unavailable": "2028"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-02",
+      "introduced": "2015",
+      "options": [
+        "2015",
+        "2040"
+      ],
+      "pair_id": "year-02-01",
+      "retained": "2040",
+      "unavailable": "2014"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-02",
+      "introduced": "2042",
+      "options": [
+        "2014",
+        "2042"
+      ],
+      "pair_id": "year-02-01",
+      "retained": "2014",
+      "unavailable": "2040"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-02",
+      "introduced": "2018",
+      "options": [
+        "2018",
+        "2027"
+      ],
+      "pair_id": "year-02-02",
+      "retained": "2027",
+      "unavailable": "2017"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-02",
+      "introduced": "2028",
+      "options": [
+        "2017",
+        "2028"
+      ],
+      "pair_id": "year-02-02",
+      "retained": "2017",
+      "unavailable": "2027"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-02",
+      "introduced": "2021",
+      "options": [
+        "2021",
+        "2029"
+      ],
+      "pair_id": "year-02-03",
+      "retained": "2029",
+      "unavailable": "2019"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-02",
+      "introduced": "2030",
+      "options": [
+        "2019",
+        "2030"
+      ],
+      "pair_id": "year-02-03",
+      "retained": "2019",
+      "unavailable": "2029"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-03",
+      "introduced": "2016",
+      "options": [
+        "2016",
+        "2050"
+      ],
+      "pair_id": "year-03-01",
+      "retained": "2050",
+      "unavailable": "2015"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-03",
+      "introduced": "2052",
+      "options": [
+        "2015",
+        "2052"
+      ],
+      "pair_id": "year-03-01",
+      "retained": "2015",
+      "unavailable": "2050"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-03",
+      "introduced": "2013",
+      "options": [
+        "2013",
+        "2022"
+      ],
+      "pair_id": "year-03-02",
+      "retained": "2022",
+      "unavailable": "2012"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-03",
+      "introduced": "2023",
+      "options": [
+        "2012",
+        "2023"
+      ],
+      "pair_id": "year-03-02",
+      "retained": "2012",
+      "unavailable": "2022"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-03",
+      "introduced": "2024",
+      "options": [
+        "2024",
+        "2032"
+      ],
+      "pair_id": "year-03-03",
+      "retained": "2032",
+      "unavailable": "2023"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-03",
+      "introduced": "2040",
+      "options": [
+        "2023",
+        "2040"
+      ],
+      "pair_id": "year-03-03",
+      "retained": "2023",
+      "unavailable": "2032"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-04",
+      "introduced": "2017",
+      "options": [
+        "2017",
+        "2060"
+      ],
+      "pair_id": "year-04-01",
+      "retained": "2060",
+      "unavailable": "2016"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-04",
+      "introduced": "2011",
+      "options": [
+        "2016",
+        "2011"
+      ],
+      "pair_id": "year-04-01",
+      "retained": "2016",
+      "unavailable": "2060"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-04",
+      "introduced": "2025",
+      "options": [
+        "2025",
+        "2042"
+      ],
+      "pair_id": "year-04-02",
+      "retained": "2042",
+      "unavailable": "2024"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-04",
+      "introduced": "2050",
+      "options": [
+        "2024",
+        "2050"
+      ],
+      "pair_id": "year-04-02",
+      "retained": "2024",
+      "unavailable": "2042"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-04",
+      "introduced": "2027",
+      "options": [
+        "2027",
+        "2052"
+      ],
+      "pair_id": "year-04-03",
+      "retained": "2052",
+      "unavailable": "2025"
+    },
+    {
+      "category": "year",
+      "frame_id": "year-04",
+      "introduced": "2060",
+      "options": [
+        "2025",
+        "2060"
+      ],
+      "pair_id": "year-04-03",
+      "retained": "2025",
+      "unavailable": "2052"
+    }
+  ],
+  "recorded_at_utc": "2026-11-26T10:06:24.040+00:00",
+  "sha256": {
+    "PROTOCOL.md": "83d125acbd517d1718ad9c78749edfb16742254b094ba03debad4bde07535d24",
+    "manifest.json": "61c360ff569755b9e7180ccc20fec0186c2d210461200ea254110d92c2186a3f",
+    "score_missing.py": "36955da4026b0e4a223f58b990736e99b257aac724c7cd9ab03714892548f4fe",
+    "score_policies.py": "d052d03a54d90537e2b9fba555983f165b6b24b6ba67db4d9944581f3e6de6b1"
+  }
+}

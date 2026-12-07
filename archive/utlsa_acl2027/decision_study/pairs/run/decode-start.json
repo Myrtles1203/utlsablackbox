@@ -1,0 +1,20 @@
+{
+  "decode_started_utc": "2026-11-26T10:14:29.577+00:00",
+  "predecode_sha256": "6e3d9f6ebca1a55b6962467ba8440afad2027f5c8c4eca75aa52df91853fb8d7",
+  "converted_sha256": {
+    "whisper-base": {
+      "config.json": "56a6d8110d311f19c8f0471e562832c7527f146b567275bfca59fcf7c184da9a",
+      "model.bin": "ad4935f6cd6a222d62b525074d0cd9991ebd76adae5263b2fc26ef8c2f82535f",
+      "preprocessor_config.json": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+      "tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+      "vocabulary.json": "5ad28279db5e546349708b9a74736e2c018737ac5a600f1048f1f26c99b85b47"
+    },
+    "whisper-small": {
+      "config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+      "model.bin": "ca732cb1379efc49417d028465f543d83a39de2c61f3027678de103dc404ce73",
+      "preprocessor_config.json": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+      "tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+      "vocabulary.json": "5ad28279db5e546349708b9a74736e2c018737ac5a600f1048f1f26c99b85b47"
+    }
+  }
+}

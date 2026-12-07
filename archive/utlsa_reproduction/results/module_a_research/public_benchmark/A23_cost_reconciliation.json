@@ -1,0 +1,292 @@
+{
+  "utc": "2026-11-28T17:10:14.787548+00:00",
+  "scope": "A23new user task equal time anchoredUTLSA2000:original6anchors4extensions6RGEscore12suppscore",
+  "unique_gpu_jobs": 30,
+  "conservative_gpu_hours": 10.36,
+  "max_job_seconds": 36840.46175393299,
+  "measured_gpu_hours": 10.23346159831472,
+  "cpu_user_seconds": 15622.401354,
+  "cpu_system_seconds": 225.553528,
+  "cpu_scope": "GPU-associated guard+worker CPU only; CPU preparation/review/wait observers separately logged not doubleadded",
+  "rows": [
+    {
+      "stage": "A23-public-time2000-anchor-01",
+      "gpu_hours": 0.42,
+      "measured_conservative_process_seconds": 1497.6096007300075,
+      "raw": "public_benchmark/time_matched_2000/stages/anchor-draft-v3/jobs/anchor-public-dev-01-001/{external_time,internal_cost}.json",
+      "basis": "closedGPUjob inclloadrestorecomputeIOprotectionstop;2000notcomplete;maxinternalexternalonce",
+      "cpu_user_seconds": 425.398115,
+      "cpu_system_seconds": 5.309455
+    },
+    {
+      "stage": "A23-public-time2000-anchor-02",
+      "gpu_hours": 0.42,
+      "measured_conservative_process_seconds": 1497.851837891998,
+      "raw": "public_benchmark/time_matched_2000/stages/anchor-draft-v3/jobs/anchor-public-dev-02-001/{external_time,internal_cost}.json",
+      "basis": "closedGPUjob inclloadrestorecomputeIOprotectionstop;2000notcomplete;maxinternalexternalonce",
+      "cpu_user_seconds": 423.639951,
+      "cpu_system_seconds": 5.999506
+    },
+    {
+      "stage": "A23-public-time2000-anchor-03",
+      "gpu_hours": 0.42,
+      "measured_conservative_process_seconds": 1498.0191095820046,
+      "raw": "public_benchmark/time_matched_2000/stages/anchor-draft-v3/jobs/anchor-public-dev-03-001/{external_time,internal_cost}.json",
+      "basis": "closedGPUjob inclloadrestorecomputeIOprotectionstop;2000notcomplete;maxinternalexternalonce",
+      "cpu_user_seconds": 378.00541,
+      "cpu_system_seconds": 6.5062690000000005
+    },
+    {
+      "stage": "A23-public-time2000-anchor-04",
+      "gpu_hours": 0.42,
+      "measured_conservative_process_seconds": 1497.7726760950027,
+      "raw": "public_benchmark/time_matched_2000/stages/anchor-draft-v3/jobs/anchor-public-dev-04-001/{external_time,internal_cost}.json",
+      "basis": "closedGPUjob inclloadrestorecomputeIOprotectionstop;2000notcomplete;maxinternalexternalonce",
+      "cpu_user_seconds": 354.89671,
+      "cpu_system_seconds": 5.810461000000001
+    },
+    {
+      "stage": "A23-public-time2000-anchor-05",
+      "gpu_hours": 0.33,
+      "measured_conservative_process_seconds": 1175.5607216239878,
+      "raw": "public_benchmark/time_matched_2000/stages/anchor-draft-v3/jobs/anchor-public-dev-05-001/{external_time,internal_cost}.json",
+      "basis": "Closed anchor complete2000; all loadrestorecomputesave and externalcleanup; max clocks once",
+      "cpu_user_seconds": 563.7530150000001,
+      "cpu_system_seconds": 5.115085
+    },
+    {
+      "stage": "A23-public-time2000-anchor-06",
+      "gpu_hours": 0.31,
+      "measured_conservative_process_seconds": 1110.3445253719983,
+      "raw": "public_benchmark/time_matched_2000/stages/anchor-draft-v3/jobs/anchor-public-dev-06-001/{external_time,internal_cost}.json",
+      "basis": "Closed anchor complete2000; all loadrestorecomputesave and externalcleanup; max clocks once",
+      "cpu_user_seconds": 584.183779,
+      "cpu_system_seconds": 4.793188
+    },
+    {
+      "stage": "A23-public-time2000-extension-01",
+      "gpu_hours": 0.07,
+      "measured_conservative_process_seconds": 233.435164909999,
+      "raw": "public_benchmark/anchor_extension/stages/extension-draft-v1/jobs/extend-public-dev-01-001/{external_time,internal_cost}.json",
+      "basis": "New extension only; full load/restore/update/save/cleanup once; old anchor costs already settled",
+      "cpu_user_seconds": 85.608718,
+      "cpu_system_seconds": 2.188526
+    },
+    {
+      "stage": "A23-public-time2000-extension-02",
+      "gpu_hours": 0.08,
+      "measured_conservative_process_seconds": 277.50077648500155,
+      "raw": "public_benchmark/anchor_extension/stages/extension-draft-v1/jobs/extend-public-dev-02-001/{external_time,internal_cost}.json",
+      "basis": "New extension only; full load/restore/update/save/cleanup once; old anchor costs already settled",
+      "cpu_user_seconds": 114.33789800000001,
+      "cpu_system_seconds": 2.267385
+    },
+    {
+      "stage": "A23-public-time2000-extension-03",
+      "gpu_hours": 0.05,
+      "measured_conservative_process_seconds": 154.15552929299884,
+      "raw": "public_benchmark/anchor_extension/stages/extension-draft-v1/jobs/extend-public-dev-03-001/{external_time,internal_cost}.json",
+      "basis": "New extension only; full load/restore/update/save/cleanup once; old anchor costs already settled",
+      "cpu_user_seconds": 53.413397,
+      "cpu_system_seconds": 2.080686
+    },
+    {
+      "stage": "A23-public-time2000-extension-04",
+      "gpu_hours": 0.07,
+      "measured_conservative_process_seconds": 228.59030624700245,
+      "raw": "public_benchmark/anchor_extension/stages/extension-draft-v1/jobs/extend-public-dev-04-001/{external_time,internal_cost}.json",
+      "basis": "New extension only; full load/restore/update/save/cleanup once; old anchor costs already settled",
+      "cpu_user_seconds": 77.069373,
+      "cpu_system_seconds": 2.329573
+    },
+    {
+      "stage": "A23-public-time2000-rge-01",
+      "gpu_hours": 0.48,
+      "measured_conservative_process_seconds": 1723.2148079140024,
+      "raw": "public_benchmark/time2000_comparison/stages/primary-rge-v1/jobs/compare-public-dev-01--rge-001/{external_time,internal_cost}.json",
+      "basis": "ClosedRGEequal-timecomparison;loadrestoreallsavecallscleanupincluded;oldprefixzeroextra",
+      "cpu_user_seconds": 847.646371,
+      "cpu_system_seconds": 11.590982000000002
+    },
+    {
+      "stage": "A23-public-time2000-rge-02",
+      "gpu_hours": 0.5,
+      "measured_conservative_process_seconds": 1770.4233942740102,
+      "raw": "public_benchmark/time2000_comparison/stages/primary-rge-v1/jobs/compare-public-dev-02--rge-001/{external_time,internal_cost}.json",
+      "basis": "ClosedRGEequal-timecomparison;loadrestoreallsavecallscleanupincluded;oldprefixzeroextra",
+      "cpu_user_seconds": 882.147159,
+      "cpu_system_seconds": 16.288317
+    },
+    {
+      "stage": "A23-public-time2000-rge-03",
+      "gpu_hours": 0.46,
+      "measured_conservative_process_seconds": 1641.120573349006,
+      "raw": "public_benchmark/time2000_comparison/stages/primary-rge-v1/jobs/compare-public-dev-03--rge-001/{external_time,internal_cost}.json",
+      "basis": "ClosedRGEequal-timecomparison;loadrestoreallsavecallscleanupincluded;oldprefixzeroextra",
+      "cpu_user_seconds": 810.13712,
+      "cpu_system_seconds": 6.524024000000001
+    },
+    {
+      "stage": "A23-public-time2000-rge-04",
+      "gpu_hours": 0.48,
+      "measured_conservative_process_seconds": 1718.7353220929945,
+      "raw": "public_benchmark/time2000_comparison/stages/primary-rge-v1/jobs/compare-public-dev-04--rge-001/{external_time,internal_cost}.json",
+      "basis": "ClosedRGEequal-timecomparison;loadrestoreallsavecallscleanupincluded;oldprefixzeroextra",
+      "cpu_user_seconds": 866.228829,
+      "cpu_system_seconds": 6.704896000000001
+    },
+    {
+      "stage": "A23-public-time2000-rge-05",
+      "gpu_hours": 0.33,
+      "measured_conservative_process_seconds": 1167.745171949995,
+      "raw": "public_benchmark/time2000_comparison/stages/primary-rge-v1/jobs/compare-public-dev-05--rge-001/{external_time,internal_cost}.json",
+      "basis": "ClosedRGEfulltime;loads/restores/setup/fullcommits/cleanup;oldprefixnotrecharged",
+      "cpu_user_seconds": 800.3281099999999,
+      "cpu_system_seconds": 11.427171
+    },
+    {
+      "stage": "A23-public-time2000-rge-06",
+      "gpu_hours": 0.31,
+      "measured_conservative_process_seconds": 1103.8764792260044,
+      "raw": "public_benchmark/time2000_comparison/stages/primary-rge-v1/jobs/compare-public-dev-06--rge-001/{external_time,internal_cost}.json",
+      "basis": "ClosedRGEfulltime;loads/restores/setup/fullcommits/cleanup;oldprefixnotrecharged",
+      "cpu_user_seconds": 782.726924,
+      "cpu_system_seconds": 12.123967
+    },
+    {
+      "stage": "A23-public-time2000-primary-score",
+      "gpu_hours": 0.04,
+      "measured_conservative_process_seconds": 113.9785142030014,
+      "raw": "public_benchmark/time2000_comparison/stages/primary-rge-v1/jobs/score-001/{external_time,internal_cost}.json",
+      "basis": "192formalreadouts fixedcandidates;allloadsreadssavecleanup included;all4models onceperregisteredslot",
+      "cpu_user_seconds": 112.279748,
+      "cpu_system_seconds": 6.286103
+    },
+    {
+      "stage": "A23-supplement-full_frame-01",
+      "gpu_hours": 0.48,
+      "measured_conservative_process_seconds": 1726.0339120790013,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-01--full_frame-001/{external_time,internal_cost}.json",
+      "basis": "Originalfullframe same-timeclosedjob allcost;pair03 externalco-tenant last~80s limitation recorded nothidden",
+      "cpu_user_seconds": 566.494684,
+      "cpu_system_seconds": 6.706284
+    },
+    {
+      "stage": "A23-supplement-full_frame-02",
+      "gpu_hours": 0.5,
+      "measured_conservative_process_seconds": 1770.3887730190036,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-02--full_frame-001/{external_time,internal_cost}.json",
+      "basis": "Originalfullframe same-timeclosedjob allcost;pair03 externalco-tenant last~80s limitation recorded nothidden",
+      "cpu_user_seconds": 578.150733,
+      "cpu_system_seconds": 6.231714
+    },
+    {
+      "stage": "A23-supplement-full_frame-03",
+      "gpu_hours": 0.46,
+      "measured_conservative_process_seconds": 1647.539177351995,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-03--full_frame-001/{external_time,internal_cost}.json",
+      "basis": "Originalfullframe same-timeclosedjob allcost;pair03 externalco-tenant last~80s limitation recorded nothidden",
+      "cpu_user_seconds": 478.25691,
+      "cpu_system_seconds": 7.226571
+    },
+    {
+      "stage": "A23-supplement-full_frame-04",
+      "gpu_hours": 0.48,
+      "measured_conservative_process_seconds": 1721.9689880809892,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-04--full_frame-001/{external_time,internal_cost}.json",
+      "basis": "Originalfullframe same-timeclosedjob allcost;pair03 externalco-tenant last~80s limitation recorded nothidden",
+      "cpu_user_seconds": 514.944347,
+      "cpu_system_seconds": 6.797043
+    },
+    {
+      "stage": "A23-supplement-full_frame-05",
+      "gpu_hours": 0.33,
+      "measured_conservative_process_seconds": 1170.4847606730036,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-05--full_frame-001/{external_time,internal_cost}.json",
+      "basis": "Originalfullframe same-timeclosedjob allcost;oldprefixnotrecharged",
+      "cpu_user_seconds": 720.087217,
+      "cpu_system_seconds": 4.779087
+    },
+    {
+      "stage": "A23-supplement-full_frame-06",
+      "gpu_hours": 0.31,
+      "measured_conservative_process_seconds": 1105.488890498993,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-06--full_frame-001/{external_time,internal_cost}.json",
+      "basis": "Originalfullframe same-timeclosedjob allcost;oldprefixnotrecharged",
+      "cpu_user_seconds": 690.5100500000001,
+      "cpu_system_seconds": 4.551452
+    },
+    {
+      "stage": "A23-supplement-ce_sum-01",
+      "gpu_hours": 0.48,
+      "measured_conservative_process_seconds": 1726.1932986539905,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-01--ce_sum-001/{external_time,internal_cost}.json",
+      "basis": "OriginalCEequal-timeclosedjob allcost;samepaircard;actualstaggeredconcurrencyrecorded;oldprefixnotrecharged",
+      "cpu_user_seconds": 648.450997,
+      "cpu_system_seconds": 10.380421
+    },
+    {
+      "stage": "A23-supplement-ce_sum-02",
+      "gpu_hours": 0.5,
+      "measured_conservative_process_seconds": 1770.8180416290124,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-02--ce_sum-001/{external_time,internal_cost}.json",
+      "basis": "OriginalCEequal-timeclosedjob allcost;samepaircard;actualstaggeredconcurrencyrecorded;oldprefixnotrecharged",
+      "cpu_user_seconds": 684.532621,
+      "cpu_system_seconds": 15.029134
+    },
+    {
+      "stage": "A23-supplement-ce_sum-04",
+      "gpu_hours": 0.48,
+      "measured_conservative_process_seconds": 1721.5262197809934,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-04--ce_sum-001/{external_time,internal_cost}.json",
+      "basis": "OriginalCEequal-timeclosedjob allcost;samepaircard;actualstaggeredconcurrencyrecorded;oldprefixnotrecharged",
+      "cpu_user_seconds": 614.918188,
+      "cpu_system_seconds": 6.573456
+    },
+    {
+      "stage": "A23-supplement-ce_sum-03",
+      "gpu_hours": 0.46,
+      "measured_conservative_process_seconds": 1647.3634335609968,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-03--ce_sum-001/{external_time,internal_cost}.json",
+      "basis": "OriginalCEequal-timeclosedjob;delayedstartsameGPUafterexternalleft;allcostoncewaitingseparate",
+      "cpu_user_seconds": 588.089289,
+      "cpu_system_seconds": 7.288215999999999
+    },
+    {
+      "stage": "A23-supplement-ce_sum-05",
+      "gpu_hours": 0.33,
+      "measured_conservative_process_seconds": 1170.9823470539995,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-05--ce_sum-001/{external_time,internal_cost}.json",
+      "basis": "OriginalCEequal-timeclosedjob allcost;oldprefixnotrecharged",
+      "cpu_user_seconds": 634.7088660000001,
+      "cpu_system_seconds": 14.305664
+    },
+    {
+      "stage": "A23-supplement-ce_sum-06",
+      "gpu_hours": 0.31,
+      "measured_conservative_process_seconds": 1105.4359464059962,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/compare-public-dev-06--ce_sum-001/{external_time,internal_cost}.json",
+      "basis": "OriginalCEequal-timeclosedjob allcost;oldprefixnotrecharged",
+      "cpu_user_seconds": 602.941099,
+      "cpu_system_seconds": 15.140141
+    },
+    {
+      "stage": "A23-supplement-score",
+      "gpu_hours": 0.05,
+      "measured_conservative_process_seconds": 146.3034539060027,
+      "raw": "public_benchmark/time2000_supplement/stages/supplement-dev-v1/jobs/score-001/{external_time,internal_cost}.json",
+      "basis": "288newfrozenreads incl96UTLSArepeats;allloadsavecleanup;oldcostnotadded",
+      "cpu_user_seconds": 138.515726,
+      "cpu_system_seconds": 7.198751
+    }
+  ],
+  "budget_global_final": 21.27,
+  "budget_public_stage_final": 14.08,
+  "remaining_global": 2.73,
+  "remaining_public_stage": 0.92,
+  "new_score_slots": 480,
+  "new_proxy_queries": 360,
+  "new_victim_queries": 120,
+  "sameUTLSArepeatedslots": 96,
+  "independent_dev_pairs": 6
+}

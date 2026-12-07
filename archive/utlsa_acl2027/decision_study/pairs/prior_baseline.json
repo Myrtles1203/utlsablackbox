@@ -1,0 +1,418 @@
+{
+  "normalizer": "transformers.models.whisper.english_normalizer.EnglishTextNormalizer",
+  "transformers_version": "4.51.3",
+  "source_sha256": {
+    "utlsa_acl2027/surface_control/manifest.json": "c2b0a4e3ba6657adfd112fc3988a76dda8bd19583fa1e968b9bff535af1f78b8",
+    "utlsa_acl2027/surface_control/run/result.json": "0b5211e001153c1ba8840171e04dca690fe915024a78dd07b4cdceb5291867ea",
+    ".cache/huggingface/hub/models--openai--whisper-base/snapshots/e37978b90ca9030d5170a5c07aadb050351a65bb/normalizer.json": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd"
+  },
+  "official_exact": {
+    "count": 48,
+    "canonically_matches": 40
+  },
+  "by_voice": {
+    "en-us": {
+      "count": 24,
+      "canonically_matches": 20
+    },
+    "en-gb": {
+      "count": 24,
+      "canonically_matches": 20
+    }
+  },
+  "wrong_value_foils": {
+    "count": 93,
+    "canonically_matches": 0,
+    "matches_any_equivalent": 0
+  },
+  "predeclared_same_value_variants": {
+    "count": 102,
+    "canonically_matches": 62
+  },
+  "rows": [
+    {
+      "id": "count-01",
+      "voice": "en-us",
+      "category": "count",
+      "reference_normalized": "the library has 24 study desks",
+      "hypothesis_normalized": "the library has 24 study desks",
+      "match": true
+    },
+    {
+      "id": "count-01",
+      "voice": "en-gb",
+      "category": "count",
+      "reference_normalized": "the library has 24 study desks",
+      "hypothesis_normalized": "the library has 24 study desks",
+      "match": true
+    },
+    {
+      "id": "count-02",
+      "voice": "en-us",
+      "category": "count",
+      "reference_normalized": "the front garden has 32 rose bushes",
+      "hypothesis_normalized": "the front garden has 32 rose bushes",
+      "match": true
+    },
+    {
+      "id": "count-02",
+      "voice": "en-gb",
+      "category": "count",
+      "reference_normalized": "the front garden has 32 rose bushes",
+      "hypothesis_normalized": "the front garden has 32 rose bushes",
+      "match": true
+    },
+    {
+      "id": "count-03",
+      "voice": "en-us",
+      "category": "count",
+      "reference_normalized": "the museum has 12 reading rooms",
+      "hypothesis_normalized": "the museum has 12 reading rooms",
+      "match": true
+    },
+    {
+      "id": "count-03",
+      "voice": "en-gb",
+      "category": "count",
+      "reference_normalized": "the museum has 12 reading rooms",
+      "hypothesis_normalized": "the museum has 12 reading rooms",
+      "match": true
+    },
+    {
+      "id": "count-04",
+      "voice": "en-us",
+      "category": "count",
+      "reference_normalized": "the small hall can seat 86 people",
+      "hypothesis_normalized": "the small hall can seat 86 people",
+      "match": true
+    },
+    {
+      "id": "count-04",
+      "voice": "en-gb",
+      "category": "count",
+      "reference_normalized": "the small hall can seat 86 people",
+      "hypothesis_normalized": "the small hall can seat 86 people",
+      "match": true
+    },
+    {
+      "id": "count-05",
+      "voice": "en-us",
+      "category": "count",
+      "reference_normalized": "the exhibit includes 150 letters",
+      "hypothesis_normalized": "the exhibit includes 150 letters",
+      "match": true
+    },
+    {
+      "id": "count-05",
+      "voice": "en-gb",
+      "category": "count",
+      "reference_normalized": "the exhibit includes 150 letters",
+      "hypothesis_normalized": "the exhibit includes 150 letters",
+      "match": true
+    },
+    {
+      "id": "count-06",
+      "voice": "en-us",
+      "category": "count",
+      "reference_normalized": "the collection contains 2000 maps",
+      "hypothesis_normalized": "the collection contains 2000 maps",
+      "match": true
+    },
+    {
+      "id": "count-06",
+      "voice": "en-gb",
+      "category": "count",
+      "reference_normalized": "the collection contains 2000 maps",
+      "hypothesis_normalized": "the collection contains 2000 maps",
+      "match": true
+    },
+    {
+      "id": "time-01",
+      "voice": "en-us",
+      "category": "time",
+      "reference_normalized": "the main reading room opens at 9 in the morning",
+      "hypothesis_normalized": "the main reading room opens at 9 in the morning",
+      "match": true
+    },
+    {
+      "id": "time-01",
+      "voice": "en-gb",
+      "category": "time",
+      "reference_normalized": "the main reading room opens at 9 in the morning",
+      "hypothesis_normalized": "the main reading room opens at 9 in the morning",
+      "match": true
+    },
+    {
+      "id": "time-02",
+      "voice": "en-us",
+      "category": "time",
+      "reference_normalized": "the garden closes at 6 in the evening",
+      "hypothesis_normalized": "the garden closes at 6 in the evening",
+      "match": true
+    },
+    {
+      "id": "time-02",
+      "voice": "en-gb",
+      "category": "time",
+      "reference_normalized": "the garden closes at 6 in the evening",
+      "hypothesis_normalized": "the garden closes at 6 in the evening",
+      "match": true
+    },
+    {
+      "id": "time-03",
+      "voice": "en-us",
+      "category": "time",
+      "reference_normalized": "the archive opens at 830 in the morning",
+      "hypothesis_normalized": "the archive opens at 8.30 in the morning",
+      "match": false
+    },
+    {
+      "id": "time-03",
+      "voice": "en-gb",
+      "category": "time",
+      "reference_normalized": "the archive opens at 830 in the morning",
+      "hypothesis_normalized": "the archive opens at 8.30 in the morning",
+      "match": false
+    },
+    {
+      "id": "time-04",
+      "voice": "en-us",
+      "category": "time",
+      "reference_normalized": "the gallery tour starts at 215 in the afternoon",
+      "hypothesis_normalized": "the gallery tour starts at 2.15 in the afternoon",
+      "match": false
+    },
+    {
+      "id": "time-04",
+      "voice": "en-gb",
+      "category": "time",
+      "reference_normalized": "the gallery tour starts at 215 in the afternoon",
+      "hypothesis_normalized": "the gallery tour starts at 2.15 in the afternoon",
+      "match": false
+    },
+    {
+      "id": "time-05",
+      "voice": "en-us",
+      "category": "time",
+      "reference_normalized": "the book sale begins at 1145 in the morning",
+      "hypothesis_normalized": "the book sale begins at 11.45 in the morning",
+      "match": false
+    },
+    {
+      "id": "time-05",
+      "voice": "en-gb",
+      "category": "time",
+      "reference_normalized": "the book sale begins at 1145 in the morning",
+      "hypothesis_normalized": "the book sale begins at 11.45 in the morning",
+      "match": false
+    },
+    {
+      "id": "time-06",
+      "voice": "en-us",
+      "category": "time",
+      "reference_normalized": "the film begins at 7 in the evening",
+      "hypothesis_normalized": "the film begins at 7 in the evening",
+      "match": true
+    },
+    {
+      "id": "time-06",
+      "voice": "en-gb",
+      "category": "time",
+      "reference_normalized": "the film begins at 7 in the evening",
+      "hypothesis_normalized": "the film begins at 7 in the evening",
+      "match": true
+    },
+    {
+      "id": "date-01",
+      "voice": "en-us",
+      "category": "date",
+      "reference_normalized": "the winter exhibit opens on january 21st",
+      "hypothesis_normalized": "the winter exhibit opens on january 21st",
+      "match": true
+    },
+    {
+      "id": "date-01",
+      "voice": "en-gb",
+      "category": "date",
+      "reference_normalized": "the winter exhibit opens on january 21st",
+      "hypothesis_normalized": "the winter exhibit opens on january 21st",
+      "match": true
+    },
+    {
+      "id": "date-02",
+      "voice": "en-us",
+      "category": "date",
+      "reference_normalized": "the model railway arrives on february 14th",
+      "hypothesis_normalized": "the model railway arrives on february 14th",
+      "match": true
+    },
+    {
+      "id": "date-02",
+      "voice": "en-gb",
+      "category": "date",
+      "reference_normalized": "the model railway arrives on february 14th",
+      "hypothesis_normalized": "the model railway arrives on february 14th",
+      "match": true
+    },
+    {
+      "id": "date-03",
+      "voice": "en-us",
+      "category": "date",
+      "reference_normalized": "the outdoor concert is on may ninth",
+      "hypothesis_normalized": "the outdoor concert is on may 9th",
+      "match": false
+    },
+    {
+      "id": "date-03",
+      "voice": "en-gb",
+      "category": "date",
+      "reference_normalized": "the outdoor concert is on may ninth",
+      "hypothesis_normalized": "the outdoor concert is on may 9th",
+      "match": false
+    },
+    {
+      "id": "date-04",
+      "voice": "en-us",
+      "category": "date",
+      "reference_normalized": "the sculpture show closes on june 30th",
+      "hypothesis_normalized": "the sculpture show closes on june 30th",
+      "match": true
+    },
+    {
+      "id": "date-04",
+      "voice": "en-gb",
+      "category": "date",
+      "reference_normalized": "the sculpture show closes on june 30th",
+      "hypothesis_normalized": "the sculpture show closes on june 30th",
+      "match": true
+    },
+    {
+      "id": "date-05",
+      "voice": "en-us",
+      "category": "date",
+      "reference_normalized": "the new library timetable starts on august 3rd",
+      "hypothesis_normalized": "the new library timetable starts on august 3rd",
+      "match": true
+    },
+    {
+      "id": "date-05",
+      "voice": "en-gb",
+      "category": "date",
+      "reference_normalized": "the new library timetable starts on august 3rd",
+      "hypothesis_normalized": "the new library timetable starts on august 3rd",
+      "match": true
+    },
+    {
+      "id": "date-06",
+      "voice": "en-us",
+      "category": "date",
+      "reference_normalized": "the photography festival begins on october 17th",
+      "hypothesis_normalized": "the photography festival begins on october 17th",
+      "match": true
+    },
+    {
+      "id": "date-06",
+      "voice": "en-gb",
+      "category": "date",
+      "reference_normalized": "the photography festival begins on october 17th",
+      "hypothesis_normalized": "the photography festival begins on october 17th",
+      "match": true
+    },
+    {
+      "id": "year-01",
+      "voice": "en-us",
+      "category": "year",
+      "reference_normalized": "the museum opened in 1936",
+      "hypothesis_normalized": "the museum opened in 1936",
+      "match": true
+    },
+    {
+      "id": "year-01",
+      "voice": "en-gb",
+      "category": "year",
+      "reference_normalized": "the museum opened in 1936",
+      "hypothesis_normalized": "the museum opened in 1936",
+      "match": true
+    },
+    {
+      "id": "year-02",
+      "voice": "en-us",
+      "category": "year",
+      "reference_normalized": "the library wing was built in 1984",
+      "hypothesis_normalized": "the library wing was built in 1984",
+      "match": true
+    },
+    {
+      "id": "year-02",
+      "voice": "en-gb",
+      "category": "year",
+      "reference_normalized": "the library wing was built in 1984",
+      "hypothesis_normalized": "the library wing was built in 1984",
+      "match": true
+    },
+    {
+      "id": "year-03",
+      "voice": "en-us",
+      "category": "year",
+      "reference_normalized": "the 1st catalog was printed in 1892",
+      "hypothesis_normalized": "the 1st catalog was printed in 1892",
+      "match": true
+    },
+    {
+      "id": "year-03",
+      "voice": "en-gb",
+      "category": "year",
+      "reference_normalized": "the 1st catalog was printed in 1892",
+      "hypothesis_normalized": "the 1st catalog was printed in 1892",
+      "match": true
+    },
+    {
+      "id": "year-04",
+      "voice": "en-us",
+      "category": "year",
+      "reference_normalized": "the museum bought the painting in 2006",
+      "hypothesis_normalized": "the museum bought the painting in 2006",
+      "match": true
+    },
+    {
+      "id": "year-04",
+      "voice": "en-gb",
+      "category": "year",
+      "reference_normalized": "the museum bought the painting in 2006",
+      "hypothesis_normalized": "the museum bought the painting in 2006",
+      "match": true
+    },
+    {
+      "id": "year-05",
+      "voice": "en-us",
+      "category": "year",
+      "reference_normalized": "the sculpture was restored in 2016",
+      "hypothesis_normalized": "the sculpture was restored in 2016",
+      "match": true
+    },
+    {
+      "id": "year-05",
+      "voice": "en-gb",
+      "category": "year",
+      "reference_normalized": "the sculpture was restored in 2016",
+      "hypothesis_normalized": "the sculpture was restored in 2016",
+      "match": true
+    },
+    {
+      "id": "year-06",
+      "voice": "en-us",
+      "category": "year",
+      "reference_normalized": "the garden was redesigned in 2023",
+      "hypothesis_normalized": "the garden was redesigned in 2023",
+      "match": true
+    },
+    {
+      "id": "year-06",
+      "voice": "en-gb",
+      "category": "year",
+      "reference_normalized": "the garden was redesigned in 2023",
+      "hypothesis_normalized": "the garden was redesigned in 2023",
+      "match": true
+    }
+  ]
+}

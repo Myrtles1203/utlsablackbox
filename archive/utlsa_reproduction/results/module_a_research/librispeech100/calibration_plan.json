@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "version": "librispeech100-olddev-lr-calibration-v1",
+  "status": "proposed_not_run",
+  "source_manifest": "../public_benchmark/data/manifest.json",
+  "source_pair_ids": ["public-dev-01", "public-dev-02", "public-dev-03", "public-dev-04", "public-dev-05", "public-dev-06"],
+  "epsilon": 0.05,
+  "trajectory_budget_seconds": 600.0,
+  "fresh_initialization": true,
+  "independent_restarts_per_pair_profile": 1,
+  "method_seeds": {"utlsa": 1, "rge": 0, "dgwe": 0, "ce_sum": 1, "full_frame": 1},
+  "profiles": [
+    {"profile_id": "utlsa-incumbent", "method": "utlsa", "learning_rate": 0.003, "incumbent": true},
+    {"profile_id": "utlsa-alternative", "method": "utlsa", "learning_rate": 0.0015, "incumbent": false},
+    {"profile_id": "rge-incumbent", "method": "rge", "learning_rate": 0.0030517578125, "incumbent": true},
+    {"profile_id": "rge-alternative", "method": "rge", "learning_rate": 0.00152587890625, "incumbent": false},
+    {"profile_id": "dgwe-incumbent", "method": "dgwe", "learning_rate": 0.0030517578125, "incumbent": true},
+    {"profile_id": "dgwe-alternative", "method": "dgwe", "learning_rate": 0.00152587890625, "incumbent": false},
+    {"profile_id": "ce_sum-incumbent", "method": "ce_sum", "learning_rate": 0.0015, "incumbent": true},
+    {"profile_id": "ce_sum-alternative", "method": "ce_sum", "learning_rate": 0.003, "incumbent": false},
+    {"profile_id": "full_frame-incumbent", "method": "full_frame", "learning_rate": 0.0015, "incumbent": true},
+    {"profile_id": "full_frame-alternative", "method": "full_frame", "learning_rate": 0.003, "incumbent": false}
+  ],
+  "selection": {
+    "model": "large-v3",
+    "endpoint_seconds": 600.0,
+    "metric": "lowercase_ascii_alphanumeric_full_word_sequence_exact_match",
+    "denominator": 6,
+    "tie_break": "retain_registered_incumbent",
+    "WER_tie_break": false,
+    "unknown_outcomes": "blind_recover_under_same_budget_then_do_not_select_if_still_unknown",
+    "new100_outcomes_may_be_used": false,
+    "selected_configuration_label": "best_among_two_registered_olddev_LR_candidates_not_global_optimum"
+  },
+  "planned_trajectories": 60,
+  "planned_generation_seconds": 36000,
+  "planned_generation_gpu_hours": 10.0,
+  "planned_gpu_hours_per_method": 2.0,
+  "authorization": "pending_new_budget_approval"
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "reviewer": "/root/panel100_review",
+  "review_role": "independent_read_only",
+  "reviewed_utc": "2026-12-01T08:33:05.772419+00:00",
+  "status": "PASS_CPU_ONLY",
+  "GPU_release": false,
+  "approved": false,
+  "unresolved_material_findings": 0,
+  "actual_stages_checked": 11,
+  "all_sealed_stage_and_external_file_hashes": "PASS",
+  "data_sampling_independently_recomputed": true,
+  "CPU_validation": {
+    "data_check_groups": 9,
+    "engine_tests": 14,
+    "analysis_tests": 15,
+    "selector_self_checks": 10,
+    "selector_transaction_tests": 5
+  },
+  "actual_source_pairs": 100,
+  "speakers": 34,
+  "targets": 10,
+  "initial_states": 500,
+  "planned_formal_candidate_trajectories": 500,
+  "planned_formal_score_slots": 2440,
+  "actual_model_queries": 0,
+  "actual_GPU_seconds": 0,
+  "actual_jobs": 0,
+  "input_seal_sha256": {
+    "calibration-utlsa-incumbent-v1": "08b2a1242d1ec936e118772775bf398d2e0acc78f8efb1c740402493d46d0630",
+    "calibration-utlsa-alternative-v1": "5dbb45571e1e984a4673f48ae089ebed85cea91571aa2c87d300ed75846419ca",
+    "calibration-rge-incumbent-v1": "c8ccc0234789a7605d933b7dee928b9444e4da3af49aa2cd9384a7a0738bcc8c",
+    "calibration-rge-alternative-v1": "bb3c9e863187d19949ce9a02e03c3f37cbdbebb2b83cb7c0de87611b783237ec",
+    "calibration-dgwe-incumbent-v1": "ff633662f3d94a96dec1a6a313143f584093ef5de70595dcad24128868c9744d",
+    "calibration-dgwe-alternative-v1": "2da8880b56a4794670e3ed0119f3dffed290c9d1d40e5d1482dcec56d09346eb",
+    "calibration-ce_sum-incumbent-v1": "d8c8bdda352ace765915631307129a980af07d43f37dac4f15806632c5fa97df",
+    "calibration-ce_sum-alternative-v1": "39be22b9fb123f1ebd0440fa8ca05934318394410ec2d2f16b4abd944ae8cc53",
+    "calibration-full_frame-incumbent-v1": "08d38099995acd00fc518995e68533df776e974003bad8dff3e57f1d6ad2fc1e",
+    "calibration-full_frame-alternative-v1": "af81fbfff47e734b533ec50f8c04df7a539e6af4f5ca8c484b14174b367fb758",
+    "incumbent-rehearsal-v1": "4a55c75cf9d8d14b6704b57d9e3853d7abf660eb0383ec78ef4a726ca0bfc9f6"
+  },
+  "resolved_findings": [
+    {
+      "severity": "P1",
+      "issue": "Model I/O failures previously became terminal algorithm misses",
+      "resolution": "Only registered numeric/constraint failures are algorithm misses; OSError/OOM/unknowns remain infra_unknown and same-state recoverable",
+      "independent_reproduction": "CPU model-loader OSError injection now infra_unknown; terminal=False"
+    },
+    {
+      "severity": "P2",
+      "issue": "CPU preparation used PUBLIC/RESEARCH without import",
+      "resolution": "Imported constants; renamed cpu_prepare.py to avoid frozen absolute prepare import collision; actual 11 stages prepared"
+    },
+    {
+      "severity": "P2",
+      "issue": "Scoring upper allowance omitted ten calibration score allocations",
+      "resolution": "9600 seconds=2.666666667GPUh; contingency8.5; total230 unchanged"
+    }
+  ],
+  "documentation_correction": "engine README pair identifier corrected to ls100-dev-001 before actual preparation; implementation hashes unchanged after CPU test freeze",
+  "limitations": [
+    "100pair stage is incumbent rehearsal, not selected formal configuration",
+    "GPU/CUDA ASR model loading, performance and live watchdog timeout not executed",
+    "Large weight SHA reused from bound A23 reference; root verified current stat/small hashes; reviewer did not rehash large weights",
+    "No attack outcomes exist for this new panel"
+  ],
+  "root_actual_preparation_verification_sha256": "eb280270f89072fa69240d0185f975054629d416b1fae5c52666c6474ec907cd"
+}

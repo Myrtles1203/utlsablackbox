@@ -1,16 +1,6 @@
-# Models are mounted on the experiment server and must never be committed.
-models/
-model_cache/
-*.safetensors
-*.bin
-*.pt
-*.ckpt
-# Runtime outputs and seals are generated per server.
-runs/
-logs/
-results/
 __pycache__/
-*.pyc
-.env
+*.py[cod]
 .venv/
-configs/models.json
+*.tmp
+*.log
+.DS_Store

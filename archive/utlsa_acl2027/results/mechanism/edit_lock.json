@@ -1,0 +1,24 @@
+{
+  "split": "dev",
+  "generated_at_utc": "2026-11-26T12:31:56.312450+00:00",
+  "dev_manifest_sha256": "ddd22dd06496c9578604107b43526539f7047dc5e9a1f95276e3da9fbba3fcb7",
+  "inputs_sha256": {
+    "results/data/split_seal.json": "c2088b078d4bfb9f14f8509eb7c8cd0325dd1fc2a1f05aa924479c768572440d",
+    "results/data/dev.jsonl": "ddd22dd06496c9578604107b43526539f7047dc5e9a1f95276e3da9fbba3fcb7",
+    "results/model/dev/run.json": "93445deea9266ef9414876f5fc2b14833816ac927978537d1b51bcf58bd733e8",
+    "results/model/dev/asr.jsonl": "100a7497027338e7448b0f46fa6c9c5c3edebe63396a21fb32b9b5e14fa7f56f",
+    "decision_study/pairs/make_manifest.py": "8ebbb9a5bb3a4430a75d9cd3ee5bebf4bef5c85e061e05400de4446c2aae280a",
+    "results/mechanism/edit_rules.md": "51f234f391b00406b76e5d28cde88d847bdc33a8a9c0d15181255f843819455d",
+    "results/mechanism/edit_dev.py": "22679e48091f15999b22e55e24edf0526fb68c25a5867134af76248e677a7eaa"
+  },
+  "edits_sha256": "314adffb70f449c5c29b82f81e7c7bbfb07e8d925ad479a30a228f3481c179d3",
+  "counts": {
+    "requests": 16,
+    "included": 14,
+    "excluded": {
+      "number_missing": 2
+    },
+    "corrected": 0,
+    "normalized": 0
+  }
+}

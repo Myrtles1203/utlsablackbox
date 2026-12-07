@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "role": "closed v2 all-six development CPU analysis",
+  "owned_paths": [
+    "analysis/",
+    "results_report.md"
+  ],
+  "paths_relative_to": "$WORKSPACE/utlsa_reproduction/results/module_a_research/transfer_boost_v2",
+  "files": {
+    "analysis/analyze.py": "9166ca2b337d74dfd36d8bbb6232472eadbc4f1641479f66a75518376bee6512",
+    "analysis/binding.json": "cc9cc523fc34f14883152335cd0b23f51f01b4a671b4d8e65ed4fc4d0e46a531",
+    "analysis/test_analyze.py": "b8266b99b79346e939584b60d88498a89a3b9e5ce69dadc8b57123b493ab024d",
+    "analysis/cpu_validation.json": "5a4192b5c3b2bc3d4cd3f8b95ce3806d173d8295033ade85b70ac8a594556aa5",
+    "analysis/README.md": "a558d7e9458e733471701a4cc18b4f16d081bbacb0b6044389c7221545890a76",
+    "results_report.md": "50e47018f3a9097aaf6c95ef468b76056b1edaad3be7612520cfe9677584a21f",
+    "analysis/reports/all-six-final-v1/metrics.json": "41929c494d88a284555481f312c2a5851909b8a895b33cc78eda2181e4d59b65",
+    "analysis/reports/all-six-final-v1/slots.csv": "8a4412310a93b5a93ef18aef35c8319162eff7067fd0877fc842243036be1250",
+    "analysis/reports/all-six-final-v1/branches.csv": "6aafe01232a955a4cdc6306386b18fb42a8b02b572c2187c2e5d3009cb134c04",
+    "analysis/reports/all-six-final-v1/model_summary.csv": "1782a53e76e19deeac9671d75d7fb007daed662f2397e4bb10259d336d4f84fa",
+    "analysis/reports/all-six-final-v1/jobs.csv": "6674f9fd1f25716ac943df0536b6351a9e62adc870e2c5eef179e429f57cbaa7",
+    "analysis/reports/all-six-final-v1/analysis_cpu_cost.json": "9607d5bc21d5a176feda751f08ae791b06037ca1ea8f564f83cd1a3ff0c52d49",
+    "analysis/reports/all-six-final-v1/output_sha256.json": "3685b0c94f328a71ba11dd2394f5ed3252584a12bd816a85e2bab6a7a7860f54"
+  },
+  "initial_command": "python -B analysis/analyze.py --out analysis/reports/all-six-final-v1 --report results_report.md",
+  "recompute_command": "python -B analysis/analyze.py --out analysis/reports/recompute-001",
+  "tests": "python -B -m unittest -v test_analyze.py (4 new scope/continuation/joint tests passed; v1 core tests not rerun)",
+  "new_GPU_seconds": 0,
+  "new_model_queries": 0,
+  "unchanged": "wrapper, scientific stage, old core and all budget files"
+}

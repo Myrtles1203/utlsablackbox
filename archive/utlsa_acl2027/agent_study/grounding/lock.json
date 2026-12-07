@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-11-26T10:55:56.064483+00:00",
+  "sha256": {
+    "agent_study/grounding/PROTOCOL.md": "6e430a242431cbbbb23c38d988ed29d21ad20ae4ef058bce7fc72f267d549f7f",
+    "agent_study/grounding/replay.py": "0feb22e739b160aa243b2491d94a6cc43656daf4527a45c22560fda5b31ed571",
+    "decision_study/pairs/clock_sensitivity.py": "9e66faafe457c621fac06b626ba22bb4c8fa1b4599117c1dc39ac836bb8fac33",
+    "decision_study/pairs/manifest.json": "61c360ff569755b9e7180ccc20fec0186c2d210461200ea254110d92c2186a3f",
+    "decision_study/pairs/run/decisions.json": "ba7aceef8275aeb7c463afb83a8e4afcde8bf7ec02b71b7985914a51d0e6aef3",
+    "decision_study/pairs/run/predecode.json": "6e3d9f6ebca1a55b6962467ba8440afad2027f5c8c4eca75aa52df91853fb8d7",
+    "decision_study/pairs/score_pairs.py": "5bcd1d4c8cdb60a7756cf22322257623efd9e6e4e9c7cbf05b56d2b04dff6bee",
+    "decision_study/pairs/sensitivity/decisions.json": "2bed4fdfd260b11ea82618cfc50aa4ddc67d8c3c2e2135c8afefc1127d37501e"
+  }
+}

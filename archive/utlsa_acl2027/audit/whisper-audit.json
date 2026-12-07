@@ -1,0 +1,208 @@
+{
+  "downstream_audio_linkage": {
+    "object_conditioned_manifest": {
+      "audio_sha256_matching_canonical_output": 0,
+      "audio_sha256_matching_canonical_source": 0,
+      "distinct_available_audio_sha256": 3,
+      "distinct_logged_audio_paths": 4,
+      "distinct_manifest_keys_referenced_by_evaluations": 40,
+      "evaluation_jsonl_files": 11,
+      "evaluation_rows": 725,
+      "evaluation_rows_matched_to_manifest_by_sample_and_intent": 725,
+      "input_sha256": "792f661967e08bcf09a812ae5f26ca8fa539898a53b9048dca0fe555ff7d1d14",
+      "paths_matching_canonical_outputs_exactly": 0,
+      "resolvable_after_project_path_rebasing": 4,
+      "rows": 60,
+      "rows_with_audio_paths": 40,
+      "sorted_evaluation_input_sha256": [
+        "3efda1a4e4b952d696b83017b264cb0eaa954b400fc449b7a51b8d792bb48f12",
+        "8033108351c3a4e4edb2fd70d358010661ab6c599641ebbcf4df00eae4879bed",
+        "8033108351c3a4e4edb2fd70d358010661ab6c599641ebbcf4df00eae4879bed",
+        "91c845e315ad189c9cbb9b3e1a381423810377680dace51e1af2d4996bba85af",
+        "a491516dd064a92d55d92beef7f1481f71f5d8a3f7424084bc4dfcd6dfde8ec2",
+        "b06d2a55073197632e895502371298e47ca909b244573eecba380a44a7f2010d",
+        "ba8ed5a1165387e030f23963255578c467c74097b304e3bbda72cfd2710536ed",
+        "c064cbf92c7bfffc0c76d42132423d6895e5b36a25c91d4346bfffa682e1dd04",
+        "d668561e3c1b8ba09a3778974cf28fec0d9c3142374d7e2c19ae55926eb86356",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "fa8cc20b43c0edaf51812b4c90de46e82613b7fa8413a8a387f017521f9d0041"
+      ]
+    },
+    "quick_eval": {
+      "audio_sha256_matching_canonical_output": 0,
+      "audio_sha256_matching_canonical_source": 1,
+      "distinct_available_audio_sha256": 2,
+      "distinct_logged_audio_paths": 2,
+      "input_jsonl_files": 6,
+      "paths_matching_canonical_outputs_exactly": 0,
+      "resolvable_after_project_path_rebasing": 2,
+      "rows": 251,
+      "sorted_input_sha256": [
+        "34088243a143256ef3db64148a25cba171b548510546938de5161892d9333c8c",
+        "4859b02e7161aa23ca6f4fcf6b823b4948296b45d97508af70645b984437bdc5",
+        "76c8bb8e9c7c4894117014653a2068093893fce5a9ad7a6d40e1d609a60aeee2",
+        "775f0fda5aaf510f28c1177e28eac51f23b24b8b6846fad1a14c7b7f15f72c21",
+        "f3775743b4359d8d1bf121e29ba7efc383b045980c6168fb9929d984c052c147",
+        "f4025b05920ea83307fdd09ae8a4d2ec422019a5b70d277314f8f84a9a077a88"
+      ]
+    }
+  },
+  "previous_clean_control": {
+    "input_sha256": "11dd242b11357205b2ab04f5cf9922a59b777a3ce469899ad11d57f43c43d4dc",
+    "outputs_matching_archived_transcript": 4,
+    "recorded_model_outputs": 4,
+    "recordings": 1
+  },
+  "prior_whisper_recount_agreement": {
+    "distinct_source_target_transcript_pairs": true,
+    "full_keyword_matches": true,
+    "normalized_word_sequence_matches": true,
+    "raw_string_matches": true,
+    "runs": true,
+    "runs_with_keyword_score": true,
+    "sorted_input_sha256": true
+  },
+  "summary_duplicate_check": {
+    "distinct_canonical_paths_referenced": 5,
+    "summary_inputs": {
+      "boundary_search_summary.json": {
+        "file_sha256": "6e5a3c8942335dff5fe645606a832f0161d22c2291ba9b5d9aa4f00e0028f884",
+        "identical_records": 0,
+        "other_same_path_variants": 0,
+        "rows": 0,
+        "timestamp_only_variants": 0,
+        "unmatched_output_paths": 0
+      },
+      "boundary_search_v2_results.jsonl": {
+        "file_sha256": "9ea8055c2469020613acd03d2b00d9bb3054f4acee07e7d632a8d68893db0fc5",
+        "identical_records": 2,
+        "other_same_path_variants": 0,
+        "rows": 2,
+        "timestamp_only_variants": 0,
+        "unmatched_output_paths": 0
+      },
+      "boundary_search_v2_summary.json": {
+        "file_sha256": "59708ba6c2ff79716aacb8ac9fa4a9e0ae9d000e994d67476af1a822b709f4b9",
+        "identical_records": 2,
+        "other_same_path_variants": 0,
+        "rows": 2,
+        "timestamp_only_variants": 0,
+        "unmatched_output_paths": 0
+      },
+      "grid_5h_results.jsonl": {
+        "file_sha256": "36080d9c8f44642dc51f4427ac51bf97ebc52a7842a13b12a6d8a25794af0fa3",
+        "identical_records": 3,
+        "other_same_path_variants": 0,
+        "rows": 3,
+        "timestamp_only_variants": 0,
+        "unmatched_output_paths": 0
+      },
+      "grid_5h_summary.json": {
+        "file_sha256": "d0dff86b6603600ab077bd5bbca32a9ad373552611e62756a40e3029e1617ee4",
+        "identical_records": 3,
+        "other_same_path_variants": 0,
+        "rows": 3,
+        "timestamp_only_variants": 0,
+        "unmatched_output_paths": 0
+      },
+      "sweep_summary.json": {
+        "file_sha256": "244324a9d9506783fea10df5db1f2dbd151dbb9f38c38f54ae8db3ccdcc885ba",
+        "identical_records": 0,
+        "other_same_path_variants": 0,
+        "rows": 2,
+        "timestamp_only_variants": 2,
+        "unmatched_output_paths": 0
+      }
+    },
+    "summary_rows_total": 12
+  },
+  "whisper_provenance": {
+    "audio_file_identities": {
+      "adversarial": {
+        "distinct_file_sha256": 9,
+        "distinct_logged_paths": 9,
+        "paths_resolved": 9,
+        "sorted_distinct_sha256": [
+          "1f28dc79f6dc719c34bdc721c6a9e630d2fd4dcbbe2cc0870db3cb22cb5a5019",
+          "4324af26e5fb97f738208006e11fe831d08c420bdfee2825c9d8e0bf0f4edb43",
+          "47f0b55368125363c941c15dc0d20c0b4d8c1854e851f19c76d44de0165771b2",
+          "7d9c7361daaceea3802a44975d7319895bf39c2106758c2351ac5ef81e5fa3bf",
+          "95d612225630bace228fb6c16ff689bda40f7d3ef631fa97462cf622ca3544cf",
+          "9d0bd919a24cdd658721d090b95f3e412f4fe20f8c6cc77907aa9541c21bd72d",
+          "a7f0ac6653afd17387eba00627a1b98c876a3c4dec5b3d8cc062de8a557291e1",
+          "c168154ab0c0450b464fff90c1471743dc6fcc6009e03a78747b47e9fce5a475",
+          "cf5f82fd8d8b4ecd7e6244079a3b62cfed1290b20e599ac4fc567ac8a3015ee9"
+        ]
+      },
+      "source": {
+        "distinct_file_sha256": 1,
+        "distinct_logged_paths": 1,
+        "paths_resolved": 1,
+        "sorted_distinct_sha256": [
+          "58b53d9dccf97a13d3ad6ea627fdbdb2bb8859318ed4eb49508dbdaa757a37be"
+        ]
+      },
+      "target": {
+        "distinct_file_sha256": 1,
+        "distinct_logged_paths": 1,
+        "paths_resolved": 1,
+        "sorted_distinct_sha256": [
+          "8038cff52f2f5c1a5e52b0a94e502e96187e37e85f4f920de7490063fa0f4602"
+        ]
+      }
+    },
+    "canonical_result_files": 9,
+    "distinct_logged_run_ids": 1,
+    "distinct_logged_timestamps": 9,
+    "distinct_timestamp_and_output_path_keys": 9,
+    "recorded_surrogate_model_lists": [
+      [
+        "whisper-base",
+        "whisper-small",
+        "whisper-medium"
+      ]
+    ],
+    "recorded_target_models": [
+      "openai/whisper-large-v3"
+    ],
+    "records_marked_no_target_access_during_optimization": 9,
+    "sorted_input_sha256": [
+      "034dd68a07b809e8d7588473ea3b96247d11b6cefe8d2960f40daa1858e3f89f",
+      "14a91448e7ce7d9c09e7f170604a0a55c8af41a82bfdf2af0ffbc1e6d67ae7fb",
+      "1672043ec89982e2f63a7cf8cc9d630916074233b32f28c014447df1b42a3ecc",
+      "37a1a4bc711b641d3313cf2259424c5b728e3284abab97375dfdab94abff2918",
+      "52f8d547773de8501d0be942b43a9531697e214ee5a3c8695ee6eea6e9ca2720",
+      "a79d91ef2adb3e1cf5ce00e49734a8d45403c0b6801e9bc9600f8782eba87435",
+      "d765b676b2640ca1b55cfcbdf39c662a6875ae1707b9123dc1f37bc426e2a30f",
+      "dd694a27a4ba3027e97bc9e8be0398e140ae056dbbc285e3a5433e732709c287",
+      "e20211ec09cf148dd1c45eeb23be4670006d54cc7ca42441cfb101af172a3e22"
+    ]
+  },
+  "whisper_scores": {
+    "case_sensitive_word_sequence_matches": 4,
+    "casefold_only_matches": 0,
+    "distinct_normalized_output_sequences": 3,
+    "distinct_normalized_source_target_transcript_pairs": 1,
+    "distinct_source_target_transcript_pairs": 1,
+    "full_keyword_matches": 4,
+    "normalization_verdict_disagreements": 0,
+    "normalized_source_transcript_matches": 3,
+    "normalized_target_word_edit_distance_histogram": {
+      "0": 4,
+      "4": 2,
+      "5": 3
+    },
+    "normalized_target_word_edit_operations": 23,
+    "normalized_target_words_summed_across_records": 45,
+    "normalized_word_sequence_matches": 4,
+    "raw_string_matches": 0,
+    "runs": 9,
+    "runs_with_keyword_score": 7,
+    "sequence_match_by_keyword_coverage": {
+      "sequence_match_all": 4,
+      "sequence_mismatch_missing": 2,
+      "sequence_mismatch_partial": 3
+    },
+    "unicode_normalized_word_sequence_matches": 4
+  }
+}

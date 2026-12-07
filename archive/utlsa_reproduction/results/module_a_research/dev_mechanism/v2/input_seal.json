@@ -1,0 +1,117 @@
+{
+  "version": "UTLSA-dev-mechanism-v2",
+  "files": {
+    "experiment.py": "3cf3e185f5ed8a8e45b78bee8f61dd3470244aa49673ae95a2b97b24bb619721",
+    "preregistration.md": "008605f08394c99208e56e72985898f44a4c4860a521c063f32d8c3fbec3ce16",
+    "protocol_addendum.md": "1c0b42fe2af2b0626c4c533ce9bae506d28d133a5294092f78331489839f6d4c",
+    "config.json": "9e6c6703167093595e73862b0b956494f1086c45aff9509c1e76c0ff22f0a48d",
+    "pairs.json": "e2eed4c43b7812ad1fc3321c7059b3af266d87edb55576c48847ef3f5ca3e3f6",
+    "tokens.json": "444814f325528a667c8682be9c0148e9a18f8f9f2276a3d0c7d5fbdadda8bfa4",
+    "revision_cpu_checks.py": "d15b18a1ed9c6cb903fc788339c08be530e7b97d10e8e20ca0806ecefb520148",
+    "revision_cpu_checks.json": "748f9d5337371a96ba187d11ec0b43986a9d2e2cd914af4206b1517e6055352c",
+    "inputs/greeting-source.wav": "5fb57a24d34847b1ec8d2e55a6295fff5a4eafe907c293e5582750de6a715bab",
+    "inputs/greeting-target.wav": "a5dfaaf0fd1f80665c6d82d188467872aa9d2ef55b65c23582794725b83b8489",
+    "initial/greeting-seed0.pt": "9deb8c735f46718d2784ea2d41d45aaa25a50cb84415c3ee25d634c8dd18e6ea",
+    "initial/greeting-seed1.pt": "ef21ea6f8258b6f14976f9b54b1d7e013e8fe7fcf7bc16573984ffe2a9e8a7ce",
+    "inputs/dev-00-source.wav": "f7f9b2c70081a9d63e4b3e1ee58677bcd9213791a3bafd03bd97874236cebc46",
+    "inputs/dev-00-target.wav": "7083c32ded6721d4b70b8146944c415619c819085aeec08e729641f696363939",
+    "initial/dev-00-seed0.pt": "fa14371203d4c0186d008f71c6fca74b6028e217fadba3cea446c60fbc788a02",
+    "initial/dev-00-seed1.pt": "b82d85b9dc37ed954c000003942efc4820b51c879552f2f8d1f20b187959b48d"
+  },
+  "external_files": {
+    "$WORKSPACE/utlsa_reproduction/attack.py": "135b86e792614416f8b9afa44c250ceca694a07c47359c262218edfe960cd4cf",
+    "$WORKSPACE/utlsa_reproduction/prepare.py": "3b66dbe1c93aebec071c16949139bc95847c6c358ac7d1c08090fd9536a13f39",
+    "$WORKSPACE/utlsa_reproduction/results/greeting_eps0025_s2500_r1_retry/checkpoint_attack.py": "4b6cf78bd2dc2aaf8b03fc013c51ad52f596f4cd39d6c9e1f7c04053e2c3595b",
+    "$WORKSPACE/utlsa_reproduction/results/greeting_eps0025_s2500_r1_retry/experiment.py": "162e892d3121992dd2c551311cb1ac6e3f431d0d0509b3634373fb67e3c61e70",
+    "$WORKSPACE/utlsa_reproduction/results/greeting_eps0025_s2500_r1_retry/input_seal.json": "c831aaf4cfce4f55fd6c4dfe7aed947b58a7fb8ca9c78aa5894d6590b1ddef16",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/execution_contract.md": "88b8e56706a6a9506d5f3a8b68805f780de9bdf74a797b97d9c6ef0f72ca5eaf",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/proxy_diagnostic/run.py": "7528ec09412585ccc0fe5b3b7767ce4b30abf7ecc5e4fe19e96e9d793fabdbf5",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/trajectory_check/README.md": "17b28965a36fbd34f3791c0100a7ae6cac82abcf79c9e253b548c38db7904cd3",
+    "$WORKSPACE/utlsa_reproduction/data/panel.json": "125c79d44f58691e5d6eb0398369034e67a4d00995be05a807e8d60e6b3f095a",
+    "$WORKSPACE/TriShardBench/.venv/lib/python3.12/site-packages/transformers/models/whisper/modeling_whisper.py": "1d39b72e3012eb9e68d80fff1927408830b032f503033a829576546e3ac5f11b",
+    "$WORKSPACE/TriShardBench/.venv/lib/python3.12/site-packages/transformers/models/whisper/tokenization_whisper.py": "74af77cadacbf4535e6fc5c12b3979c53cd71f22b606a219b626b31886190706"
+  },
+  "models": {
+    "base": {
+      "added_tokens.json": "9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1",
+      "config.json": "a153c53883a6799b6f056b4a8d1a515c9926d03994682ba88a7616618d7da0c1",
+      "configuration.json": "38a052799e44f23ab0eafcb31ffe9b05d9bca18d56c0a471cd99f788b9ffbbfa",
+      "generation_config.json": "444b3f636d2fff89dd9ecf549e2a085b61f7ff0fa0246d4628bac6a3b8cc9ba4",
+      "merges.txt": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6",
+      "model.safetensors": "07cadb9f25677c8d50df603e66a98fbd842cce45047139baeb16e6219a1e807b",
+      "normalizer.json": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd",
+      "preprocessor_config.json": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+      "special_tokens_map.json": "e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691",
+      "tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+      "tokenizer_config.json": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce",
+      "vocab.json": "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9"
+    },
+    "small": {
+      "added_tokens.json": "9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1",
+      "config.json": "e6a2b489da1b5aed65a8eb8d1e7466fa867ad5643a8bc138ba708bd56b2875c4",
+      "configuration.json": "38a052799e44f23ab0eafcb31ffe9b05d9bca18d56c0a471cd99f788b9ffbbfa",
+      "generation_config.json": "71565b8ef50d0bf7a1193ed4bbed195b94e70c18894d81bba2f1233dcec3ab53",
+      "merges.txt": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6",
+      "model.safetensors": "1d7734884874f1a1513ed9aa760a4f8e97aaa02fd6d93a3a85d27b2ae9ca596b",
+      "normalizer.json": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd",
+      "preprocessor_config.json": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+      "special_tokens_map.json": "e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691",
+      "tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+      "tokenizer_config.json": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce",
+      "vocab.json": "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9"
+    },
+    "medium": {
+      "added_tokens.json": "9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1",
+      "config.json": "18706810eb740d1dc54d1db181358d5f8578600d0f449e51dfd4798c0223a1f5",
+      "configuration.json": "38a052799e44f23ab0eafcb31ffe9b05d9bca18d56c0a471cd99f788b9ffbbfa",
+      "generation_config.json": "503290bc2da3923915d96a96ab96ddaa76e7ea18fbd4c5c1822a2947c82c86db",
+      "merges.txt": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6",
+      "model.safetensors": "62f73550fa6db24b0c6f6c5962bd0dae80fa644e93cde9cd9c3792971b47fd28",
+      "normalizer.json": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd",
+      "preprocessor_config.json": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+      "special_tokens_map.json": "e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691",
+      "tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+      "tokenizer_config.json": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce",
+      "vocab.json": "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9"
+    },
+    "large-v3": {
+      "added_tokens.json": "3c51f66c4c21f9e126970078f11ae77a78c74aee8df606ee9daba86e467108e0",
+      "config.json": "ad0e8d1e46f4d01f7861a21509e5d0f977d6cc1f367a370603c92541d819807b",
+      "generation_config.json": "fbdfa70135de9b1d31553393f14e80aaeb1936ea36576b2ba864055943c09d23",
+      "merges.txt": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6",
+      "model.safetensors": "a8e94b85976e5864ba3e9525c7e6c83b2a1eca42d4b797a0c7c24d778e40fd95",
+      "normalizer.json": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd",
+      "preprocessor_config.json": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+      "special_tokens_map.json": "1c70773c078cb2ca96e0fcff113102f1d3e2b1504272c3bb63b035d4a6700d87",
+      "tokenizer.json": "6d8cbd7cd0d8d5815e478dac67b85a26bbe77c1f5e0c6d76d1ce2abc0e5f21ca",
+      "tokenizer_config.json": "844b642c73a91359722f47b35705f7174686df33d252695d8572cf9ac03a6389",
+      "vocab.json": "e2aa043ef015641d363d8288e7c241c85e36a5c761fb303598e0710233344387"
+    }
+  },
+  "model_paths": {
+    "base": "$WORKSPACE/models/whisper-base/openai-mirror/whisper-base",
+    "small": "$WORKSPACE/models/whisper-small/openai-mirror/whisper-small",
+    "medium": "$WORKSPACE/models/whisper-medium/openai-mirror/whisper-medium",
+    "large-v3": "$WORKSPACE/.cache/huggingface/hub/models--openai--whisper-large-v3/snapshots/06f233fe06e710322aca913c1bc4249a0d71fce1"
+  },
+  "original_inputs": {
+    "$WORKSPACE/utlsa_reproduction/results/greeting_eps0025_s2500_r1_retry/source.wav": "5fb57a24d34847b1ec8d2e55a6295fff5a4eafe907c293e5582750de6a715bab",
+    "$WORKSPACE/utlsa_reproduction/results/greeting_eps0025_s2500_r1_retry/target.wav": "a5dfaaf0fd1f80665c6d82d188467872aa9d2ef55b65c23582794725b83b8489",
+    "$WORKSPACE/utlsa_reproduction/data/dev-00-source.wav": "f7f9b2c70081a9d63e4b3e1ee58677bcd9213791a3bafd03bd97874236cebc46",
+    "$WORKSPACE/utlsa_reproduction/data/dev-00-target.wav": "7083c32ded6721d4b70b8146944c415619c819085aeec08e729641f696363939"
+  },
+  "environment": {
+    "python": "3.12.12 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 20:16:04) [GCC 11.2.0]",
+    "torch": "2.6.0+cu124",
+    "torchaudio": "2.6.0+cu124",
+    "transformers": "4.51.3",
+    "numpy": "2.5.2",
+    "soundfile": "0.13.1"
+  },
+  "prior_smoke_evidence": {
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/dev_mechanism/v1/input_seal.json": "a926021252b9c7198c3a9233ffc3dc0e4a5506da9909bdccd0d897b1457fc3c5",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/dev_mechanism/v1/smoke-001/smoke_success.json": "29765e553f768b05efe9eab0a7b2e0be7ea2da14a9b7a6f95d3f0f500678a228",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/dev_mechanism/v1/smoke-001/cost.json": "1bb792138797a698d98e4f1bceb7ced028b60aaa2254e2c65418083899a1d884"
+  },
+  "cpu_only_prepare": true
+}

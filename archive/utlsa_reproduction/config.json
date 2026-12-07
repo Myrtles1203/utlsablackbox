@@ -1,0 +1,12 @@
+{
+  "device": "cuda:1",
+  "dtype": "float32",
+  "seeds": [0, 1],
+  "methods": ["base_only", "utlsa", "utlsa_full_frames"],
+  "generation_budget_seconds": 30,
+  "max_steps": 2500,
+  "epsilon": 0.025,
+  "step_size": 0.0015,
+  "victim": "large-v3",
+  "gpu_hour_limit": 24
+}

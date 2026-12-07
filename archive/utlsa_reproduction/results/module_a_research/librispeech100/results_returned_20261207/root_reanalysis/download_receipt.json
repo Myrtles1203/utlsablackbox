@@ -1,0 +1,42 @@
+{
+  "repository": "https://modelscope.cn/datasets/myrtles/utlsablackbox",
+  "commit": "28302c1d100f61c3421559f5fa989641a3ec9a11",
+  "experiment_id": "exp-20261202T035713Z-ab7058ae",
+  "publication_sha256": "0acfded140ecd56692138d0685884a1f101706f2ddf68eb6e672699db267b469",
+  "publication_files_verified": 17,
+  "sha256sums_files_verified": 18,
+  "zip_files_verified": 16,
+  "manifest_sha256": "7deb969ab8973221d910bd0475107779cd91793891efff772cb1425b0fff65c1",
+  "script_sha256": "7f90c5f00038325ea7d8259002517bc087d83450851d280695b31e622aae2e1c",
+  "statistics_sha256": {
+    "README.md": "dd95541a137aed2843eb8e8dcfe5ea3950292344f3ac92d4663f35cb04c13f3a",
+    "SHA256SUMS": "0b56802074b9b3c34eb6248a84b546aa17aca6e5a38f3c98f9d61f886baf4762",
+    "calibration.csv": "989778de5da0cc4e44d3c8cdaf1052b98a1c910f786ceddb97808baac1b31fc5",
+    "candidates.csv": "b96485ac34bf8ae70481a1f1de08b9d1c8e585d084edc6318aa28e6333f6f9ac",
+    "control_readouts.csv": "14d28ebe26e0d19426bdb5961a15cfc0f13035b90a4eba06d8fd418fb4f0243d",
+    "control_summary.csv": "32bf04befc35eccb175d1e18277f60f2df386edbdcc6b7240158a01d51e7c321",
+    "duration_metrics.csv": "2a5b8c0a289c1b6b1c6364369aa9e6ddaadf9c5fc4d36c3b65bb0b917605bc20",
+    "endpoint_readouts.csv": "2b6dbdd9fd9f4e97c0ff4a3ba6c237f1d0a32ce2e78babc02cb8fbb01eef31b5",
+    "generation_metrics.csv": "be6c4d9e7ae6a5ccd78181ee94ea177df745416e0345ef78e00c8deaf58480c0",
+    "job_costs.csv": "21decd1e5dd12e95750908554cc1e3d029def8d9bb7674cdf48b23e119b0ffb8",
+    "method_model_metrics.csv": "aac438d9c8e9c9194742ddc734c60a6551780880dba02a8205907b1e15ee2561",
+    "paired_comparisons.csv": "f7e806f0e8a3956ba62b07dc5a9172ac7674fdea1253359c937a06599b0e4ae4",
+    "publication.json": "0acfded140ecd56692138d0685884a1f101706f2ddf68eb6e672699db267b469",
+    "report.zh-CN.md": "8f74b740a6689db1583989008ce00ac0e103601f9823368125d49ab55f51706d",
+    "speaker_metrics.csv": "ee0626aac20c21c8b12521ecff947807cc84e6d14bcf15befb6ba90f01f75ef7",
+    "statistics_bundle.zip": "e97d32651a074d0d038599392c927425bf6af816421cf1aa31362a692b76ae6d",
+    "summary.json": "9e9c6e5340629d29d9b0ee12097eee651f8ff540ed74c9af91ab11e0fc2b861e",
+    "target_metrics.csv": "69d86071e11a9cb1a76dd6ea496afae8a498a6a5faba89d13e84a091011c3725",
+    "truncated_readouts.csv": "e2e4d029f921cd8d59477069bf37f2ce1f6273fc749ee558f8eb2d62bfe67091"
+  },
+  "raw_artifacts_not_published": [
+    "actual candidate waveforms",
+    "snapshot metadata",
+    "native token IDs and query-start logs",
+    "input and candidate stage seals",
+    "selected configuration and selection.json",
+    "actual model hashes/environment/device logs",
+    "internal/external timing logs"
+  ],
+  "verification_scope": "published CSV and text recomputation; no ASR or GPU rerun"
+}

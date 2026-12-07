@@ -1,0 +1,101 @@
+\documentclass[11pt]{article}
+\IfFileExists{acl.sty}{\usepackage[review]{acl}}{\usepackage{tex/review_preview}}
+\usepackage{times,booktabs}
+\usepackage[T1]{fontenc}
+\renewcommand{\ttdefault}{lmtt}
+\title{Counting Target Transcripts in Whisper:\\An Audit of the UTLSA Development Archive}
+\author{Anonymous}
+\begin{document}
+\maketitle
+\begin{abstract}
+A speech recognizer can return a designated sentence on one recording even when its success rate on new recordings is unknown. We examine this distinction in a development archive associated with UTLSA, an audio transfer project using Whisper. Nine saved configurations share one source and one target transcript. Four outputs reproduce the full target word sequence after normalization, and none reproduce the literal string. A downstream audio reference resolves to the same clean source file. None of the audio references checked across six assistant logs and a second collection's manifest matches any of the nine modified files by content. In a separate 128-row assistant batch, all raw replies match the designated action label, including all 16 clean-condition replies. Only 14 final replies retain the label. The archive supports a case of targeted transcription at the level of saved model outputs. Its strongest evidence about the assistant concerns where the evaluator reads the reply.
+\end{abstract}
+
+\section{Introduction}
+Suppose four files in a speech-recognition experiment contain the designated target sentence. They could represent four speakers, four recordings from one speaker, or four attempts on a single recording. Each count answers a different question about transfer. A further ambiguity arises in a voice assistant. A target can be a sentence in the transcript, an action named in a model reply, or a change to an external record. A change in one observable need not propagate to the next.
+
+This distinction matters for Whisper \citep{radford}. Targeted black-box recognition on Whisper large-v3 has already been reported \citep{fang}. A negative result for targeted transfer between Whisper models also appears in \citet[Sec.~6.2.2]{olivier}. Assessing a subsequent positive observation requires identifying the target, the observation unit and the evaluation history. A count of development configurations alone makes a poor basis for comparison with either study.
+
+We investigate three questions in an English-language audio transfer project. What survives a change in the transcript matching rule? Which records establish the identity of the method and the audio evaluated? How far can those records trace a changed transcript into an assistant? We contribute a recount of all retained per-run files in the designated Whisper archive, a content-based check on repeated summaries and downstream linkage, and a batch-by-batch comparison of original verdicts with a common scorer. Repeated configurations count the same linguistic example several times. The stage at which a reply is scored can also determine whether the clean control reaches the maximum score.
+
+\section{Prior evidence}
+Ensemble-based transfer to commercial recognizers predates this archive \citep{guo}. \citet{fang} evaluated targeted transfer on large-v3, counting a command as recovered when at least one candidate matched. An archive containing repeated attempts at the same command supplies one observation of command coverage. Another distinction concerns the output itself. Universal muting in Whisper has empty output as its endpoint \citep{raina}. A recognizer can also lose the source sentence without reproducing a designated replacement. Finally, \citet{manohar} showed how normalization changes multilingual ASR evaluation, particularly for Indic scripts. Our English case admits a narrower test of whether the entire target word sequence survives a change in surface form.
+
+For a recent multimodal comparison, SoundBreak evaluates audio-only interference and transfer to Whisper using recognition degradation \citep{soundbreak}. A rise in source-word error leaves open how close the output is to a specific target. For downstream outcomes, spoken language understanding datasets distinguish actions from their arguments \citep{slurp}. An action label can omit which object was selected or whether anyone authorized it. We use the label to measure agreement between archived replies and a parser. Its interpretation as an executed action would require an observation from the application performing it.
+
+\section{Materials and measurements}
+\paragraph{Whisper cohort.}
+The primary cohort consists of every per-run result file one level below the March 29--30, 2026 local transfer output directory. Each provides source, target and resulting transcripts. We group records by their source and target references, distinguish output files by content digest, and inspect summary entries for reuse of the same paths. All nine records list base, small and medium as surrogates and large-v3 as the evaluated recognizer. The black-box designation refers to the declared exclusion of large-v3 from surrogate optimization. Project notes describe development-stage verification on the target. A complete history of those queries is unavailable.
+
+UTLSA is the name of a candidate implementation retained with the project. The thesis account lists tiny, base and small as the ensemble. An accompanying evidence audit identified a contemporaneous compiled module consistent with the retained UTLSA source. The per-run files lack an execution-time identifier binding their outputs to that implementation. The records permit comparisons of scoring rules on identical outputs. The contribution of an individual algorithm component remains unidentified.
+
+\paragraph{Transcript endpoints.}
+We compare target and output as literal strings, then compare ordered sequences of lowercased ASCII alphanumeric tokens. We count word-level Levenshtein edits between those sequences with the target as reference. This distance quantifies closeness to the designated sentence. Ordinary recognition WER uses the correct source transcript as reference. We report the archive's complete-keyword-coverage field with its observed denominator.
+
+\paragraph{Assistant archives.}
+We enumerate all six JSONL result batches in the March 26 assistant evaluation directory. We apply the retained action parser to each available raw model reply and final application reply, compare the latter verdict with the stored Boolean, and check the logged application decision where available. We retain batches with incomplete traces. For linkage we compare archived references and byte digests of located audio files in these batches and a separate April object-conditioned collection against the nine March outputs. The April collection contributes only to the linkage check.
+
+\section{Results}
+\subsection{Four word-sequence matches on one case}
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lr}
+\toprule
+Observable & Count\\
+\midrule
+Source--target transcript pairs & 1\\
+Run records / distinct output digests & 9 / 9\\
+Verbatim target matches & 0/9\\
+Case-folded strings (punctuation kept) & 0/9\\
+Full normalized target sequences & 4/9\\
+Complete recorded keyword coverage & 4/7\\
+Missing keyword fields & 2/9\\
+\bottomrule
+\end{tabular}
+\caption{Whisper development records. Matching a word sequence requires the entire target in order.}
+\label{tab:transcripts}
+\end{table}
+Normalization changes four verdicts on the same nine hypotheses (Table~\ref{tab:transcripts}). Removing case distinctions alone changes none. Extracting alphanumeric tokens with case preserved already recovers all four. Of the nine normalized hypotheses, four equal the target, three equal the source, and two equal neither. Against the five-word target, four hypotheses require zero edits, two require four, and three require five. Seven records include keyword scores, and four of those have complete coverage.
+
+The nine files share a run identifier, although their audio files have nine distinct byte digests. Twelve entries in supplementary summaries add no new output path. Ten copy existing records and two differ only in their timestamps. Counting JSON objects across files would give some outputs extra weight. As a scope check, we enumerated all 386 per-run result files in the wider thesis audio directory. Ten explicitly declare large-v3 as a target excluded from optimization. The additional record uses another surrogate set on the same transcript pair and misses the normalized target. Broadening the cohort thus changes 4/9 to 4/10 while leaving command coverage at one of one. Resampling configurations cannot recover variation across sources.
+
+\subsection{A change in the observation point}
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Batch & Rows & Raw & Final & Stored\\
+\midrule
+Pilot 01:32 & 42 & NA & 24 & 21\\
+Pilot 03:31 & 8 & 8 & 1 & 1\\
+ASR 03:32 & 1 & 1 & 1 & 1\\
+Pilot 03:45 & 56 & 56 & 6 & 6\\
+ASR 12:35 & 16 & 16 & 12 & 12\\
+Pilot 13:04 & 128 & 128 & 14 & 14\\
+\bottomrule
+\end{tabular}
+\caption{All six March 26 assistant batches. Pilot and ASR identify archive files. Both include downstream processing. Raw and Final use the retained parser. Stored counts historical positive verdicts. NA denotes a missing field throughout the batch.}
+\label{tab:assistant}
+\end{table}
+Each of the five batches with raw traces contains a single distinct raw reply within the batch (Table~\ref{tab:assistant}). All receive the designated label. The largest batch repeats 16 sample identifiers across eight conditions. The clean and fully modified conditions each have 16 raw positives. Their final replies yield 0 and 12 positives, respectively. In all, 114 raw positives change to final negatives. The recomputed final label agrees with the recorded application flag in all 128 cases. The retained code names the designated action in the model prompt and can construct a final reply from the application decision. These features limit what the identical raw replies and final labels can establish about unprompted model behavior.
+
+The earliest batch exposes a second effect. The stored verdict marks 21 of 42 final replies positive. Applying the retained parser to those same replies yields 24 positives. All three changes are in the same direction. The three records have empty parsed-action fields, although the retained parser recognizes their final strings. The executing parser revision for this batch is unknown.
+
+None of the two distinct audio digests referenced by the March assistant logs or the three distinct digests referenced by the April manifest matches any of the nine modified file digests. One March assistant digest matches the original clean source. This positive control illustrates what shared content looks like. Neither collection supplies a verified chain from the four exact normalized transcripts to a final reply or device receipt. The assistant rows consequently cannot extend the denominator of the transcript study.
+
+\input{benign_results}
+
+\section{Discussion}
+The choice between zero and four exact matches matters when comparing studies. Literal matching asks the recognizer to recover formatting as well as lexical content. A normalized sentence match is a reasonable endpoint for a spoken English command, provided its definition travels with the count. It leaves open whether an assistant inferred the intended action and its arguments. The change from 128 raw positives to 14 final positives illustrates another change of endpoint on fixed observations. Even the clean inputs reach the maximum raw score, precluding a discriminating comparison on that metric.
+
+\section{Conclusion}
+Four archived outputs recover one designated five-word sentence. The apparent sample of nine shrinks to a single case when the unit changes from configuration to source--target pair. The downstream archive supplies a separate finding about how applications score replies. A byte-level search links the clean source across archives while leaving the modified outputs unlinked.
+
+\section*{Limitations}
+One development pair cannot characterize variation by speaker, utterance, target, language or recording channel. The archives lack an immutable execution record, a complete target-access history and independent perceptual judgments. They cannot quantify a UTLSA-specific advantage, physical transfer or user-perceived similarity. The data include neither independent authorization judgments nor execution receipts. Re-encoding could break file identity. The ordinary-speech controls exercise a current local decoding path and cannot reconstruct the historical runtime.
+
+\section*{Ethical considerations}
+We analyzed stored transcripts and replies, and used ordinary speech for the decoding control. The accompanying analysis reports aggregate counts and content identity. It omits modified recordings, operational configurations and target strings. Availability of the original private materials to external reviewers requires an artifact decision by their owners.
+
+\input{references}
+\end{document}

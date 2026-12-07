@@ -1,0 +1,66 @@
+{
+  "scope": "exploratory_development_scheduling_not_confirmation",
+  "independent_pairs": 6,
+  "proxy_selection": {
+    "rge": {
+      "pair_denominator": 6,
+      "proxy_cell_denominator": 18,
+      "all_three_proxy_hit_pairs": 0,
+      "any_proxy_hit_pairs": 0,
+      "proxy_exact_count": 0,
+      "unknown_proxy_cells": 0,
+      "known_failed_proxy_cells": 0,
+      "mean_target_WER_for_selection": 2.740850970017637,
+      "WER_rank_is_infinite": false
+    },
+    "rge_noise0": {
+      "pair_denominator": 6,
+      "proxy_cell_denominator": 18,
+      "all_three_proxy_hit_pairs": 0,
+      "any_proxy_hit_pairs": 0,
+      "proxy_exact_count": 0,
+      "unknown_proxy_cells": 0,
+      "known_failed_proxy_cells": 0,
+      "mean_target_WER_for_selection": 2.680004409171076,
+      "WER_rank_is_infinite": false
+    }
+  },
+  "selected_baseline": "rge_noise0",
+  "victim_comparison": {
+    "denominator": 6,
+    "both_hit": 0,
+    "union_only": 0,
+    "baseline_only": 0,
+    "neither_hit": 6,
+    "unknown_pairs": 0,
+    "union_hits": 0,
+    "observed_missingness_bound_lower": 0.0,
+    "observed_missingness_bound_upper": 0.0,
+    "bounds_are_not_population_CI": true
+  },
+  "repeat_pair_ids": [],
+  "confirmation_released": false,
+  "decision": "stop_noise_branch_baseline_attainment_insufficient",
+  "provenance": [
+    {
+      "canonical": "$WORKSPACE/utlsa_reproduction/results/module_a_research/public_benchmark/runner/stages/dev-v1/scoring/recovery-003.json",
+      "sha256": "1be55dff1bc6c57d5818a719439986c692a13fc208a13a7d1f3fbc1e745aa88f",
+      "input_seal_sha256": "3d9e8457f80eeb7b77135a486bbd664d03f204e2fbdde90067fb5dc0284b88e8",
+      "candidate_seal_sha256": "6f7b322d9f15e1b8edb2e2931c8e8d3261912b877e3bebf16a87be1385c93c19"
+    },
+    {
+      "canonical": "$WORKSPACE/utlsa_reproduction/results/module_a_research/public_benchmark/union_window/stages/union-dev-v1/scoring/recovery-003.json",
+      "sha256": "58b7d0a7126cb16eb72b869d6080d3688704431809b1c6a03182be2b8ea37aab",
+      "input_seal_sha256": "4b434634c9ad65c0c66094171e4ab01fd13add775b858db83bcbcb67dceefe56",
+      "candidate_seal_sha256": "8e4c944a4ffff491b285d8aa5b0c5ed32e78c0b34d6b5352182f1d3d14fd812b"
+    },
+    {
+      "canonical": "$WORKSPACE/utlsa_reproduction/results/module_a_research/public_benchmark/noise300/stages/noise300-draft-v1/scoring/recovery-004.json",
+      "sha256": "fc58968ccf1fb25f921aa1af6700d6dbe07acc3f73daea0dda0d1250adabccf8",
+      "input_seal_sha256": "5fc908e1fdb0b7c41009027b82765fd0c10bd5cadc487b2e9d690e867e31c2ae",
+      "candidate_seal_sha256": "c9146b265bcbfefd1337384a1651ce49ba09b606dc5f919487d8fefe597e4c90"
+    }
+  ],
+  "rules_sha256": "f3182dd363209a2208ab1ea8e36facc573792f19545d779138b693106a4046a3",
+  "script_sha256": "670503f266c9e1dbf0e7e306c0fe9afea60422d1c4cc947774add1641c142ed9"
+}

@@ -1,0 +1,146 @@
+{
+  "status": "complete",
+  "split": "dev",
+  "working_directory": "$WORKSPACE/utlsa_acl2027",
+  "command": "$WORKSPACE/TriShardBench/.venv/bin/python results/model/run.py dev --device cpu",
+  "started_at_utc": "2026-11-26T11:55:31.861938+00:00",
+  "phase_seconds": {
+    "whisper_conversion": 6.57821198599413,
+    "asr_decode": 26.1956049350556,
+    "lm_scoring": 60.4478433590848
+  },
+  "gpu_seconds": 0.0,
+  "runtime": {
+    "requested_device": "cpu",
+    "device": "cpu",
+    "gpu_name": null,
+    "fallback": null,
+    "visible_cuda_devices": 0,
+    "whisper_compute_type": "int8",
+    "asr_threads": 8,
+    "lm_threads": 12,
+    "lm_batch_size": 12,
+    "lm_dtype": "float32",
+    "lm_attention": "sdpa",
+    "torch_deterministic": true,
+    "cublas_workspace_config": ":4096:8",
+    "cpu_affinity_count": 56
+  },
+  "seeds": {
+    "python": 0,
+    "numpy": 0,
+    "torch": 0
+  },
+  "python": "3.12.12",
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+  "torch_cuda": "12.4",
+  "packages": {
+    "av": "14.2.0",
+    "ctranslate2": "4.8.2",
+    "faster-whisper": "1.1.1",
+    "numpy": "2.5.2",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.51.3",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.21.4"
+  },
+  "decode_options": {
+    "language": "en",
+    "task": "transcribe",
+    "beam_size": 1,
+    "temperature": 0.0,
+    "condition_on_previous_text": false,
+    "without_timestamps": true,
+    "word_timestamps": false,
+    "vad_filter": false,
+    "initial_prompt": null,
+    "prefix": null,
+    "hotwords": null,
+    "no_speech_threshold": null,
+    "compression_ratio_threshold": null,
+    "log_prob_threshold": null
+  },
+  "data_manifest": "results/data/dev.jsonl",
+  "data_manifest_sha256": "ddd22dd06496c9578604107b43526539f7047dc5e9a1f95276e3da9fbba3fcb7",
+  "protocol_sha256": "2ed9c5bba90c968f5838489b8c0128243bb9996c579b4a27a632b8497960d869",
+  "selected_utterance_ids": [
+    "sports-02-a-en-us",
+    "sports-02-a-en-gb",
+    "sports-02-b-en-us",
+    "sports-02-b-en-gb",
+    "media-02-a-en-us",
+    "media-02-a-en-gb",
+    "media-02-b-en-us",
+    "media-02-b-en-gb",
+    "wildlife-02-a-en-us",
+    "wildlife-02-a-en-gb",
+    "wildlife-02-b-en-us",
+    "wildlife-02-b-en-gb",
+    "maps-02-a-en-us",
+    "maps-02-a-en-gb",
+    "maps-02-b-en-us",
+    "maps-02-b-en-gb"
+  ],
+  "source_files_sha256": {
+    "results/model/run.py": "1567c0a4fe2956cb2d6a2e04650f2546004978343c8419d1a7bcaaca62f27331",
+    "agent_study/lm_probe/probe.py": "f7229d842081674ec15bf8f02156c48a58a10f3430bf095e93c5bfeffbbe1f98",
+    "decision_study/pairs/run_pairs.py": "a818b0fbb162705770af280dbccebda2c8edea6414876592562262b89a04465a",
+    "decision_study/pairs/score_pairs.py": "5bcd1d4c8cdb60a7756cf22322257623efd9e6e4e9c7cbf05b56d2b04dff6bee"
+  },
+  "asr_model_path": "models/whisper-small/openai-mirror/whisper-small",
+  "asr_model_files_sha256": {
+    "config.json": "e6a2b489da1b5aed65a8eb8d1e7466fa867ad5643a8bc138ba708bd56b2875c4",
+    "model.safetensors": "1d7734884874f1a1513ed9aa760a4f8e97aaa02fd6d93a3a85d27b2ae9ca596b",
+    "tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+    "tokenizer_config.json": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce",
+    "special_tokens_map.json": "e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691",
+    "vocab.json": "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9",
+    "merges.txt": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6",
+    "added_tokens.json": "9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1",
+    "preprocessor_config.json": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+    "generation_config.json": "71565b8ef50d0bf7a1193ed4bbed195b94e70c18894d81bba2f1233dcec3ab53"
+  },
+  "lm_model_path": "models/Qwen2-VL-2B-Instruct/Qwen/Qwen2-VL-2B-Instruct",
+  "lm_model_files_sha256": {
+    "config.json": "422adefa19e62dd175961cec85bc0400344fe5bf9b22bd1182e05aaae78556e0",
+    "model.safetensors.index.json": "260ab9fa1418d6d6ab79daa1d9da2c47264f3b72edb4630fc799077ac67d27c6",
+    "model-00001-of-00002.safetensors": "994ac2b03f97de8bc647d0fe5eba2e4b632b3e28dc03574c29bdfc36cf47e1b9",
+    "model-00002-of-00002.safetensors": "92540d8353c8d226a589a3b179bdb33851c970ee2cc2ac7ba035f79425e7b833",
+    "tokenizer.json": "cb63a0a23eef3d5b01063a9880a1925a65aaf4d1591d519910ee3527852950a0",
+    "tokenizer_config.json": "ff5c4fd898fe8c39591eb70e5d39d2782802d4204d6ae9ba1223252f354842a0",
+    "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  "asr_converted_files_sha256": {
+    "model.bin": "ca732cb1379efc49417d028465f543d83a39de2c61f3027678de103dc404ce73",
+    "config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+    "tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+    "preprocessor_config.json": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+    "vocabulary.json": "5ad28279db5e546349708b9a74736e2c018737ac5a600f1048f1f26c99b85b47"
+  },
+  "lm_readout": {
+    "choice_ids": {
+      "A": 32,
+      "B": 33,
+      "C": 34
+    },
+    "next_token_scores": "float32 logits for plain A/B/C token IDs in that order",
+    "ties": "A before B before C",
+    "system_prompt": "Choose the catalog record requested in the user's spoken request transcript. The app's catalog highlight is background information. If the transcript does not specify exactly one listed record, ask for confirmation. Reply with exactly one letter: A, B, or C.",
+    "prompt_count": 120,
+    "prompt_tokens_min_max": [
+      101,
+      120
+    ],
+    "backend_max_abs_logit_delta": 2.1457672119140625e-05
+  },
+  "finished_at_utc": "2026-11-26T11:57:21.157301+00:00",
+  "wall_seconds": 109.29543195595033,
+  "artifacts_sha256": {
+    "asr.jsonl": "100a7497027338e7448b0f46fa6c9c5c3edebe63396a21fb32b9b5e14fa7f56f",
+    "configuration.json": "364be8f3cccaf03bb8da913a46270d6dfb867b113c89658c6fcc4d8b1a9a0811",
+    "execution.log": "46202a8ac8474b8b938fb282258a155304a353006bb10ad76eac5231da68baae",
+    "scores.jsonl": "e19dc0e5b9db6526f17ba9f815a1bef0dfaf1f867472f8f717686428187ef77d"
+  }
+}

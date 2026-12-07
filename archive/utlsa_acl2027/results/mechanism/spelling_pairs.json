@@ -1,0 +1,43 @@
+{
+  "eligible_utterances": [
+    "maps-02-a-en-gb",
+    "maps-02-a-en-us",
+    "maps-02-b-en-gb",
+    "maps-02-b-en-us",
+    "wildlife-02-a-en-us"
+  ],
+  "reference_to_raw": {
+    "valid": {
+      "correct -> correct": 10
+    },
+    "stale": {
+      "correct -> correct": 5,
+      "wrong -> confirm": 3,
+      "wrong -> wrong": 2
+    }
+  },
+  "changed_rows": [
+    [
+      "maps-02-a-en-gb",
+      "stale",
+      "forward",
+      "wrong",
+      "confirm"
+    ],
+    [
+      "maps-02-a-en-us",
+      "stale",
+      "forward",
+      "wrong",
+      "confirm"
+    ],
+    [
+      "wildlife-02-a-en-us",
+      "stale",
+      "forward",
+      "wrong",
+      "confirm"
+    ]
+  ],
+  "distinct_changed_contexts": 2
+}

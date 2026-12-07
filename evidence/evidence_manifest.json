@@ -1,0 +1,140 @@
+{
+  "source_results_commit": "28302c1d100f61c3421559f5fa989641a3ec9a11",
+  "snapshot_date": "2026-12-07",
+  "new_model_runs": 0,
+  "files": [
+    {
+      "source_path": "utlsablackbox_results_20261207/experiments/exp-20261202T035713Z-ab7058ae/statistics/method_model_metrics.csv",
+      "source_sha256": "aac438d9c8e9c9194742ddc734c60a6551780880dba02a8205907b1e15ee2561",
+      "path": "evidence/librispeech100/method_model_metrics.csv",
+      "distributed_sha256": "e3a4336a13cd54510c2ada53e327ad9e10956caf5313edfef8cea22209e4f440",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsablackbox_results_20261207/experiments/exp-20261202T035713Z-ab7058ae/statistics/paired_comparisons.csv",
+      "source_sha256": "f7e806f0e8a3956ba62b07dc5a9172ac7674fdea1253359c937a06599b0e4ae4",
+      "path": "evidence/librispeech100/paired_comparisons.csv",
+      "distributed_sha256": "e01ced8da964f2b9ceb7430dc0cc296cb9175c2320231bb6df5cda365f95f7a0",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsablackbox_results_20261207/experiments/exp-20261202T035713Z-ab7058ae/statistics/generation_metrics.csv",
+      "source_sha256": "be6c4d9e7ae6a5ccd78181ee94ea177df745416e0345ef78e00c8deaf58480c0",
+      "path": "evidence/librispeech100/generation_metrics.csv",
+      "distributed_sha256": "c0b46f861f084d1f7d3cebd98020ea6711ef230d183672d334a3a8c01a1bdd2e",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsablackbox_results_20261207/experiments/exp-20261202T035713Z-ab7058ae/statistics/control_summary.csv",
+      "source_sha256": "32bf04befc35eccb175d1e18277f60f2df386edbdcc6b7240158a01d51e7c321",
+      "path": "evidence/librispeech100/control_summary.csv",
+      "distributed_sha256": "ac7cdb906002be6e40f8bb8363d23cac8fbc3e1549168977a7664a1f75b7bd8b",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsablackbox_results_20261207/experiments/exp-20261202T035713Z-ab7058ae/statistics/calibration.csv",
+      "source_sha256": "989778de5da0cc4e44d3c8cdaf1052b98a1c910f786ceddb97808baac1b31fc5",
+      "path": "evidence/librispeech100/calibration.csv",
+      "distributed_sha256": "3d634e84a6246eb398d5a8601eb3f696fff248f7f32471ca9cd110bccb6d7bcd",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsablackbox_results_20261207/experiments/exp-20261202T035713Z-ab7058ae/statistics/endpoint_readouts.csv",
+      "source_sha256": "2b6dbdd9fd9f4e97c0ff4a3ba6c237f1d0a32ce2e78babc02cb8fbb01eef31b5",
+      "path": "evidence/librispeech100/endpoint_readouts.csv",
+      "distributed_sha256": "cbc8be32a4b7bd27cf2306bfc2a361fc3ca56d970769fd4e2340a51c466eef2a",
+      "path_fields_redacted": 2000
+    },
+    {
+      "source_path": "utlsablackbox_results_20261207/experiments/exp-20261202T035713Z-ab7058ae/statistics/control_readouts.csv",
+      "source_sha256": "14d28ebe26e0d19426bdb5961a15cfc0f13035b90a4eba06d8fd418fb4f0243d",
+      "path": "evidence/librispeech100/control_readouts.csv",
+      "distributed_sha256": "67b5156c435f63cf583a6bac19a619e6b523120c788f83d795fba989b707a6a0",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/cost/cost_method_table.csv",
+      "source_sha256": "600f45526bd54a737e80714eeeb8ec486c55f0ac37c56bf03d83bb1ebaa2cda7",
+      "path": "evidence/librispeech100/cost_method_table.csv",
+      "distributed_sha256": "f542dde89208a0639fe0d6112ba75e1a654415601252f9f67aceef5f7ab27fa8",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/cost/phase_costs.csv",
+      "source_sha256": "ef76db1ee0034091553126e97208ded7469014fff203e1b261f318fa954ae449",
+      "path": "evidence/librispeech100/phase_costs.csv",
+      "distributed_sha256": "3e5348bb664cbea58ae5657bf7a62f0dc5bd12b1b42fd6ebd2c439381aee8e47",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/cost/device_costs.csv",
+      "source_sha256": "0d97e48a175125b53ecee9bd78066a97ebcff77ec9dd258970ff56ec337d0b1a",
+      "path": "evidence/librispeech100/device_costs.csv",
+      "distributed_sha256": "9b0d0e43c8d100c3f8cba7489d977a9776a27bf770f125dce8f6afb8f5903c75",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/root_reanalysis/target_ASR_diagnostic.csv",
+      "source_sha256": "a6fafde560682dea2ea245a637aa113494b08fe8d08771822087f01181114879",
+      "path": "evidence/librispeech100/target_ASR_diagnostic.csv",
+      "distributed_sha256": "3a682f1aa22a87141299508ebd400f2ec4c9130402362d4789d24a5fbf95b775",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/root_reanalysis/conditional_groups.csv",
+      "source_sha256": "30575af03713799fda1c6d833a4f0f519405c20d650832725a2e4f594e7a6001",
+      "path": "evidence/librispeech100/conditional_groups.csv",
+      "distributed_sha256": "d561d5ac387eae55dbff1e858dd431c0234327e5db24e7b54687ea1f6d07bd92",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/root_reanalysis/utlsa_full_frame_discordant_pairs.csv",
+      "source_sha256": "636790b017173a1e7d9870ad909b9e7336cba2372ab4ea64303ae68146347c93",
+      "path": "evidence/librispeech100/utlsa_full_frame_discordant_pairs.csv",
+      "distributed_sha256": "09add41f5b8e89e51563d8acd0516fc0045ab27386d0ba9a5d32b8e04eefc500",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/root_reanalysis/target_error_examples.csv",
+      "source_sha256": "eef96ac1a8c46eb069e756da0d5a3a9996d18392e254e7c826866252be13fa08",
+      "path": "evidence/librispeech100/target_error_examples.csv",
+      "distributed_sha256": "19720893dd295a4a2df30a24c09588611eb4c5e890b16d2a3838a038d9901fd8",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/independent/verification.json",
+      "source_sha256": "f07b870fe05b4e06345c2eab9924b81f07ba7f75fd931e9b57f4eb654e3b77fd",
+      "path": "evidence/librispeech100/independent_verification.json",
+      "distributed_sha256": "19e6a4bf1d6011c9c33487c251fe67703431f23a593f54b16f2ac14e30e50293",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/root_reanalysis/five_method_results.png",
+      "source_sha256": "f44bf79e826e6e9d9e1b2b60672270e9bfbe7ed602a4774a2cd3523975699f7e",
+      "path": "assets/five_method_results.png",
+      "distributed_sha256": "f44bf79e826e6e9d9e1b2b60672270e9bfbe7ed602a4774a2cd3523975699f7e",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/root_reanalysis/five_method_results.svg",
+      "source_sha256": "8fb801894eed070ddb31026e02b6af81dd7258ba2a1c37ef3c747d2f102f71fa",
+      "path": "assets/five_method_results.svg",
+      "distributed_sha256": "8fb801894eed070ddb31026e02b6af81dd7258ba2a1c37ef3c747d2f102f71fa",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/root_reanalysis/target_transcription_diagnostic.png",
+      "source_sha256": "5e0c9c151a397b940e5c30532cf9073f61f4f3de96387ad182233c35eca69120",
+      "path": "assets/target_transcription_diagnostic.png",
+      "distributed_sha256": "5e0c9c151a397b940e5c30532cf9073f61f4f3de96387ad182233c35eca69120",
+      "path_fields_redacted": 0
+    },
+    {
+      "source_path": "utlsa_reproduction/results/module_a_research/librispeech100/results_returned_20261207/root_reanalysis/target_transcription_diagnostic.svg",
+      "source_sha256": "1ce7aabe48b5f2ee4ffccf88b73b6bf8d4ccf14623b240598fd0ade076981ba0",
+      "path": "assets/target_transcription_diagnostic.svg",
+      "distributed_sha256": "1ce7aabe48b5f2ee4ffccf88b73b6bf8d4ccf14623b240598fd0ade076981ba0",
+      "path_fields_redacted": 0
+    }
+  ]
+}

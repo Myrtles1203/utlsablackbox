@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "sealed_at_utc": "2026-11-26T13:01:58.010015+00:00",
+  "command": "$WORKSPACE/TriShardBench/.venv/bin/python results/mechanism/confirmation/data/make_panel.py generate --prereg-sha256 b3c04f6c320b71ff911690b1432e2677a918fd555e4553bcb8865685e420b61f",
+  "python": "3.12.12",
+  "cpu_wall_seconds": 8.978538932045922,
+  "gpu_seconds": 0.0,
+  "preregistration_sha256": "b3c04f6c320b71ff911690b1432e2677a918fd555e4553bcb8865685e420b61f",
+  "intent_seal_sha256": "985248ac71b57e89b6851dc05e4afe26287babd04a30ec57f1f7b71abab9fcd2",
+  "manifest_sha256": "fe8e0cc6d005a21640e4aaa23505e25b3612af10c10cc26e0814c3135f7354b4",
+  "input_sha256": {
+    "results/mechanism/confirmation/data/make_panel.py": "17a308c6f7414687cf62a9c5dadcec3057a9b5c1741c1ad7d48b66d077d655ea",
+    "results/mechanism/confirmation/preregistration.md": "b3c04f6c320b71ff911690b1432e2677a918fd555e4553bcb8865685e420b61f",
+    "results/mechanism/confirmation/data/templates.json": "a13f48e8ae62e233e00ec40d92d53a26288b2691724bbcdbf3c21c8f4067f34a",
+    "results/mechanism/confirmation/data/template_review.json": "7414488ce8fe20d0cae5ca1a98f5c97a55442fe0371e526d61903d3658f1d8d4",
+    "results/data/frames.json": "91a5d4caa40f23654de02b6d3de6d4a67151b08e76d64ec2ab0b617d03d4ca74",
+    "results/data/split_seal.json": "c2088b078d4bfb9f14f8509eb7c8cd0325dd1fc2a1f05aa924479c768572440d",
+    "decision_study/pairs/manifest.json": "61c360ff569755b9e7180ccc20fec0186c2d210461200ea254110d92c2186a3f",
+    "decision_study/pairs/run/predecode.json": "6e3d9f6ebca1a55b6962467ba8440afad2027f5c8c4eca75aa52df91853fb8d7",
+    "decision_study/pairs/make_manifest.py": "8ebbb9a5bb3a4430a75d9cd3ee5bebf4bef5c85e061e05400de4446c2aae280a",
+    "agent_study/lm_probe/run/freeze.json": "61fed68570060a011c9036c8ab59d966493a6f547c45df0b85a9b8ae8db592e8",
+    "agent_study/grounding/cases.jsonl": "5349445510c88ac0081d45250969d091eda02bb0690295a7fe1b251cafb44b7e",
+    "results/data/pilot.jsonl": "435c35a2b5a76b619e4ae7bffdee2782993d299c663eb63daaec66624d4a96f5",
+    "results/data/train.jsonl": "dad6504cbd1068b33b0b2fd0a436c2a825e338176f81fcdd2297f1c0e7029071",
+    "results/data/dev.jsonl": "ddd22dd06496c9578604107b43526539f7047dc5e9a1f95276e3da9fbba3fcb7",
+    "results/data/test.jsonl": "d74c7ebdb4e8df03628bd2eac22477db8a5931b3ed6747879d764fee7cf5cfae"
+  },
+  "archive_counts": {
+    "templates": 54,
+    "texts": 326,
+    "utterance_ids": 344,
+    "request_ids": 124,
+    "frame_ids": 54,
+    "waveforms": 344
+  },
+  "synthesis": {
+    "binary": "/usr/bin/espeak",
+    "binary_sha256": "794b295117eb49ddc031d9c52a62ecc264df1bb0266a8977c635e4e5660e79f4",
+    "version": "eSpeak text-to-speech: 1.48.03  04.Mar.14  Data at: /usr/lib/x86_64-linux-gnu/espeak-data",
+    "voices": [
+      "en-us",
+      "en-gb"
+    ],
+    "words_per_minute": [
+      145,
+      175
+    ],
+    "retry_log": []
+  },
+  "counts": {
+    "families": 60,
+    "recordings": 480,
+    "by_domain": {
+      "maps": 80,
+      "media": 80,
+      "sports": 80,
+      "transit": 80,
+      "weather": 80,
+      "wildlife": 80
+    }
+  }
+}

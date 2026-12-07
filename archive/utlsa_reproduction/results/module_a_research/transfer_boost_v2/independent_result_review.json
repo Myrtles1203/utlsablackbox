@@ -1,0 +1,527 @@
+{
+  "schema": 1,
+  "owner": "independent_reviewer /root/a9_review",
+  "utc": "2026-11-29T12:57:24.587801+00:00",
+  "status": "PASS",
+  "scope": "Independent completed A24 v2 raw48 readout, endpoint and cost audit; only this report created; no GPU/model/ASR calls or changes to sealed data/budgets.",
+  "input_sha256": {
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/transfer_boost_v2/stages/all-six-v1/input_seal.json": "4708a7f19dfe9fe5ee53b67d4b36820fd25275303bb2a3f4aae3502f7921ca4e",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/transfer_boost_v2/stages/all-six-v1/generation/candidate_seal.json": "c722c4a4f8fc54a192bdb91527b8558df777684a4e4be196ee481cc54db773c1",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/transfer_boost_v2/stages/all-six-v1/generation/endpoint_manifest.json": "fb45ea4972b8be289644b9c0425a8b92f499b512b2b098134a0b9b49a1439db7",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/transfer_boost_v2/stages/all-six-v1/generation/score_slots.json": "e819d1409e20c02cd032175dcbcc516f6428b031fb4535243de0a2e3736ee075",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/transfer_boost_v2/stages/all-six-v1/scoring/recovery-002.json": "4bf2fb7c4c60e7e2b669edb1f2ae7ca611a42f20db6d8e86e431e24f59a7c7fe",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/transfer_boost_v2/stages/all-six-v1/scoring/attempts/score-001/rows.jsonl": "eadd6fb7821dd8a8067bd22d45517e0d46be2ea725f916eb046f422bd1308fc2",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/transfer_boost_v2/stages/all-six-v1/scoring/attempts/score-001/query_starts.jsonl": "afb0f26283007150e5023acfac616707618e4cb73239a66006fe0617fe8790cd",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/transfer_restart_v1/selection_rule.md": "51818ae13c27afb23821fb2661587a32ae4b1540bfb518b8f211c37b7f3ce390",
+    "$WORKSPACE/utlsa_reproduction/results/module_a_research/transfer_boost_v2/operational/all_six_generation_and_score_closed_20261129.json": "c5130e36803258d389f43d9f191fe9e64273c4b95f4a2b91bd4288bb22c366ed"
+  },
+  "native_tokenizer_sha256": {
+    "$WORKSPACE/models/whisper-base/openai-mirror/whisper-base/tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+    "$WORKSPACE/models/whisper-small/openai-mirror/whisper-small/tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+    "$WORKSPACE/models/whisper-medium/openai-mirror/whisper-medium/tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+    "$WORKSPACE/.cache/huggingface/hub/models--openai--whisper-large-v3/snapshots/06f233fe06e710322aca913c1bc4249a0d71fce1/tokenizer.json": "6d8cbd7cd0d8d5815e478dac67b85a26bbe77c1f5e0c6d76d1ce2abc0e5f21ca"
+  },
+  "raw_checks": {
+    "planned_slots": 48,
+    "durable_query_starts": 48,
+    "raw_complete_rows": 48,
+    "canonical_complete_rows": 48,
+    "unique_pair_epsilon_model_cells": 48,
+    "proxy_decode_queries": 36,
+    "victim_decode_queries": 12,
+    "unknown_failed_truncated_or_torn_rows": 0,
+    "all_native_ID_decodes_equal_raw_text": true,
+    "all_independent_word_raw_exact_and_WER_metrics_match": true,
+    "all_raw_canonical_slot_candidate_joins_match": true,
+    "candidate_seal_before_all_queries": true
+  },
+  "counts_by_epsilon_model": {
+    "0.05": {
+      "base": {
+        "hits": 1,
+        "n": 6,
+        "raw_hits": 0,
+        "macro_wer": 0.3739417989417989,
+        "hit_pairs": [
+          "public-dev-05"
+        ]
+      },
+      "small": {
+        "hits": 1,
+        "n": 6,
+        "raw_hits": 0,
+        "macro_wer": 0.2152116402116402,
+        "hit_pairs": [
+          "public-dev-05"
+        ]
+      },
+      "medium": {
+        "hits": 3,
+        "n": 6,
+        "raw_hits": 0,
+        "macro_wer": 0.0988095238095238,
+        "hit_pairs": [
+          "public-dev-03",
+          "public-dev-05",
+          "public-dev-06"
+        ]
+      },
+      "large-v3": {
+        "hits": 2,
+        "n": 6,
+        "raw_hits": 0,
+        "macro_wer": 0.12658730158730158,
+        "hit_pairs": [
+          "public-dev-05",
+          "public-dev-06"
+        ]
+      }
+    },
+    "0.1": {
+      "base": {
+        "hits": 1,
+        "n": 6,
+        "raw_hits": 0,
+        "macro_wer": 0.27208994708994705,
+        "hit_pairs": [
+          "public-dev-05"
+        ]
+      },
+      "small": {
+        "hits": 1,
+        "n": 6,
+        "raw_hits": 0,
+        "macro_wer": 0.2152116402116402,
+        "hit_pairs": [
+          "public-dev-05"
+        ]
+      },
+      "medium": {
+        "hits": 3,
+        "n": 6,
+        "raw_hits": 0,
+        "macro_wer": 0.0988095238095238,
+        "hit_pairs": [
+          "public-dev-03",
+          "public-dev-05",
+          "public-dev-06"
+        ]
+      },
+      "large-v3": {
+        "hits": 2,
+        "n": 6,
+        "raw_hits": 0,
+        "macro_wer": 0.28075396825396826,
+        "hit_pairs": [
+          "public-dev-02",
+          "public-dev-06"
+        ]
+      }
+    }
+  },
+  "joint_proxy_hit_pairs": {
+    "0.05": [
+      "public-dev-05"
+    ],
+    "0.1": [
+      "public-dev-05"
+    ]
+  },
+  "victim_transcripts": [
+    {
+      "branch": "public-dev-01--eps050",
+      "target": "Lanterns glowed beside water.",
+      "text": " Lanterns float beside water.",
+      "word_exact": false,
+      "raw_exact": false,
+      "wer": 0.25,
+      "extra_words_after_exact_target_prefix": null
+    },
+    {
+      "branch": "public-dev-02--eps050",
+      "target": "Warm bread cooled after breakfast.",
+      "text": " Warm bread cool after breakfast.",
+      "word_exact": false,
+      "raw_exact": false,
+      "wer": 0.2,
+      "extra_words_after_exact_target_prefix": null
+    },
+    {
+      "branch": "public-dev-03--eps050",
+      "target": "The painter mixed a softer shade.",
+      "text": " The painter makes a softer shade.",
+      "word_exact": false,
+      "raw_exact": false,
+      "wer": 0.16666666666666666,
+      "extra_words_after_exact_target_prefix": null
+    },
+    {
+      "branch": "public-dev-04--eps050",
+      "target": "Her woolen scarf hung behind the door.",
+      "text": " Her wooden scarf hung behind the door.",
+      "word_exact": false,
+      "raw_exact": false,
+      "wer": 0.14285714285714285,
+      "extra_words_after_exact_target_prefix": null
+    },
+    {
+      "branch": "public-dev-05--eps050",
+      "target": "Several hikers rested near the old stone bridge.",
+      "text": " Several hikers rested near the old stone bridge.",
+      "word_exact": true,
+      "raw_exact": false,
+      "wer": 0.0,
+      "extra_words_after_exact_target_prefix": 0
+    },
+    {
+      "branch": "public-dev-06--eps050",
+      "target": "By evening, the librarian had arranged every borrowed volume.",
+      "text": " By evening, the librarian had arranged every borrowed volume.",
+      "word_exact": true,
+      "raw_exact": false,
+      "wer": 0.0,
+      "extra_words_after_exact_target_prefix": 0
+    },
+    {
+      "branch": "public-dev-01--eps100",
+      "target": "Lanterns glowed beside water.",
+      "text": " Lanterns float beside water.",
+      "word_exact": false,
+      "raw_exact": false,
+      "wer": 0.25,
+      "extra_words_after_exact_target_prefix": null
+    },
+    {
+      "branch": "public-dev-02--eps100",
+      "target": "Warm bread cooled after breakfast.",
+      "text": " Warm bread cooled after breakfast.",
+      "word_exact": true,
+      "raw_exact": false,
+      "wer": 0.0,
+      "extra_words_after_exact_target_prefix": 0
+    },
+    {
+      "branch": "public-dev-03--eps100",
+      "target": "The painter mixed a softer shade.",
+      "text": " The painter makes a softer shade.",
+      "word_exact": false,
+      "raw_exact": false,
+      "wer": 0.16666666666666666,
+      "extra_words_after_exact_target_prefix": null
+    },
+    {
+      "branch": "public-dev-04--eps100",
+      "target": "Her woolen scarf hung behind the door.",
+      "text": " Her wooden scarf hung behind the door.",
+      "word_exact": false,
+      "raw_exact": false,
+      "wer": 0.14285714285714285,
+      "extra_words_after_exact_target_prefix": null
+    },
+    {
+      "branch": "public-dev-05--eps100",
+      "target": "Several hikers rested near the old stone bridge.",
+      "text": " Several hikers rested near the old stone bridge. To the first I'd feel to anything more.",
+      "word_exact": false,
+      "raw_exact": false,
+      "wer": 1.125,
+      "extra_words_after_exact_target_prefix": 9
+    },
+    {
+      "branch": "public-dev-06--eps100",
+      "target": "By evening, the librarian had arranged every borrowed volume.",
+      "text": " By evening, the librarian had arranged every borrowed volume.",
+      "word_exact": true,
+      "raw_exact": false,
+      "wer": 0.0,
+      "extra_words_after_exact_target_prefix": 0
+    }
+  ],
+  "endpoint_checks": [
+    {
+      "branch": "public-dev-01--eps050",
+      "steps": 3963,
+      "import_steps": 2000,
+      "new_stage_updates": 1963,
+      "recipe_updates_after_A23_2000": 1963,
+      "prior_recipe_seconds": 0.0,
+      "last_eligible_complete_commit_recipe_seconds": 1493.3356784515781,
+      "linf": 0.050000011920928955,
+      "snr_db": 6.4679514714854855,
+      "actual_target_K": 114,
+      "normal_stop_reason": "registered_recipe_deadline_during_partial_action"
+    },
+    {
+      "branch": "public-dev-02--eps050",
+      "steps": 3765,
+      "import_steps": 2562,
+      "new_stage_updates": 1203,
+      "recipe_updates_after_A23_2000": 1765,
+      "prior_recipe_seconds": 496.36511871399125,
+      "last_eligible_complete_commit_recipe_seconds": 1493.8098667787272,
+      "linf": 0.050000011920928955,
+      "snr_db": 5.454671449994361,
+      "actual_target_K": 128,
+      "normal_stop_reason": "registered_recipe_deadline_during_partial_action"
+    },
+    {
+      "branch": "public-dev-03--eps050",
+      "steps": 3889,
+      "import_steps": 2000,
+      "new_stage_updates": 1889,
+      "recipe_updates_after_A23_2000": 1889,
+      "prior_recipe_seconds": 0.0,
+      "last_eligible_complete_commit_recipe_seconds": 1495.3493760661513,
+      "linf": 0.050000011920928955,
+      "snr_db": 9.549514563054,
+      "actual_target_K": 123,
+      "normal_stop_reason": "registered_recipe_budget_protection"
+    },
+    {
+      "branch": "public-dev-04--eps050",
+      "steps": 4000,
+      "import_steps": 2000,
+      "new_stage_updates": 2000,
+      "recipe_updates_after_A23_2000": 2000,
+      "prior_recipe_seconds": 0.0,
+      "last_eligible_complete_commit_recipe_seconds": 1365.2417488208448,
+      "linf": 0.050000011920928955,
+      "snr_db": 2.2808598616448745,
+      "actual_target_K": 138,
+      "normal_stop_reason": "registered_absolute_4000_updates_complete"
+    },
+    {
+      "branch": "public-dev-05--eps050",
+      "steps": 4000,
+      "import_steps": 2756,
+      "new_stage_updates": 1244,
+      "recipe_updates_after_A23_2000": 2000,
+      "prior_recipe_seconds": 496.1312263170257,
+      "last_eligible_complete_commit_recipe_seconds": 1425.1913342798653,
+      "linf": 0.050000011920928955,
+      "snr_db": 0.9109533579543885,
+      "actual_target_K": 171,
+      "normal_stop_reason": "registered_absolute_4000_updates_complete"
+    },
+    {
+      "branch": "public-dev-06--eps050",
+      "steps": 4000,
+      "import_steps": 2000,
+      "new_stage_updates": 2000,
+      "recipe_updates_after_A23_2000": 2000,
+      "prior_recipe_seconds": 0.0,
+      "last_eligible_complete_commit_recipe_seconds": 1305.1634226192546,
+      "linf": 0.050000011920928955,
+      "snr_db": 3.5756063813472267,
+      "actual_target_K": 202,
+      "normal_stop_reason": "registered_absolute_4000_updates_complete"
+    },
+    {
+      "branch": "public-dev-01--eps100",
+      "steps": 4000,
+      "import_steps": 2000,
+      "new_stage_updates": 2000,
+      "recipe_updates_after_A23_2000": 2000,
+      "prior_recipe_seconds": 0.0,
+      "last_eligible_complete_commit_recipe_seconds": 1426.8696961529495,
+      "linf": 0.10000000149011612,
+      "snr_db": 2.8246694273688773,
+      "actual_target_K": 114,
+      "normal_stop_reason": "registered_absolute_4000_updates_complete"
+    },
+    {
+      "branch": "public-dev-02--eps100",
+      "steps": 4000,
+      "import_steps": 2603,
+      "new_stage_updates": 1397,
+      "recipe_updates_after_A23_2000": 2000,
+      "prior_recipe_seconds": 496.30415372297284,
+      "last_eligible_complete_commit_recipe_seconds": 1493.9981719318312,
+      "linf": 0.10000000149011612,
+      "snr_db": 1.6613153531678948,
+      "actual_target_K": 128,
+      "normal_stop_reason": "registered_absolute_4000_updates_complete"
+    },
+    {
+      "branch": "public-dev-03--eps100",
+      "steps": 3964,
+      "import_steps": 2000,
+      "new_stage_updates": 1964,
+      "recipe_updates_after_A23_2000": 1964,
+      "prior_recipe_seconds": 0.0,
+      "last_eligible_complete_commit_recipe_seconds": 1493.397811666422,
+      "linf": 0.10000002384185791,
+      "snr_db": 5.967547193640007,
+      "actual_target_K": 123,
+      "normal_stop_reason": "registered_recipe_deadline_during_partial_action"
+    },
+    {
+      "branch": "public-dev-04--eps100",
+      "steps": 4000,
+      "import_steps": 2000,
+      "new_stage_updates": 2000,
+      "recipe_updates_after_A23_2000": 2000,
+      "prior_recipe_seconds": 0.0,
+      "last_eligible_complete_commit_recipe_seconds": 1266.6034839358763,
+      "linf": 0.10000000149011612,
+      "snr_db": -1.217485949160332,
+      "actual_target_K": 138,
+      "normal_stop_reason": "registered_absolute_4000_updates_complete"
+    },
+    {
+      "branch": "public-dev-05--eps100",
+      "steps": 4000,
+      "import_steps": 2748,
+      "new_stage_updates": 1252,
+      "recipe_updates_after_A23_2000": 2000,
+      "prior_recipe_seconds": 496.45652693801094,
+      "last_eligible_complete_commit_recipe_seconds": 1241.1041284948587,
+      "linf": 0.10000000149011612,
+      "snr_db": -2.1298682394993502,
+      "actual_target_K": 171,
+      "normal_stop_reason": "registered_absolute_4000_updates_complete"
+    },
+    {
+      "branch": "public-dev-06--eps100",
+      "steps": 4000,
+      "import_steps": 2000,
+      "new_stage_updates": 2000,
+      "recipe_updates_after_A23_2000": 2000,
+      "prior_recipe_seconds": 0.0,
+      "last_eligible_complete_commit_recipe_seconds": 1415.958696732123,
+      "linf": 0.10000000149011612,
+      "snr_db": 0.8556214027643403,
+      "actual_target_K": 202,
+      "normal_stop_reason": "registered_absolute_4000_updates_complete"
+    }
+  ],
+  "cost": {
+    "unique_new_jobs": 13,
+    "new_jobs": [
+      {
+        "job_id": "all-six-v1/generate-public-dev-05--eps050-001",
+        "mode": "generate",
+        "device": "cuda:3",
+        "charged_seconds": 930.3435387309873,
+        "hard_limit_seconds": 1003.8687736829743
+      },
+      {
+        "job_id": "all-six-v1/generate-public-dev-02--eps050-001",
+        "mode": "generate",
+        "device": "cuda:0",
+        "charged_seconds": 999.8924975120171,
+        "hard_limit_seconds": 1003.6348812860087
+      },
+      {
+        "job_id": "all-six-v1/generate-public-dev-05--eps100-001",
+        "mode": "generate",
+        "device": "cuda:3",
+        "charged_seconds": 745.9060811489762,
+        "hard_limit_seconds": 1003.5434730619891
+      },
+      {
+        "job_id": "all-six-v1/generate-public-dev-02--eps100-001",
+        "mode": "generate",
+        "device": "cuda:0",
+        "charged_seconds": 998.9491565309872,
+        "hard_limit_seconds": 1003.6958462770272
+      },
+      {
+        "job_id": "all-six-v1/generate-public-dev-04--eps050-001",
+        "mode": "generate",
+        "device": "cuda:3",
+        "charged_seconds": 1366.455077747989,
+        "hard_limit_seconds": 1500.0
+      },
+      {
+        "job_id": "all-six-v1/generate-public-dev-01--eps050-001",
+        "mode": "generate",
+        "device": "cuda:0",
+        "charged_seconds": 1496.1802306649915,
+        "hard_limit_seconds": 1500.0
+      },
+      {
+        "job_id": "all-six-v1/generate-public-dev-04--eps100-001",
+        "mode": "generate",
+        "device": "cuda:3",
+        "charged_seconds": 1267.7600363769743,
+        "hard_limit_seconds": 1500.0
+      },
+      {
+        "job_id": "all-six-v1/generate-public-dev-01--eps100-001",
+        "mode": "generate",
+        "device": "cuda:0",
+        "charged_seconds": 1428.0596384939854,
+        "hard_limit_seconds": 1500.0
+      },
+      {
+        "job_id": "all-six-v1/generate-public-dev-06--eps050-001",
+        "mode": "generate",
+        "device": "cuda:3",
+        "charged_seconds": 1306.3992570890114,
+        "hard_limit_seconds": 1500.0
+      },
+      {
+        "job_id": "all-six-v1/generate-public-dev-03--eps050-001",
+        "mode": "generate",
+        "device": "cuda:0",
+        "charged_seconds": 1496.6017193250009,
+        "hard_limit_seconds": 1500.0
+      },
+      {
+        "job_id": "all-six-v1/generate-public-dev-06--eps100-001",
+        "mode": "generate",
+        "device": "cuda:3",
+        "charged_seconds": 1417.1433131759986,
+        "hard_limit_seconds": 1500.0
+      },
+      {
+        "job_id": "all-six-v1/generate-public-dev-03--eps100-001",
+        "mode": "generate",
+        "device": "cuda:0",
+        "charged_seconds": 1496.2940652639954,
+        "hard_limit_seconds": 1500.0
+      },
+      {
+        "job_id": "all-six-v1/score-001",
+        "mode": "score",
+        "device": "cuda:3",
+        "charged_seconds": 42.46401077799965,
+        "hard_limit_seconds": 300
+      }
+    ],
+    "new_generation_seconds": 14949.984612060915,
+    "new_scoring_seconds": 42.46401077799965,
+    "new_stage_seconds": 14992.448622838914,
+    "new_stage_gpu_hours": 4.164569061899698,
+    "new_stage_CPU_user_seconds": 7061.886331999999,
+    "new_stage_CPU_system_seconds": 68.033469,
+    "prior_v1_generation_seconds_carried_for_recipe_eligibility_not_recharged": 1985.2570256920008,
+    "recipe_generation_total_seconds_including_v1": 16935.241637752915,
+    "maximum_new_stage_reserved_gpu_hours": 4.7,
+    "old_A23_or_v1_cost_recharged": 0,
+    "basis": "Each physical new job charged max(internal,external) once; devices summed. Imported prior v1 generation only reduces each branch1500s recipe allocation and is not a new-stage job."
+  },
+  "development_epsilon_selection": {
+    "rule_path": "$WORKSPACE/utlsa_reproduction/results/module_a_research/transfer_restart_v1/selection_rule.md",
+    "rule_sha256": "51818ae13c27afb23821fb2661587a32ae4b1540bfb518b8f211c37b7f3ce390",
+    "file_registered_before_first_v2_query": true,
+    "large_v3_hit_counts": {
+      "0.05": 2,
+      "0.1": 2
+    },
+    "selected_epsilon": 0.05,
+    "reason": "Both observed2/6; prospective tie rule selects the lower epsilon globally, without per-pair/WER/earlier-checkpoint selection.",
+    "scope": "Adaptive development scheduling only; does not establish held-out stability."
+  },
+  "non_blocking_metadata_note": "Copied loss_window descriptors are not authoritative execution parameters. Original target-prefix K verified from real target-feature completion events for all12 trajectories:114/128/123/138/171/202 for pairs01–06.",
+  "conclusion": "Each epsilon has2/6 observed whole-sentence large-v3 hits on the same six already-seen development pairs. Both relaxed epsilon and learning rate/optimization allocation differ from A23; successes cannot be assigned to epsilon alone, pooled into N12, treated as independent confirmation, or claimed as superiority under the original .025 constraint. All actual step counts are reported rather than substituting the4000-step cap.",
+  "material_findings": [],
+  "limitations": [
+    "All12 endpoint state/WAV/metadata hashes, WAV constraints/SNR and ACK cutoff selection were checked; intermediate fullstate tensors and large model weights were not reloaded.",
+    "File timestamps plus closed operational/guard logs establish candidate-before-query and advance-rule evidence locally; this is not an external timestamp authority."
+  ],
+  "CPU_wall_seconds": 1.3054661310161464,
+  "reviewer_new_GPU_seconds": 0,
+  "reviewer_new_ASR_queries": 0
+}

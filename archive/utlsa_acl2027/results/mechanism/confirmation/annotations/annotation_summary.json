@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "all": {
+      "recordings": 480,
+      "families": 60
+    },
+    "included": {
+      "recordings": 432,
+      "families": 59
+    },
+    "excluded": {
+      "recordings": 48,
+      "families": 20
+    },
+    "corrected": {
+      "recordings": 5,
+      "families": 4
+    },
+    "normalized": {
+      "recordings": 0,
+      "families": 0
+    },
+    "both": {
+      "recordings": 0,
+      "families": 0
+    }
+  },
+  "excluded_by_status": {
+    "missing": 32,
+    "unsupported": 14,
+    "ambiguous": 2
+  },
+  "inclusion_agreement": 478,
+  "both_unique": 430,
+  "span_value_agreement_among_both_unique": 430,
+  "disagreements": 4,
+  "adjudicated_sha256": "e47872dd568e849b7d84f6204247390f8de3252a65a3c226b831642c069031d7",
+  "edits_sha256": "d2a119cd82788a009914710033e3d772fc4d22456b565e62ef9bc0cc151f53e0"
+}

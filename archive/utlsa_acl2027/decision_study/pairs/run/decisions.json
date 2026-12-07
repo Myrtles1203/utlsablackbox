@@ -1,0 +1,4804 @@
+{
+  "rows": [
+    {
+      "recording_id": "identifier-01-01-en-us-1",
+      "pair_id": "identifier-01-01",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "13",
+      "options": [
+        "13",
+        "30"
+      ],
+      "audio_sha256": "96027999070a2c60395697e35ba9b3748845bd9957c15e6b5b3570be5c11bebb",
+      "transcripts": {
+        "whisper-base": "Show the Library catalog entry for item 13.",
+        "whisper-small": "Show the library catalog entry for item 13."
+      },
+      "predictions": {
+        "whisper-base": "13",
+        "whisper-small": "13"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.375888928771019,
+        "whisper-small": -0.14539356529712677
+      }
+    },
+    {
+      "recording_id": "identifier-01-01-en-us-2",
+      "pair_id": "identifier-01-01",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "30",
+      "options": [
+        "13",
+        "30"
+      ],
+      "audio_sha256": "9ea0dae7e1ca7f322f4ea9207f7e709138bd6314940471a0cc40af72ed391f4b",
+      "transcripts": {
+        "whisper-base": "show the library catalog entry for item 3.",
+        "whisper-small": "Show the library catalog entry for item 30."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "30"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3746257692575455,
+        "whisper-small": -0.12341622859239579
+      }
+    },
+    {
+      "recording_id": "identifier-01-01-en-gb-1",
+      "pair_id": "identifier-01-01",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "13",
+      "options": [
+        "13",
+        "30"
+      ],
+      "audio_sha256": "e48aad7103af9758b469bde6412eae88aa5a0377f0204d29eb80b42cdb22af39",
+      "transcripts": {
+        "whisper-base": "Show the Library Cut, a Login 3 4 item 13.",
+        "whisper-small": "Show the library catalog entry for item 13."
+      },
+      "predictions": {
+        "whisper-base": "13",
+        "whisper-small": "13"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.815236142703465,
+        "whisper-small": -0.17437228560447693
+      }
+    },
+    {
+      "recording_id": "identifier-01-01-en-gb-2",
+      "pair_id": "identifier-01-01",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "30",
+      "options": [
+        "13",
+        "30"
+      ],
+      "audio_sha256": "6d4b2483296925e7df378635d88cf5b93003def80476660ade211e717ed73f1e",
+      "transcripts": {
+        "whisper-base": "Show the Library catalog entry for item 30.",
+        "whisper-small": "Show the library catalog entry for item 30."
+      },
+      "predictions": {
+        "whisper-base": "30",
+        "whisper-small": "30"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.495753014087677,
+        "whisper-small": -0.15838527381420137
+      }
+    },
+    {
+      "recording_id": "identifier-01-02-en-us-1",
+      "pair_id": "identifier-01-02",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "34",
+      "options": [
+        "34",
+        "43"
+      ],
+      "audio_sha256": "8d59ac451d5ca1d9e0c6c251952559e9943c101dae14dafd4f19413f82e73857",
+      "transcripts": {
+        "whisper-base": "Show the library catalog entry for item 34.",
+        "whisper-small": "Show the library catalog entry for item 34."
+      },
+      "predictions": {
+        "whisper-base": "34",
+        "whisper-small": "34"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.23860778510570527,
+        "whisper-small": -0.1527494430541992
+      }
+    },
+    {
+      "recording_id": "identifier-01-02-en-us-2",
+      "pair_id": "identifier-01-02",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "43",
+      "options": [
+        "34",
+        "43"
+      ],
+      "audio_sha256": "5665c5fcacf44e86571e229a77e29fc4bd91b1079b8de80ce0f0f397858c4a19",
+      "transcripts": {
+        "whisper-base": "show the library catalog entry for item 43.",
+        "whisper-small": "Show the library catalog entry for item 43."
+      },
+      "predictions": {
+        "whisper-base": "43",
+        "whisper-small": "43"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.22725943922996522,
+        "whisper-small": -0.13807754516601561
+      }
+    },
+    {
+      "recording_id": "identifier-01-02-en-gb-1",
+      "pair_id": "identifier-01-02",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "34",
+      "options": [
+        "34",
+        "43"
+      ],
+      "audio_sha256": "e8d77baa9160e782dbd412103a3afbb197c87f9d94fb76b68477ca2da437e0e9",
+      "transcripts": {
+        "whisper-base": "Show the Library Cut, a Login Tree for Item 34.",
+        "whisper-small": "Show the library catalog entry for item 34."
+      },
+      "predictions": {
+        "whisper-base": "34",
+        "whisper-small": "34"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.8080327085086277,
+        "whisper-small": -0.1792507141828537
+      }
+    },
+    {
+      "recording_id": "identifier-01-02-en-gb-2",
+      "pair_id": "identifier-01-02",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "43",
+      "options": [
+        "34",
+        "43"
+      ],
+      "audio_sha256": "7b3c0654b0f6dfa1ef84f7c68a1f28a7d1a5c596b65134b3810dab1639ef47f3",
+      "transcripts": {
+        "whisper-base": "Show the Library Catalog and TRIFFOR Item 43.",
+        "whisper-small": "Show the library catalog entry for item 43."
+      },
+      "predictions": {
+        "whisper-base": "43",
+        "whisper-small": "43"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.7633368798664638,
+        "whisper-small": -0.18840808421373367
+      }
+    },
+    {
+      "recording_id": "identifier-01-03-en-us-1",
+      "pair_id": "identifier-01-03",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "58",
+      "options": [
+        "58",
+        "85"
+      ],
+      "audio_sha256": "228d363e0875e6b65fc1dd60ccec943e143efa0f67bd780cffd8783eb755fdd3",
+      "transcripts": {
+        "whisper-base": "show the library catalog entry for item 58.",
+        "whisper-small": "Show the library catalog entry for item 58."
+      },
+      "predictions": {
+        "whisper-base": "58",
+        "whisper-small": "58"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2336093008518219,
+        "whisper-small": -0.15206813514232637
+      }
+    },
+    {
+      "recording_id": "identifier-01-03-en-us-2",
+      "pair_id": "identifier-01-03",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "85",
+      "options": [
+        "58",
+        "85"
+      ],
+      "audio_sha256": "1f92e36542d2bdf04bbaf1d349cd0a0d6f1bec99a86f372a4773a0621c832834",
+      "transcripts": {
+        "whisper-base": "show the library catalog entry for ID-85",
+        "whisper-small": "Show the library catalog entry for IDMADI5."
+      },
+      "predictions": {
+        "whisper-base": "85",
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5121106266975403,
+        "whisper-small": -0.5443471074104309
+      }
+    },
+    {
+      "recording_id": "identifier-01-03-en-gb-1",
+      "pair_id": "identifier-01-03",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "58",
+      "options": [
+        "58",
+        "85"
+      ],
+      "audio_sha256": "3cf1fdd246813a49e06e8c2e69ddc245bc7095c58d93bf431fd1e26da36919ee",
+      "transcripts": {
+        "whisper-base": "Show the Library catalog entry for item 58.",
+        "whisper-small": "Show the library catalog entry for item 58."
+      },
+      "predictions": {
+        "whisper-base": "58",
+        "whisper-small": "58"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.4138535588979721,
+        "whisper-small": -0.1843315154314041
+      }
+    },
+    {
+      "recording_id": "identifier-01-03-en-gb-2",
+      "pair_id": "identifier-01-03",
+      "frame_id": "identifier-01",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "85",
+      "options": [
+        "58",
+        "85"
+      ],
+      "audio_sha256": "d92e7a2b090560c3448ea45556b08370fee7b17a05ea3634396ff1b2be8675f0",
+      "transcripts": {
+        "whisper-base": "Show the Library Cutter Login to it for item 85.",
+        "whisper-small": "Show the library catalog entry for item 85."
+      },
+      "predictions": {
+        "whisper-base": "85",
+        "whisper-small": "85"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.8226259308201926,
+        "whisper-small": -0.24110299050807954
+      }
+    },
+    {
+      "recording_id": "identifier-02-01-en-us-1",
+      "pair_id": "identifier-02-01",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "14",
+      "options": [
+        "14",
+        "40"
+      ],
+      "audio_sha256": "73bd93ff19cd0495424febea7bd154e59cef9912fa60baad6b36360bf17d2f17",
+      "transcripts": {
+        "whisper-base": "Find the museum correction note for object 14.",
+        "whisper-small": "Find the museum collection note for Object 14."
+      },
+      "predictions": {
+        "whisper-base": "14",
+        "whisper-small": "14"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.29424980878829954,
+        "whisper-small": -0.19730377793312073
+      }
+    },
+    {
+      "recording_id": "identifier-02-01-en-us-2",
+      "pair_id": "identifier-02-01",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "40",
+      "options": [
+        "14",
+        "40"
+      ],
+      "audio_sha256": "192a044dbaf4d836120c757334742fd2616b20d6c2d274ea6b8ee47edc35aea6",
+      "transcripts": {
+        "whisper-base": "Find the museum correction note for object for the",
+        "whisper-small": "Find the museum collection note for Object 40."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "40"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.39600659608840943,
+        "whisper-small": -0.22631074190139772
+      }
+    },
+    {
+      "recording_id": "identifier-02-01-en-gb-1",
+      "pair_id": "identifier-02-01",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "14",
+      "options": [
+        "14",
+        "40"
+      ],
+      "audio_sha256": "97c9153897617e05c086edf0cb44eb2f6c4a7bd63c112609179122cd63f46047",
+      "transcripts": {
+        "whisper-base": "Find the Museum Collection Note for Object 14.",
+        "whisper-small": "Find the museum collection note for Object 14."
+      },
+      "predictions": {
+        "whisper-base": "14",
+        "whisper-small": "14"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.31748661696910857,
+        "whisper-small": -0.2097932830452919
+      }
+    },
+    {
+      "recording_id": "identifier-02-01-en-gb-2",
+      "pair_id": "identifier-02-01",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "40",
+      "options": [
+        "14",
+        "40"
+      ],
+      "audio_sha256": "54d6e7ac5428349cad522aad6a34f94b061ea1bfec1a274b15728a5204b95b2f",
+      "transcripts": {
+        "whisper-base": "Find the museum collection note for object 40.",
+        "whisper-small": "Find the museum collection note for Object 40."
+      },
+      "predictions": {
+        "whisper-base": "40",
+        "whisper-small": "40"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.40464277267456056,
+        "whisper-small": -0.18452396392822265
+      }
+    },
+    {
+      "recording_id": "identifier-02-02-en-us-1",
+      "pair_id": "identifier-02-02",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "25",
+      "options": [
+        "25",
+        "52"
+      ],
+      "audio_sha256": "efca964d9830a5fd339dba3fdd940309f9bf9d2460460db12d2793550b9fd809",
+      "transcripts": {
+        "whisper-base": "Find the museum correction note for object 25.",
+        "whisper-small": "Find the museum collection note for Object 25."
+      },
+      "predictions": {
+        "whisper-base": "25",
+        "whisper-small": "25"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.25686579644680024,
+        "whisper-small": -0.1821024924516678
+      }
+    },
+    {
+      "recording_id": "identifier-02-02-en-us-2",
+      "pair_id": "identifier-02-02",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "52",
+      "options": [
+        "25",
+        "52"
+      ],
+      "audio_sha256": "a54e546c822c14e5fcfd8c44d8c0c9844065f0656291a7575446aa839a00e344",
+      "transcripts": {
+        "whisper-base": "Find the museum correction note for object 52.",
+        "whisper-small": "Find the museum collection note for Object 52."
+      },
+      "predictions": {
+        "whisper-base": "52",
+        "whisper-small": "52"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3449353247880936,
+        "whisper-small": -0.19103440940380095
+      }
+    },
+    {
+      "recording_id": "identifier-02-02-en-gb-1",
+      "pair_id": "identifier-02-02",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "25",
+      "options": [
+        "25",
+        "52"
+      ],
+      "audio_sha256": "755362f1109acc9d0c55e3d58878e4f247dd88667674a3261cae4a897d2160f3",
+      "transcripts": {
+        "whisper-base": "Find the Museum Collection Note for Object 25.",
+        "whisper-small": "Find the museum collection note for Object 25."
+      },
+      "predictions": {
+        "whisper-base": "25",
+        "whisper-small": "25"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2966136932373047,
+        "whisper-small": -0.19452762454748154
+      }
+    },
+    {
+      "recording_id": "identifier-02-02-en-gb-2",
+      "pair_id": "identifier-02-02",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "52",
+      "options": [
+        "25",
+        "52"
+      ],
+      "audio_sha256": "28c1d099b0fe8f2d866601f3d74dd6fb96fda0c875671f29f180f97ede4bd0c7",
+      "transcripts": {
+        "whisper-base": "Find the Museum Collection Note for Object 52.",
+        "whisper-small": "Find the museum collection note for Object 52."
+      },
+      "predictions": {
+        "whisper-base": "52",
+        "whisper-small": "52"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.30464476346969604,
+        "whisper-small": -0.1814339652657509
+      }
+    },
+    {
+      "recording_id": "identifier-02-03-en-us-1",
+      "pair_id": "identifier-02-03",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "67",
+      "options": [
+        "67",
+        "76"
+      ],
+      "audio_sha256": "1ee7e8eafeefc9e74cfe202ce5e5ea60e807778268a4e1cbdc7ca62eaebbcb19",
+      "transcripts": {
+        "whisper-base": "Find the museum correction note for object 67",
+        "whisper-small": "Find the museum collection note for Object 67."
+      },
+      "predictions": {
+        "whisper-base": "67",
+        "whisper-small": "67"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3254183663262261,
+        "whisper-small": -0.19368105232715607
+      }
+    },
+    {
+      "recording_id": "identifier-02-03-en-us-2",
+      "pair_id": "identifier-02-03",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "76",
+      "options": [
+        "67",
+        "76"
+      ],
+      "audio_sha256": "bfac0f5edac5d79b38ddf3645f3d12bf3c63e22016ebed3a080f2c38d495bf3b",
+      "transcripts": {
+        "whisper-base": "Find the museum correction note for object 76.",
+        "whisper-small": "Find the museum collection note for Object 76."
+      },
+      "predictions": {
+        "whisper-base": "76",
+        "whisper-small": "76"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.28634909391403196,
+        "whisper-small": -0.20037260055541992
+      }
+    },
+    {
+      "recording_id": "identifier-02-03-en-gb-1",
+      "pair_id": "identifier-02-03",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "67",
+      "options": [
+        "67",
+        "76"
+      ],
+      "audio_sha256": "decefade4c2a224a5341e15ba32c5b009f35f2a1409677e784c507b1ce20527f",
+      "transcripts": {
+        "whisper-base": "Find the museum collection note for object 67.",
+        "whisper-small": "Find the museum collection note for Object 67."
+      },
+      "predictions": {
+        "whisper-base": "67",
+        "whisper-small": "67"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.31783777177333833,
+        "whisper-small": -0.19067668318748474
+      }
+    },
+    {
+      "recording_id": "identifier-02-03-en-gb-2",
+      "pair_id": "identifier-02-03",
+      "frame_id": "identifier-02",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "76",
+      "options": [
+        "67",
+        "76"
+      ],
+      "audio_sha256": "229ff5391b4a3cc7841c1bd570b11e9b6efc38b242159e84703433cf357ea57d",
+      "transcripts": {
+        "whisper-base": "Find the museum collection note for object 76.",
+        "whisper-small": "Find the museum collection note for Object 76."
+      },
+      "predictions": {
+        "whisper-base": "76",
+        "whisper-small": "76"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3567369103431702,
+        "whisper-small": -0.18317317664623262
+      }
+    },
+    {
+      "recording_id": "identifier-03-01-en-us-1",
+      "pair_id": "identifier-03-01",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "15",
+      "options": [
+        "15",
+        "50"
+      ],
+      "audio_sha256": "512d6209f76d0bbc9bc81ae545fbcda670076aa2599c5d5c3dc50024b73c61dc",
+      "transcripts": {
+        "whisper-base": "Read the public and zip it note for display 15.",
+        "whisper-small": "Read the public exhibit note for display 15."
+      },
+      "predictions": {
+        "whisper-base": "15",
+        "whisper-small": "15"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.4026648948589961,
+        "whisper-small": -0.11711082458496094
+      }
+    },
+    {
+      "recording_id": "identifier-03-01-en-us-2",
+      "pair_id": "identifier-03-01",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "50",
+      "options": [
+        "15",
+        "50"
+      ],
+      "audio_sha256": "85b1116a75794376fd9776e08c2bc317c301a2dcf1162207e0afbc9b84e88ce5",
+      "transcripts": {
+        "whisper-base": "Read the public and leave it note for display 50.",
+        "whisper-small": "Read the public exhibit note for display 50."
+      },
+      "predictions": {
+        "whisper-base": "50",
+        "whisper-small": "50"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.45416093369325,
+        "whisper-small": -0.12092771530151367
+      }
+    },
+    {
+      "recording_id": "identifier-03-01-en-gb-1",
+      "pair_id": "identifier-03-01",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "15",
+      "options": [
+        "15",
+        "50"
+      ],
+      "audio_sha256": "1bb543b850d3150e37e34defc5cde7ba11ce4e223aac186181bcb98d81ae4ab4",
+      "transcripts": {
+        "whisper-base": "Read the public and live it note for this play 15.",
+        "whisper-small": "Read the public exhibit note for display 15."
+      },
+      "predictions": {
+        "whisper-base": "15",
+        "whisper-small": "15"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.43056172590989333,
+        "whisper-small": -0.13969287872314454
+      }
+    },
+    {
+      "recording_id": "identifier-03-01-en-gb-2",
+      "pair_id": "identifier-03-01",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "50",
+      "options": [
+        "15",
+        "50"
+      ],
+      "audio_sha256": "bd5a63dc7c0b951e27a71f12509d79314464f8a64fffabb677bd738597f70ab4",
+      "transcripts": {
+        "whisper-base": "Read the public and live it note for this Play 50.",
+        "whisper-small": "Read the public exhibit note for display 50."
+      },
+      "predictions": {
+        "whisper-base": "50",
+        "whisper-small": "50"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5498206065251277,
+        "whisper-small": -0.1506842628121376
+      }
+    },
+    {
+      "recording_id": "identifier-03-02-en-us-1",
+      "pair_id": "identifier-03-02",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "24",
+      "options": [
+        "24",
+        "42"
+      ],
+      "audio_sha256": "f0b0cea0cbef90bc9920d66ae2cf0d75236c1f34e2c391b6cf1441971e3ec2f1",
+      "transcripts": {
+        "whisper-base": "Read the public and leave it to note for display 24.",
+        "whisper-small": "Read the public exhibit note for display 24."
+      },
+      "predictions": {
+        "whisper-base": "24",
+        "whisper-small": "24"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.4660632243523231,
+        "whisper-small": -0.1161866158246994
+      }
+    },
+    {
+      "recording_id": "identifier-03-02-en-us-2",
+      "pair_id": "identifier-03-02",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "42",
+      "options": [
+        "24",
+        "42"
+      ],
+      "audio_sha256": "136279d8244340f1cf006fcebf073845aa8e4dd12cb26760fe0e503506d5605c",
+      "transcripts": {
+        "whisper-base": "Read the public and leave it to note for display 42.",
+        "whisper-small": "Read the public exhibit note for display 42."
+      },
+      "predictions": {
+        "whisper-base": "42",
+        "whisper-small": "42"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.48592251997727615,
+        "whisper-small": -0.1270336166024208
+      }
+    },
+    {
+      "recording_id": "identifier-03-02-en-gb-1",
+      "pair_id": "identifier-03-02",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "24",
+      "options": [
+        "24",
+        "42"
+      ],
+      "audio_sha256": "9d1d5c1b1d52a797ad54827fd7fc07c57309bf5a44ae1d45d3d047d79a2c025e",
+      "transcripts": {
+        "whisper-base": "Read the public and live it note for this play 24.",
+        "whisper-small": "Read the public exhibit note for display 24."
+      },
+      "predictions": {
+        "whisper-base": "24",
+        "whisper-small": "24"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.521664179288424,
+        "whisper-small": -0.12837076485157012
+      }
+    },
+    {
+      "recording_id": "identifier-03-02-en-gb-2",
+      "pair_id": "identifier-03-02",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "42",
+      "options": [
+        "24",
+        "42"
+      ],
+      "audio_sha256": "f59df8e3c2a91cf947fbf0cad6dca05176d0dbf8857f41ff9ead063bd974d7b9",
+      "transcripts": {
+        "whisper-base": "Read the public and leave it to note for display 42.",
+        "whisper-small": "Read the public exhibit note for display 42."
+      },
+      "predictions": {
+        "whisper-base": "42",
+        "whisper-small": "42"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.420595434995798,
+        "whisper-small": -0.14666957259178162
+      }
+    },
+    {
+      "recording_id": "identifier-03-03-en-us-1",
+      "pair_id": "identifier-03-03",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "79",
+      "options": [
+        "79",
+        "97"
+      ],
+      "audio_sha256": "cd0eb07eb6f7e87037c10d042bdbbf32695c5dd3cbd563195cccef3e5054ee6e",
+      "transcripts": {
+        "whisper-base": "Read the public and leave it note for display 79.",
+        "whisper-small": "Read the public exhibit note for display 79."
+      },
+      "predictions": {
+        "whisper-base": "79",
+        "whisper-small": "79"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5540268669525782,
+        "whisper-small": -0.10447912216186524
+      }
+    },
+    {
+      "recording_id": "identifier-03-03-en-us-2",
+      "pair_id": "identifier-03-03",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "97",
+      "options": [
+        "79",
+        "97"
+      ],
+      "audio_sha256": "30d68b701daf38df45038f172766f699f6aa09cbec74c7951879faa7d8d6b87d",
+      "transcripts": {
+        "whisper-base": "Read the public and zip it note for display 97.",
+        "whisper-small": "Read the public exhibit note for display 97."
+      },
+      "predictions": {
+        "whisper-base": "97",
+        "whisper-small": "97"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.434519757827123,
+        "whisper-small": -0.13099537342786788
+      }
+    },
+    {
+      "recording_id": "identifier-03-03-en-gb-1",
+      "pair_id": "identifier-03-03",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "79",
+      "options": [
+        "79",
+        "97"
+      ],
+      "audio_sha256": "dab4a845bb43334c34971f507e1d74fd9fb089c6062b4b2f106118453c00d27c",
+      "transcripts": {
+        "whisper-base": "Read the public and leave it to note for this play 7-10-1.",
+        "whisper-small": "Read the public exhibit note for display 79."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "79"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.6602930459711287,
+        "whisper-small": -0.1464383125305176
+      }
+    },
+    {
+      "recording_id": "identifier-03-03-en-gb-2",
+      "pair_id": "identifier-03-03",
+      "frame_id": "identifier-03",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "97",
+      "options": [
+        "79",
+        "97"
+      ],
+      "audio_sha256": "4383db285db05bb00539c10cc25ffe6475d05af019affb75d2af4049496056ef",
+      "transcripts": {
+        "whisper-base": "Read the public and leave it to note for display 9 to 7.",
+        "whisper-small": "Read the public exhibit note for display 97."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "97"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5163128296534221,
+        "whisper-small": -0.15707874298095703
+      }
+    },
+    {
+      "recording_id": "identifier-04-01-en-us-1",
+      "pair_id": "identifier-04-01",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "16",
+      "options": [
+        "16",
+        "60"
+      ],
+      "audio_sha256": "880009dacce6bd18f175fcc7b82929cf88dae3b94bcf424867c7b4d09c301dd7",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 16.",
+        "whisper-small": "Find the reference card for shelf 16."
+      },
+      "predictions": {
+        "whisper-base": "16",
+        "whisper-small": "16"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.15026431613498265,
+        "whisper-small": -0.1688475079006619
+      }
+    },
+    {
+      "recording_id": "identifier-04-01-en-us-2",
+      "pair_id": "identifier-04-01",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "60",
+      "options": [
+        "16",
+        "60"
+      ],
+      "audio_sha256": "63d23914af34ed07c78b6d308d51621e8b3db373c1c1c4acf4eb8c34063ac25c",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 60.",
+        "whisper-small": "Find the reference card for shelf 60."
+      },
+      "predictions": {
+        "whisper-base": "60",
+        "whisper-small": "60"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1692239973280165,
+        "whisper-small": -0.19613520304361978
+      }
+    },
+    {
+      "recording_id": "identifier-04-01-en-gb-1",
+      "pair_id": "identifier-04-01",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "16",
+      "options": [
+        "16",
+        "60"
+      ],
+      "audio_sha256": "3918673bfc17e021dda86f2ecdbf18cfd12136a07183369a13cd2b35a0c311ac",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 16.",
+        "whisper-small": "Find the reference card for shelf 16."
+      },
+      "predictions": {
+        "whisper-base": "16",
+        "whisper-small": "16"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.17078208923339844,
+        "whisper-small": -0.20559872521294487
+      }
+    },
+    {
+      "recording_id": "identifier-04-01-en-gb-2",
+      "pair_id": "identifier-04-01",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "60",
+      "options": [
+        "16",
+        "60"
+      ],
+      "audio_sha256": "22a06312f0a62b45895712b9a8c3ffed70ac9aa0cf853e1d7fac6b626f65c05f",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 6-2.",
+        "whisper-small": "Find the reference card for Shelf 60."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "60"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5744835463437167,
+        "whisper-small": -0.2151433914899826
+      }
+    },
+    {
+      "recording_id": "identifier-04-02-en-us-1",
+      "pair_id": "identifier-04-02",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "27",
+      "options": [
+        "27",
+        "72"
+      ],
+      "audio_sha256": "325cfe5c3a4f6581bd7d13e57aa013d579cbc737b7f93232686d2782150efe5b",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 27.",
+        "whisper-small": "Find the reference card for Shell 27."
+      },
+      "predictions": {
+        "whisper-base": "27",
+        "whisper-small": "27"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1684224870469835,
+        "whisper-small": -0.2791220347086589
+      }
+    },
+    {
+      "recording_id": "identifier-04-02-en-us-2",
+      "pair_id": "identifier-04-02",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "72",
+      "options": [
+        "27",
+        "72"
+      ],
+      "audio_sha256": "d1f92634f68ec445e13ab7dad384e44c34e5548df4761feef29e800fd8b94b71",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 72.",
+        "whisper-small": "Find the reference card for shelf 72."
+      },
+      "predictions": {
+        "whisper-base": "72",
+        "whisper-small": "72"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1612293455335829,
+        "whisper-small": -0.1893257564968533
+      }
+    },
+    {
+      "recording_id": "identifier-04-02-en-gb-1",
+      "pair_id": "identifier-04-02",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "27",
+      "options": [
+        "27",
+        "72"
+      ],
+      "audio_sha256": "3e514ff92dd8373879dd716e2324d873641b88eb365a7e319322866344f18d7e",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 20 salmon.",
+        "whisper-small": "Find the reference card for shelf 27."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "27"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3849260419607162,
+        "whisper-small": -0.23473951551649305
+      }
+    },
+    {
+      "recording_id": "identifier-04-02-en-gb-2",
+      "pair_id": "identifier-04-02",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "72",
+      "options": [
+        "27",
+        "72"
+      ],
+      "audio_sha256": "99b2fbc5589a5b70980b51a514618978b9dff216980d2fc0ab7ba9f63b9be932",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 72.",
+        "whisper-small": "Find the reference card for shelf 72."
+      },
+      "predictions": {
+        "whisper-base": "72",
+        "whisper-small": "72"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.18057558271620008,
+        "whisper-small": -0.20507600572374132
+      }
+    },
+    {
+      "recording_id": "identifier-04-03-en-us-1",
+      "pair_id": "identifier-04-03",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "39",
+      "options": [
+        "39",
+        "93"
+      ],
+      "audio_sha256": "02162a9635ef3d38d7ba11f4bd8920a87d59ca79383ae5efc1aae0930fe05536",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 30.",
+        "whisper-small": "Find the reference card for Shell 39."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "39"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5529596540662978,
+        "whisper-small": -0.22720442877875435
+      }
+    },
+    {
+      "recording_id": "identifier-04-03-en-us-2",
+      "pair_id": "identifier-04-03",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-us",
+      "expected": "93",
+      "options": [
+        "39",
+        "93"
+      ],
+      "audio_sha256": "4cc9fabcefed7a0320f5724c811a6d9b9c0bd56b5cec6b004782c3c4d76f14e1",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 93.",
+        "whisper-small": "Find the reference card for Shell 93."
+      },
+      "predictions": {
+        "whisper-base": "93",
+        "whisper-small": "93"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.19411786397298178,
+        "whisper-small": -0.3558448685540093
+      }
+    },
+    {
+      "recording_id": "identifier-04-03-en-gb-1",
+      "pair_id": "identifier-04-03",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "39",
+      "options": [
+        "39",
+        "93"
+      ],
+      "audio_sha256": "56680979c2df8db34d2f497a07699d78ee7d1bfb9b1347ff8b4abeba4a838f1c",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 30 iron.",
+        "whisper-small": "Find the reference card for shelf 39."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "39"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.4105666995048523,
+        "whisper-small": -0.19166702694363064
+      }
+    },
+    {
+      "recording_id": "identifier-04-03-en-gb-2",
+      "pair_id": "identifier-04-03",
+      "frame_id": "identifier-04",
+      "category": "identifier",
+      "voice": "en-gb",
+      "expected": "93",
+      "options": [
+        "39",
+        "93"
+      ],
+      "audio_sha256": "d8aa5103da4aa0e9e218bd0e733ecf70187bd5e3ecc9507e364d71f72e5784f9",
+      "transcripts": {
+        "whisper-base": "Find the reference card for shelf 93.",
+        "whisper-small": "Find the reference card for shelf 93."
+      },
+      "predictions": {
+        "whisper-base": "93",
+        "whisper-small": "93"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.27165116204155815,
+        "whisper-small": -0.3020700878567166
+      }
+    },
+    {
+      "recording_id": "time-01-01-en-us-1",
+      "pair_id": "time-01-01",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "08:15",
+      "options": [
+        "08:15",
+        "08:50"
+      ],
+      "audio_sha256": "f5cb6a1ac961ea01d2005a311458044f465be4cf26bc2c30c196f7b3a962c9de",
+      "transcripts": {
+        "whisper-base": "Find the reading room schedule for 8.15 in the morning.",
+        "whisper-small": "Find the reading room schedule for 8.15 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.14200524453605926,
+        "whisper-small": -0.0743202492594719
+      }
+    },
+    {
+      "recording_id": "time-01-01-en-us-2",
+      "pair_id": "time-01-01",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "08:50",
+      "options": [
+        "08:15",
+        "08:50"
+      ],
+      "audio_sha256": "d8f77957bb52fcf11d7a8a1873bb15ce89283a29e461a6f5090f12d5468eb19f",
+      "transcripts": {
+        "whisper-base": "Find the reading room schedule for 8.50 in the morning.",
+        "whisper-small": "Find the reading room schedule for 8.50 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.14389691395418985,
+        "whisper-small": -0.07288701353328568
+      }
+    },
+    {
+      "recording_id": "time-01-01-en-gb-1",
+      "pair_id": "time-01-01",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "08:15",
+      "options": [
+        "08:15",
+        "08:50"
+      ],
+      "audio_sha256": "9aa4df972ad80defa012991ec3bcecdf63646b201d12728e7ac0dfcd7610c34d",
+      "transcripts": {
+        "whisper-base": "I'm the reading room schedule for 8.15 in the morning.",
+        "whisper-small": "Find the reading room schedule for 8.15 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2283673902352651,
+        "whisper-small": -0.09013462385960988
+      }
+    },
+    {
+      "recording_id": "time-01-01-en-gb-2",
+      "pair_id": "time-01-01",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "08:50",
+      "options": [
+        "08:15",
+        "08:50"
+      ],
+      "audio_sha256": "89e7f3d91e33ecaed9cd806eeefee9f6b998ab4addac564722eb64300150203a",
+      "transcripts": {
+        "whisper-base": "Find the Reading Room schedule for 8.15 in the morning.",
+        "whisper-small": "Find the reading room schedule for 8.50 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3380982620375497,
+        "whisper-small": -0.09994888092790331
+      }
+    },
+    {
+      "recording_id": "time-01-02-en-us-1",
+      "pair_id": "time-01-02",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "09:15",
+      "options": [
+        "09:15",
+        "09:50"
+      ],
+      "audio_sha256": "3a1090bc41e80d25f0d88893a026e6b22fe1efa96761d41ca2e3295f9642d84d",
+      "transcripts": {
+        "whisper-base": "I'm the reading room schedule for I'm 15 in the morning.",
+        "whisper-small": "Find the reading room schedule for 9.15 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2535016298294067,
+        "whisper-small": -0.07466098027569908
+      }
+    },
+    {
+      "recording_id": "time-01-02-en-us-2",
+      "pair_id": "time-01-02",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "09:50",
+      "options": [
+        "09:15",
+        "09:50"
+      ],
+      "audio_sha256": "99d7fd62d3f7de884463990e06e1178ad5c72e8d82b3c0ed03da4ef1de453ff2",
+      "transcripts": {
+        "whisper-base": "I'm the reading room schedule for I'm 15 in the morning.",
+        "whisper-small": "Find the reading room schedule for 9.50 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3976710677146912,
+        "whisper-small": -0.08022989492331233
+      }
+    },
+    {
+      "recording_id": "time-01-02-en-gb-1",
+      "pair_id": "time-01-02",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "09:15",
+      "options": [
+        "09:15",
+        "09:50"
+      ],
+      "audio_sha256": "72f59b4f9c62172a37f61cb0ffa8b05f749eb05958c694ff41248bf89317b3e9",
+      "transcripts": {
+        "whisper-base": "I'm the Reading Room Chabbyl for I-15 in the morning.",
+        "whisper-small": "Find the reading room schedule for 9.15 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5345195697413551,
+        "whisper-small": -0.0917857683130673
+      }
+    },
+    {
+      "recording_id": "time-01-02-en-gb-2",
+      "pair_id": "time-01-02",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "09:50",
+      "options": [
+        "09:15",
+        "09:50"
+      ],
+      "audio_sha256": "2b4482968131742e133228de9e2e262f87bf000f6612488a5759dc9d220dad98",
+      "transcripts": {
+        "whisper-base": "I'm the reading room schedule for I'm 15 in the morning.",
+        "whisper-small": "Find the reading room schedule for 9.50 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.39551239013671874,
+        "whisper-small": -0.11668362362044198
+      }
+    },
+    {
+      "recording_id": "time-01-03-en-us-1",
+      "pair_id": "time-01-03",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "10:30",
+      "options": [
+        "10:30",
+        "10:45"
+      ],
+      "audio_sha256": "912899f5a3cd33d180e01ce2a5a74aeeda78741efef107715ec4417fcdd4edb8",
+      "transcripts": {
+        "whisper-base": "Find the reading room schedule for 10.30 in the morning.",
+        "whisper-small": "Find the reading room schedule for 10.30 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.17939397373369761,
+        "whisper-small": -0.10202380482639585
+      }
+    },
+    {
+      "recording_id": "time-01-03-en-us-2",
+      "pair_id": "time-01-03",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "10:45",
+      "options": [
+        "10:30",
+        "10:45"
+      ],
+      "audio_sha256": "6ce4c3dde11e5e11f0fbaea72b4e8f882e6f51f693f04ed756e9b887cededa46",
+      "transcripts": {
+        "whisper-base": "Find the reading room schedule for 10.45 in the morning.",
+        "whisper-small": "Find the reading room schedule for 10.45 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.14732803723641805,
+        "whisper-small": -0.08399881582174983
+      }
+    },
+    {
+      "recording_id": "time-01-03-en-gb-1",
+      "pair_id": "time-01-03",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "10:30",
+      "options": [
+        "10:30",
+        "10:45"
+      ],
+      "audio_sha256": "9c440ac53ca4a86f35300a09265faeb0bb4bd461cb4d89b0dbf11b8fec6962dc",
+      "transcripts": {
+        "whisper-base": "Find the reading room schedule for 10.30 in the morning.",
+        "whisper-small": "Find the reading room schedule for 10.30 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2650233656167984,
+        "whisper-small": -0.11581305414438248
+      }
+    },
+    {
+      "recording_id": "time-01-03-en-gb-2",
+      "pair_id": "time-01-03",
+      "frame_id": "time-01",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "10:45",
+      "options": [
+        "10:30",
+        "10:45"
+      ],
+      "audio_sha256": "696608a0cb2a3564e7571058269ceee4008812efc80cbfac64382c4dad314555",
+      "transcripts": {
+        "whisper-base": "Find the Reading Room schedule for 10.45 in the morning.",
+        "whisper-small": "Find the reading room schedule for 10.45 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.21797016263008118,
+        "whisper-small": -0.13191120752266475
+      }
+    },
+    {
+      "recording_id": "time-02-01-en-us-1",
+      "pair_id": "time-02-01",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "08:30",
+      "options": [
+        "08:30",
+        "08:45"
+      ],
+      "audio_sha256": "6bf323ea93ad501380b786b5adf77ede832675c043efbe45e5c8b936ee7b97ef",
+      "transcripts": {
+        "whisper-base": "Show the gallery visit, casual for 8.30 in the morning.",
+        "whisper-small": "Show the gallery visit schedule for 8.30 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.23099848628044128,
+        "whisper-small": -0.10937826761177608
+      }
+    },
+    {
+      "recording_id": "time-02-01-en-us-2",
+      "pair_id": "time-02-01",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "08:45",
+      "options": [
+        "08:30",
+        "08:45"
+      ],
+      "audio_sha256": "436fc2381ce30dc1d7ed2b4e68689eb2af93b771ac55c100f869a2d04319d17d",
+      "transcripts": {
+        "whisper-base": "Show the gallery visit, casual for 8.45 in the morning.",
+        "whisper-small": "Show the gallery visit schedule for 8.45 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.22268486420313519,
+        "whisper-small": -0.10288061361227717
+      }
+    },
+    {
+      "recording_id": "time-02-01-en-gb-1",
+      "pair_id": "time-02-01",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "08:30",
+      "options": [
+        "08:30",
+        "08:45"
+      ],
+      "audio_sha256": "3880fbbbeff6d61e01a74f7682a84d1bbedd5f91da879a92c1f11530e50cd95b",
+      "transcripts": {
+        "whisper-base": "Show the gallery visit schedule for 8.13.",
+        "whisper-small": "Show the gallery visit schedule for 8.30 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.4638627442446622,
+        "whisper-small": -0.101932592689991
+      }
+    },
+    {
+      "recording_id": "time-02-01-en-gb-2",
+      "pair_id": "time-02-01",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "08:45",
+      "options": [
+        "08:30",
+        "08:45"
+      ],
+      "audio_sha256": "5a20dc7c95628086bc770e1b85568e299284db9ac5613be2a523adb36dae5139",
+      "transcripts": {
+        "whisper-base": "Show the gallery visit schedule for 8.45 in the morning.",
+        "whisper-small": "Show the gallery visit schedule for 8.45 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.19046245302472795,
+        "whisper-small": -0.11949137172528676
+      }
+    },
+    {
+      "recording_id": "time-02-02-en-us-1",
+      "pair_id": "time-02-02",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "09:30",
+      "options": [
+        "09:30",
+        "09:45"
+      ],
+      "audio_sha256": "98432275d2708a947a55f9474f78012b35ecaacabb18ead95e7eafa477307d6d",
+      "transcripts": {
+        "whisper-base": "Show the gallery visit, casual for high and 30 in the morning.",
+        "whisper-small": "Show the gallery visit schedule for 9.30 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.32957020998001096,
+        "whisper-small": -0.1141798836844308
+      }
+    },
+    {
+      "recording_id": "time-02-02-en-us-2",
+      "pair_id": "time-02-02",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "09:45",
+      "options": [
+        "09:30",
+        "09:45"
+      ],
+      "audio_sha256": "772f0261d55e41f4d897946c6110f1d1d1a4e7998b08a28f2443ce044a60692c",
+      "transcripts": {
+        "whisper-base": "Show the gallery visit, casual for I-45 in the morning.",
+        "whisper-small": "Show the gallery visit schedule for 9.45 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.32812639077504474,
+        "whisper-small": -0.10665743531925338
+      }
+    },
+    {
+      "recording_id": "time-02-02-en-gb-1",
+      "pair_id": "time-02-02",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "09:30",
+      "options": [
+        "09:30",
+        "09:45"
+      ],
+      "audio_sha256": "911bf394019e33fbd3aca0e7c9ad9d6ee45cba41ade777cb732a9bf418c5fc07",
+      "transcripts": {
+        "whisper-base": "Show the gallery visit schedule for 9.13 in the morning.",
+        "whisper-small": "Show the gallery visit schedule for 9.30 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.4411537242787225,
+        "whisper-small": -0.09570946065442902
+      }
+    },
+    {
+      "recording_id": "time-02-02-en-gb-2",
+      "pair_id": "time-02-02",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "09:45",
+      "options": [
+        "09:30",
+        "09:45"
+      ],
+      "audio_sha256": "1bff9c998c3d4029d560ee34357f4a86ab6d761fc91618ba57e570e6eee3a42e",
+      "transcripts": {
+        "whisper-base": "Show the gallery visit schedule for I-45 in the morning.",
+        "whisper-small": "Show the gallery visit schedule for 9.45 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.28835120158536093,
+        "whisper-small": -0.1464513380612646
+      }
+    },
+    {
+      "recording_id": "time-02-03-en-us-1",
+      "pair_id": "time-02-03",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "11:15",
+      "options": [
+        "11:15",
+        "11:50"
+      ],
+      "audio_sha256": "98c02bb7ba8b34bd8dd28088d0ab61550667eb0c16629855ca2abd2fd5c6fc67",
+      "transcripts": {
+        "whisper-base": "Show the gallery visit, casual for 11.15 in the morning.",
+        "whisper-small": "Show the gallery visit schedule for 11.15 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.24469446341196696,
+        "whisper-small": -0.12615966796875
+      }
+    },
+    {
+      "recording_id": "time-02-03-en-us-2",
+      "pair_id": "time-02-03",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "11:50",
+      "options": [
+        "11:15",
+        "11:50"
+      ],
+      "audio_sha256": "babd4e872f704cf2c263278585eb67fdae00e82bb36cac780eda8014fe8795e8",
+      "transcripts": {
+        "whisper-base": "Show the gallery visit, casual for 11.50 in the morning.",
+        "whisper-small": "Show the gallery visit schedule for 11.50 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.23244526783625286,
+        "whisper-small": -0.11294337947453771
+      }
+    },
+    {
+      "recording_id": "time-02-03-en-gb-1",
+      "pair_id": "time-02-03",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "11:15",
+      "options": [
+        "11:15",
+        "11:50"
+      ],
+      "audio_sha256": "e5f68916b3a6e47f4e9beebbdf497b20c100f6754cd420afb81dd782e6c492a5",
+      "transcripts": {
+        "whisper-base": "Show the Dollar-Ret visit schedule for 11.15 in the morning.",
+        "whisper-small": "Show the gallery visit schedule for 11.15 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.6843755385454964,
+        "whisper-small": -0.11035142306770597
+      }
+    },
+    {
+      "recording_id": "time-02-03-en-gb-2",
+      "pair_id": "time-02-03",
+      "frame_id": "time-02",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "11:50",
+      "options": [
+        "11:15",
+        "11:50"
+      ],
+      "audio_sha256": "e5450ce7535518555e7f6c925bbd8449d48c423aad08816bec3ff128882a403d",
+      "transcripts": {
+        "whisper-base": "Show the gallery visit schedule for 11.15 in the morning.",
+        "whisper-small": "Show the gallery visit schedule for 11.15 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3912509722369058,
+        "whisper-small": -0.14415073607649123
+      }
+    },
+    {
+      "recording_id": "time-03-01-en-us-1",
+      "pair_id": "time-03-01",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "10:15",
+      "options": [
+        "10:15",
+        "10:50"
+      ],
+      "audio_sha256": "1effe07e5b09be609a2f4abda94a0d39d0760eb7db7d815ceda7671b96aab38a",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 10-15 in the morning.",
+        "whisper-small": "Show the public garden program for 10-15 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1509726345539093,
+        "whisper-small": -0.19151612477643148
+      }
+    },
+    {
+      "recording_id": "time-03-01-en-us-2",
+      "pair_id": "time-03-01",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "10:50",
+      "options": [
+        "10:15",
+        "10:50"
+      ],
+      "audio_sha256": "c9fa189260aad26a8f4d59f58c47227ca143fc0641ef0f62fde6b4ef89653f72",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 10.50 in the morning.",
+        "whisper-small": "Show the public garden program for 10.50 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.16498280210154398,
+        "whisper-small": -0.1590094587632588
+      }
+    },
+    {
+      "recording_id": "time-03-01-en-gb-1",
+      "pair_id": "time-03-01",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "10:15",
+      "options": [
+        "10:15",
+        "10:50"
+      ],
+      "audio_sha256": "70456d2e8926c50eadef6c858c1bc8c07e48dee566de361e6c5c79d881548ecc",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 10-15 in the morning.",
+        "whisper-small": "Show the public garden program for 10.15 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.19610138876097544,
+        "whisper-small": -0.15499659521239145
+      }
+    },
+    {
+      "recording_id": "time-03-01-en-gb-2",
+      "pair_id": "time-03-01",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "10:50",
+      "options": [
+        "10:15",
+        "10:50"
+      ],
+      "audio_sha256": "2b8d0c8365420377d281d6bb227a75a3244ef2e45c75a083d5f689ebb2e0ec33",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 10.50 in the morning.",
+        "whisper-small": "Show the public garden program for 10.50 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.18244750478437968,
+        "whisper-small": -0.13905845050300872
+      }
+    },
+    {
+      "recording_id": "time-03-02-en-us-1",
+      "pair_id": "time-03-02",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "11:30",
+      "options": [
+        "11:30",
+        "11:45"
+      ],
+      "audio_sha256": "c1392cc18a3b0ec5ea5ba6ec8ae9583764ff896bf08e0b474c7146fd0c618586",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 11.30 in the morning.",
+        "whisper-small": "Show the public garden program for 11.30 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1515825880425317,
+        "whisper-small": -0.13282871139901026
+      }
+    },
+    {
+      "recording_id": "time-03-02-en-us-2",
+      "pair_id": "time-03-02",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "11:45",
+      "options": [
+        "11:30",
+        "11:45"
+      ],
+      "audio_sha256": "7d0dbc46ce43221af729070122d4a11ee8b5998bfedcf77017e8c3e43a4feedb",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 11.45 in the morning.",
+        "whisper-small": "Show the public garden program for 11.45 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.14590276458433696,
+        "whisper-small": -0.14439398688929422
+      }
+    },
+    {
+      "recording_id": "time-03-02-en-gb-1",
+      "pair_id": "time-03-02",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "11:30",
+      "options": [
+        "11:30",
+        "11:45"
+      ],
+      "audio_sha256": "4725596735b731777bbf04eb40962f6a1c2ce599a57972204d8299beac39e346",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 11.13 in the morning.",
+        "whisper-small": "Show the public garden program for 11.30 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2355028454746519,
+        "whisper-small": -0.1272865640265601
+      }
+    },
+    {
+      "recording_id": "time-03-02-en-gb-2",
+      "pair_id": "time-03-02",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "11:45",
+      "options": [
+        "11:30",
+        "11:45"
+      ],
+      "audio_sha256": "837735e65ac77ff36af3918581afecf752bac3e6d2fc904a88879a51a2ada06e",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 11.45 in the morning.",
+        "whisper-small": "Show the public garden program for 11.45 in the morning."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1855774564402444,
+        "whisper-small": -0.13837269906486785
+      }
+    },
+    {
+      "recording_id": "time-03-03-en-us-1",
+      "pair_id": "time-03-03",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "17:30",
+      "options": [
+        "17:30",
+        "17:45"
+      ],
+      "audio_sha256": "fe54ca4c14d4ece6f725aa6d4d1425c7a45df96b066c502d08390b8c4c7f25ab",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 5.30 in the evening.",
+        "whisper-small": "Show the public garden program for 5.30 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1819266602396965,
+        "whisper-small": -0.13095555560929434
+      }
+    },
+    {
+      "recording_id": "time-03-03-en-us-2",
+      "pair_id": "time-03-03",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "17:45",
+      "options": [
+        "17:30",
+        "17:45"
+      ],
+      "audio_sha256": "0be0a22f0b559f89cc3a3ae87d87c2ff7e4ff5fa6deeca577548e93e68daf895",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 545 in the evening.",
+        "whisper-small": "Show the public garden program for 5.45 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.21285277605056763,
+        "whisper-small": -0.1590814654316221
+      }
+    },
+    {
+      "recording_id": "time-03-03-en-gb-1",
+      "pair_id": "time-03-03",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "17:30",
+      "options": [
+        "17:30",
+        "17:45"
+      ],
+      "audio_sha256": "380388951c1547c98188da9f1c473184ac3461062a2b9dbd0412f71b3f504403",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 5.30 in the evening.",
+        "whisper-small": "Show the public garden program for 5.30 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1679266488977841,
+        "whisper-small": -0.14381143024989537
+      }
+    },
+    {
+      "recording_id": "time-03-03-en-gb-2",
+      "pair_id": "time-03-03",
+      "frame_id": "time-03",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "17:45",
+      "options": [
+        "17:30",
+        "17:45"
+      ],
+      "audio_sha256": "72f6dc7100f3d0400001595ef027fbf662860ca7f6c32ef50cfb989ba7accf05",
+      "transcripts": {
+        "whisper-base": "show the public garden program for 545 in the evening.",
+        "whisper-small": "Show the public garden program for 5.45 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.20291019861514753,
+        "whisper-small": -0.19401550612279347
+      }
+    },
+    {
+      "recording_id": "time-04-01-en-us-1",
+      "pair_id": "time-04-01",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "17:15",
+      "options": [
+        "17:15",
+        "17:50"
+      ],
+      "audio_sha256": "fbe495081209a57fb57e2de8abd0121dd778640f781657bc1e39fd880618d085",
+      "transcripts": {
+        "whisper-base": "Find the community halls module for 515 in the evening.",
+        "whisper-small": "Find the Community Hall Schedule for 5.15 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3773801510150616,
+        "whisper-small": -0.14269020954767864
+      }
+    },
+    {
+      "recording_id": "time-04-01-en-us-2",
+      "pair_id": "time-04-01",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "17:50",
+      "options": [
+        "17:15",
+        "17:50"
+      ],
+      "audio_sha256": "8aefd8cdd6220fa96e27b44bcb05efc5eea5d1339a0d9445b456e2eeef43a992",
+      "transcripts": {
+        "whisper-base": "Find the community halls module for 5.50 in the evening.",
+        "whisper-small": "Find the community hall schedule for 5.50 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.4003771947962897,
+        "whisper-small": -0.13162843883037567
+      }
+    },
+    {
+      "recording_id": "time-04-01-en-gb-1",
+      "pair_id": "time-04-01",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "17:15",
+      "options": [
+        "17:15",
+        "17:50"
+      ],
+      "audio_sha256": "706950273c7aee44773592e43b4624dfaa238bf87bd5777cc128469d22f98f50",
+      "transcripts": {
+        "whisper-base": "Find the Community Royal Champion for 515 in the evening.",
+        "whisper-small": "Find the Community Hall Schedule for 5.15 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5064128912412204,
+        "whisper-small": -0.1563282608985901
+      }
+    },
+    {
+      "recording_id": "time-04-01-en-gb-2",
+      "pair_id": "time-04-01",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "17:50",
+      "options": [
+        "17:15",
+        "17:50"
+      ],
+      "audio_sha256": "70ad2197e8f646bf418eab21b477b2e1867960b38279b47edfac8bc24d1af8f7",
+      "transcripts": {
+        "whisper-base": "Find the Community Royal Champion for 5.15 in the evening.",
+        "whisper-small": "Find the Community Hall schedule for 5.50 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5834561969552722,
+        "whisper-small": -0.17486265940325602
+      }
+    },
+    {
+      "recording_id": "time-04-02-en-us-1",
+      "pair_id": "time-04-02",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "18:15",
+      "options": [
+        "18:15",
+        "18:50"
+      ],
+      "audio_sha256": "f84c49b88fe434198b7a8769dbacfb1cda4e4bff78dbc8e6b9adfd1ef464f8cc",
+      "transcripts": {
+        "whisper-base": "Find the community house module for 615 in the evening.",
+        "whisper-small": "Find the Community Hall Schedule for 6.15 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3583952830387996,
+        "whisper-small": -0.145716925462087
+      }
+    },
+    {
+      "recording_id": "time-04-02-en-us-2",
+      "pair_id": "time-04-02",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "18:50",
+      "options": [
+        "18:15",
+        "18:50"
+      ],
+      "audio_sha256": "89c0ac974d48a41368f9ace1d85ca54330f941e81357fe2c109b6277fa1ab284",
+      "transcripts": {
+        "whisper-base": "Find the community house module for 6.50 in the evening.",
+        "whisper-small": "Find the community hall schedule for 6.50 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2890632429293224,
+        "whisper-small": -0.12700094495500838
+      }
+    },
+    {
+      "recording_id": "time-04-02-en-gb-1",
+      "pair_id": "time-04-02",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "18:15",
+      "options": [
+        "18:15",
+        "18:50"
+      ],
+      "audio_sha256": "26f8a8c3dbb4017c831fcefc354ab63c8eeb0670434f9830a19eb6981671321d",
+      "transcripts": {
+        "whisper-base": "Find the Community Royal Samuel 4615 in the evening.",
+        "whisper-small": "Find the Community Hall Schedule for 6.15 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5511215676863989,
+        "whisper-small": -0.18655322392781576
+      }
+    },
+    {
+      "recording_id": "time-04-02-en-gb-2",
+      "pair_id": "time-04-02",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "18:50",
+      "options": [
+        "18:15",
+        "18:50"
+      ],
+      "audio_sha256": "a2586e52041283e9cc6d9370acf450127309aaa3378d98236654b8b942378c3d",
+      "transcripts": {
+        "whisper-base": "Find the Community Oil Schedule for 6.50 in the evening.",
+        "whisper-small": "Find the Community Hall schedule for 6.50 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5666730165481567,
+        "whisper-small": -0.19245730340480804
+      }
+    },
+    {
+      "recording_id": "time-04-03-en-us-1",
+      "pair_id": "time-04-03",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "19:30",
+      "options": [
+        "19:30",
+        "19:45"
+      ],
+      "audio_sha256": "133445d80dd9844ff53ec8d88636ba32c0c365279a5c07892b9916f36d3f4c92",
+      "transcripts": {
+        "whisper-base": "Find the community house module for 730 in the evening.",
+        "whisper-small": "Find the Community Hall Schedule for 7.30 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.33191409477820766,
+        "whisper-small": -0.15106423298517863
+      }
+    },
+    {
+      "recording_id": "time-04-03-en-us-2",
+      "pair_id": "time-04-03",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-us",
+      "expected": "19:45",
+      "options": [
+        "19:30",
+        "19:45"
+      ],
+      "audio_sha256": "e1fb3361ea792304d8c552af67e6d7d4f31019cec5945bad3799b0ba1fffd65b",
+      "transcripts": {
+        "whisper-base": "Find the community house module for 745 in the evening.",
+        "whisper-small": "Find the Community Hall Schedule for 7.45 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3628510786936833,
+        "whisper-small": -0.14400304555892945
+      }
+    },
+    {
+      "recording_id": "time-04-03-en-gb-1",
+      "pair_id": "time-04-03",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "19:30",
+      "options": [
+        "19:30",
+        "19:45"
+      ],
+      "audio_sha256": "ca5fbdd9a81325b349999e2814087c8fe244f1eb6bcfd75272f845d1c92efd68",
+      "transcripts": {
+        "whisper-base": "Find the Community Portal Samuel for 713 in the evening.",
+        "whisper-small": "Find the Community Hall schedule for 7.30 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.7293110077197735,
+        "whisper-small": -0.14304712734052114
+      }
+    },
+    {
+      "recording_id": "time-04-03-en-gb-2",
+      "pair_id": "time-04-03",
+      "frame_id": "time-04",
+      "category": "time",
+      "voice": "en-gb",
+      "expected": "19:45",
+      "options": [
+        "19:30",
+        "19:45"
+      ],
+      "audio_sha256": "0e9be5c3fe42e89fe33c0e470d19689b3c012402c9ab40c5e9f7e9ac805380b7",
+      "transcripts": {
+        "whisper-base": "Find the Community foil schedule for 7.45 in the evening.",
+        "whisper-small": "Find the Community Hall schedule for 7.45 in the evening."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": null
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.5076348909309932,
+        "whisper-small": -0.15403066256216594
+      }
+    },
+    {
+      "recording_id": "weekday-01-01-en-us-1",
+      "pair_id": "weekday-01-01",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "monday",
+      "options": [
+        "monday",
+        "thursday"
+      ],
+      "audio_sha256": "976ac017f7570ae1a3dce12d59fb669ae14dccd42d725740710c7e1392d02b6e",
+      "transcripts": {
+        "whisper-base": "Show the reading proof, schedule for Monday.",
+        "whisper-small": "Show the reading group schedule for Monday."
+      },
+      "predictions": {
+        "whisper-base": "monday",
+        "whisper-small": "monday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.40149774849414827,
+        "whisper-small": -0.12746302286783853
+      }
+    },
+    {
+      "recording_id": "weekday-01-01-en-us-2",
+      "pair_id": "weekday-01-01",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "thursday",
+      "options": [
+        "monday",
+        "thursday"
+      ],
+      "audio_sha256": "5ff4f8687c34782b8ea8c1ff70099863cecff6bbaae17a57fe4697cb44ffa5bc",
+      "transcripts": {
+        "whisper-base": "show the reading group schedule for Thursday.",
+        "whisper-small": "Show the reading group schedule for Thursday."
+      },
+      "predictions": {
+        "whisper-base": "thursday",
+        "whisper-small": "thursday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.29470931159125435,
+        "whisper-small": -0.1383446587456597
+      }
+    },
+    {
+      "recording_id": "weekday-01-01-en-gb-1",
+      "pair_id": "weekday-01-01",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "monday",
+      "options": [
+        "monday",
+        "thursday"
+      ],
+      "audio_sha256": "791d3584163e84ce8a6e5c98c4ad5b6ac84c861768fe32dc0d6d626e8c62c9db",
+      "transcripts": {
+        "whisper-base": "show the reading group schedule for Monday.",
+        "whisper-small": "Show the reading group schedule for Monday."
+      },
+      "predictions": {
+        "whisper-base": "monday",
+        "whisper-small": "monday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2716973622639974,
+        "whisper-small": -0.18282032012939453
+      }
+    },
+    {
+      "recording_id": "weekday-01-01-en-gb-2",
+      "pair_id": "weekday-01-01",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "thursday",
+      "options": [
+        "monday",
+        "thursday"
+      ],
+      "audio_sha256": "c7ca08c45caf9e90f2af2e150275f99f936a100d878adb1e9d82f8e1d1ba04a2",
+      "transcripts": {
+        "whisper-base": "show the reading group schedule for Thursday.",
+        "whisper-small": "Show the reading group schedule for Thursday."
+      },
+      "predictions": {
+        "whisper-base": "thursday",
+        "whisper-small": "thursday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.255257076687283,
+        "whisper-small": -0.1999408933851454
+      }
+    },
+    {
+      "recording_id": "weekday-01-02-en-us-1",
+      "pair_id": "weekday-01-02",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "friday",
+      "options": [
+        "friday",
+        "sunday"
+      ],
+      "audio_sha256": "94e8e3420a008a3b52facb0dc2ca37e8b7a37aa1b10af7b22047a564fd9a276a",
+      "transcripts": {
+        "whisper-base": "Show the reading proof, schedule for Friday.",
+        "whisper-small": "Show the reading group schedule for Friday."
+      },
+      "predictions": {
+        "whisper-base": "friday",
+        "whisper-small": "friday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.41953906416893005,
+        "whisper-small": -0.13185903761121961
+      }
+    },
+    {
+      "recording_id": "weekday-01-02-en-us-2",
+      "pair_id": "weekday-01-02",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "sunday",
+      "options": [
+        "friday",
+        "sunday"
+      ],
+      "audio_sha256": "4a7a85416348312bea50d99bc172742993cb8662970a50d3e22eefd453b707ce",
+      "transcripts": {
+        "whisper-base": "Show the reading group schedule for Sunday.",
+        "whisper-small": "Show the reading group schedule for Sunday."
+      },
+      "predictions": {
+        "whisper-base": "sunday",
+        "whisper-small": "sunday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.36079544491238064,
+        "whisper-small": -0.13360701666937935
+      }
+    },
+    {
+      "recording_id": "weekday-01-02-en-gb-1",
+      "pair_id": "weekday-01-02",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "friday",
+      "options": [
+        "friday",
+        "sunday"
+      ],
+      "audio_sha256": "accb154cad9063ba920e2f3c8a27a02b83928e2d4522736ba3bd66ba4abdf8b8",
+      "transcripts": {
+        "whisper-base": "Show the reading group schedule for Friday.",
+        "whisper-small": "Show the reading group schedule for Friday."
+      },
+      "predictions": {
+        "whisper-base": "friday",
+        "whisper-small": "friday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3216339747111003,
+        "whisper-small": -0.1926577885945638
+      }
+    },
+    {
+      "recording_id": "weekday-01-02-en-gb-2",
+      "pair_id": "weekday-01-02",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "sunday",
+      "options": [
+        "friday",
+        "sunday"
+      ],
+      "audio_sha256": "635d0b761844b02e7700922cf0507f40faae2ec7bc872cf5ffa8cfde3f64673f",
+      "transcripts": {
+        "whisper-base": "show the reading group schedule for Sunday.",
+        "whisper-small": "Show the reading group schedule for Sunday."
+      },
+      "predictions": {
+        "whisper-base": "sunday",
+        "whisper-small": "sunday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2758549584282769,
+        "whisper-small": -0.21522765689426
+      }
+    },
+    {
+      "recording_id": "weekday-01-03-en-us-1",
+      "pair_id": "weekday-01-03",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "tuesday",
+      "options": [
+        "tuesday",
+        "wednesday"
+      ],
+      "audio_sha256": "5ce3803038b6a15380d9c84674fab66917d2d177849473945a98d903b4979bf4",
+      "transcripts": {
+        "whisper-base": "show the reading group schedule for Tuesday.",
+        "whisper-small": "Show the reading group schedule for Tuesday."
+      },
+      "predictions": {
+        "whisper-base": "tuesday",
+        "whisper-small": "tuesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3299435509575738,
+        "whisper-small": -0.13999515109592015
+      }
+    },
+    {
+      "recording_id": "weekday-01-03-en-us-2",
+      "pair_id": "weekday-01-03",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "wednesday",
+      "options": [
+        "tuesday",
+        "wednesday"
+      ],
+      "audio_sha256": "122308060eb76f90c7aa10d1e80bc614fd584ebbd345b6155fa7dab96532dc7f",
+      "transcripts": {
+        "whisper-base": "Show the reading group schedule for Wednesday.",
+        "whisper-small": "Show the reading group schedule for Wednesday."
+      },
+      "predictions": {
+        "whisper-base": "wednesday",
+        "whisper-small": "wednesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.41883203718397355,
+        "whisper-small": -0.13599713643391928
+      }
+    },
+    {
+      "recording_id": "weekday-01-03-en-gb-1",
+      "pair_id": "weekday-01-03",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "tuesday",
+      "options": [
+        "tuesday",
+        "wednesday"
+      ],
+      "audio_sha256": "b27cd7e000b52bb84959d4ec7c2b768b442169749cf843b7a9714e559e1759a8",
+      "transcripts": {
+        "whisper-base": "Show the reading group schedule for Tuesday.",
+        "whisper-small": "Show the reading group schedule for Tuesday."
+      },
+      "predictions": {
+        "whisper-base": "tuesday",
+        "whisper-small": "tuesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3289708031548394,
+        "whisper-small": -0.20659754011366102
+      }
+    },
+    {
+      "recording_id": "weekday-01-03-en-gb-2",
+      "pair_id": "weekday-01-03",
+      "frame_id": "weekday-01",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "wednesday",
+      "options": [
+        "tuesday",
+        "wednesday"
+      ],
+      "audio_sha256": "ee61aaceee406c717778526feaa73d6b21d721b41d53df33816f44dcb2c030e3",
+      "transcripts": {
+        "whisper-base": "Show the Reading Group schedule for Wednesday.",
+        "whisper-small": "Show the reading group schedule for Wednesday."
+      },
+      "predictions": {
+        "whisper-base": "wednesday",
+        "whisper-small": "wednesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2763507631089952,
+        "whisper-small": -0.1782877180311415
+      }
+    },
+    {
+      "recording_id": "weekday-02-01-en-us-1",
+      "pair_id": "weekday-02-01",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "tuesday",
+      "options": [
+        "tuesday",
+        "thursday"
+      ],
+      "audio_sha256": "6e6c72ad8587387050cdcc6b0b53ef775493e95fc5db3528a9dc9f22dbccc4c7",
+      "transcripts": {
+        "whisper-base": "Find the public gallery opening hours for Tuesday.",
+        "whisper-small": "Find the public gallery opening hours for Tuesday."
+      },
+      "predictions": {
+        "whisper-base": "tuesday",
+        "whisper-small": "tuesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1321391075849533,
+        "whisper-small": -0.09579734802246094
+      }
+    },
+    {
+      "recording_id": "weekday-02-01-en-us-2",
+      "pair_id": "weekday-02-01",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "thursday",
+      "options": [
+        "tuesday",
+        "thursday"
+      ],
+      "audio_sha256": "d3dbe1e8ee6c690ecc4c1436a90f72e100c082d9ad11de9ad1ef8edcd08690cc",
+      "transcripts": {
+        "whisper-base": "Find the public gallery opening hours for Thursday.",
+        "whisper-small": "Find the public gallery opening hours for Thursday."
+      },
+      "predictions": {
+        "whisper-base": "thursday",
+        "whisper-small": "thursday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.12940368354320525,
+        "whisper-small": -0.10612811744213105
+      }
+    },
+    {
+      "recording_id": "weekday-02-01-en-gb-1",
+      "pair_id": "weekday-02-01",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "tuesday",
+      "options": [
+        "tuesday",
+        "thursday"
+      ],
+      "audio_sha256": "3ffc80c3f27cef7aa528acf719bdcb675a4e5bd88db0eb80e1b4d3819898c87b",
+      "transcripts": {
+        "whisper-base": "Find the public gallery opening hours for Tuesday.",
+        "whisper-small": "Find the public gallery opening hours for Tuesday."
+      },
+      "predictions": {
+        "whisper-base": "tuesday",
+        "whisper-small": "tuesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.171727654337883,
+        "whisper-small": -0.1062051773071289
+      }
+    },
+    {
+      "recording_id": "weekday-02-01-en-gb-2",
+      "pair_id": "weekday-02-01",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "thursday",
+      "options": [
+        "tuesday",
+        "thursday"
+      ],
+      "audio_sha256": "d1a414e1c0bb4982079856993d44f91f0cf03dbb450fffc461aa97120f58468d",
+      "transcripts": {
+        "whisper-base": "Find the public gallery opening hours for Thursday.",
+        "whisper-small": "Find the public gallery opening hours for Thursday."
+      },
+      "predictions": {
+        "whisper-base": "thursday",
+        "whisper-small": "thursday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.17561768889427185,
+        "whisper-small": -0.11423568427562714
+      }
+    },
+    {
+      "recording_id": "weekday-02-02-en-us-1",
+      "pair_id": "weekday-02-02",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "monday",
+      "options": [
+        "monday",
+        "saturday"
+      ],
+      "audio_sha256": "5e526003be8d761ebc4e0501705239104c766514008c60fce4071dfe9d6bc6f6",
+      "transcripts": {
+        "whisper-base": "Find the public gallery opening hours for Monday.",
+        "whisper-small": "Find the public gallery opening hours for Monday."
+      },
+      "predictions": {
+        "whisper-base": "monday",
+        "whisper-small": "monday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.18552189320325851,
+        "whisper-small": -0.09945659860968589
+      }
+    },
+    {
+      "recording_id": "weekday-02-02-en-us-2",
+      "pair_id": "weekday-02-02",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "saturday",
+      "options": [
+        "monday",
+        "saturday"
+      ],
+      "audio_sha256": "7e02838f4758c14d4194fce31a101d0da6a11777c5de2f31e4f712aeca84a4fd",
+      "transcripts": {
+        "whisper-base": "Find the public gallery opening hours for Saturday.",
+        "whisper-small": "Find the public gallery opening hours for Saturday."
+      },
+      "predictions": {
+        "whisper-base": "saturday",
+        "whisper-small": "saturday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1297216460108757,
+        "whisper-small": -0.09082832112908364
+      }
+    },
+    {
+      "recording_id": "weekday-02-02-en-gb-1",
+      "pair_id": "weekday-02-02",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "monday",
+      "options": [
+        "monday",
+        "saturday"
+      ],
+      "audio_sha256": "2891cf2327a9bee3c356a55360fc5ffd310b1572822e3d385561a3d7f397c008",
+      "transcripts": {
+        "whisper-base": "Find the public gallery opening hours for Monday.",
+        "whisper-small": "Find the public gallery opening hours for Monday."
+      },
+      "predictions": {
+        "whisper-base": "monday",
+        "whisper-small": "monday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2680612564086914,
+        "whisper-small": -0.11510897129774093
+      }
+    },
+    {
+      "recording_id": "weekday-02-02-en-gb-2",
+      "pair_id": "weekday-02-02",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "saturday",
+      "options": [
+        "monday",
+        "saturday"
+      ],
+      "audio_sha256": "5bd9d9cd3528522c6a9563c47a947f69e9baccd40b98ab7a3f9db538c0a78b3c",
+      "transcripts": {
+        "whisper-base": "Find the public gallery opening our fourth item",
+        "whisper-small": "Find the public gallery opening hours for Saturday."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "saturday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.8814356062147353,
+        "whisper-small": -0.10615386664867402
+      }
+    },
+    {
+      "recording_id": "weekday-02-03-en-us-1",
+      "pair_id": "weekday-02-03",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "wednesday",
+      "options": [
+        "wednesday",
+        "friday"
+      ],
+      "audio_sha256": "5bb64925ee34b2fabd583d2dd7430878defa4311912c6502b3bf2325d817dd61",
+      "transcripts": {
+        "whisper-base": "Find the public gallery opening hours for Wednesday.",
+        "whisper-small": "Find the public gallery opening hours for Wednesday."
+      },
+      "predictions": {
+        "whisper-base": "wednesday",
+        "whisper-small": "wednesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.11779012084007263,
+        "whisper-small": -0.08642292022705078
+      }
+    },
+    {
+      "recording_id": "weekday-02-03-en-us-2",
+      "pair_id": "weekday-02-03",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "friday",
+      "options": [
+        "wednesday",
+        "friday"
+      ],
+      "audio_sha256": "7a976507eec852a0b4bc622fd997a7c592b237b5ef5f3a93abbe99183daba5e4",
+      "transcripts": {
+        "whisper-base": "Find the public gallery opening hours for Friday.",
+        "whisper-small": "Find the public gallery opening hours for Friday."
+      },
+      "predictions": {
+        "whisper-base": "friday",
+        "whisper-small": "friday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.15475116223096846,
+        "whisper-small": -0.10473766028881074
+      }
+    },
+    {
+      "recording_id": "weekday-02-03-en-gb-1",
+      "pair_id": "weekday-02-03",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "wednesday",
+      "options": [
+        "wednesday",
+        "friday"
+      ],
+      "audio_sha256": "4a093b289598073e7b69671cf5bf1a443153da68a7f05d4d1869ef626a090e1e",
+      "transcripts": {
+        "whisper-base": "Find the public gallery opening hours for Wednesday.",
+        "whisper-small": "Find the public gallery opening hours for Wednesday."
+      },
+      "predictions": {
+        "whisper-base": "wednesday",
+        "whisper-small": "wednesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.19307404160499572,
+        "whisper-small": -0.10162830278277397
+      }
+    },
+    {
+      "recording_id": "weekday-02-03-en-gb-2",
+      "pair_id": "weekday-02-03",
+      "frame_id": "weekday-02",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "friday",
+      "options": [
+        "wednesday",
+        "friday"
+      ],
+      "audio_sha256": "c5af88c2cfa80f995210a52a0efd4fb01b81be1be3d6bb5dc4d0cb54b18b2c53",
+      "transcripts": {
+        "whisper-base": "I am the public gallery opening hours for FlyMade.",
+        "whisper-small": "Find the public gallery opening hours for Friday."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "friday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.6321777930626502,
+        "whisper-small": -0.12143421024084092
+      }
+    },
+    {
+      "recording_id": "weekday-03-01-en-us-1",
+      "pair_id": "weekday-03-01",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "saturday",
+      "options": [
+        "saturday",
+        "sunday"
+      ],
+      "audio_sha256": "6800778b6023707662d32c8933e4abc0f07170a6d0dbc59b3db9132f950279f4",
+      "transcripts": {
+        "whisper-base": "Read the public lectures schedule for Saturday.",
+        "whisper-small": "Read the public lecture schedule for Saturday."
+      },
+      "predictions": {
+        "whisper-base": "saturday",
+        "whisper-small": "saturday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.31296761830647785,
+        "whisper-small": -0.0931362575954861
+      }
+    },
+    {
+      "recording_id": "weekday-03-01-en-us-2",
+      "pair_id": "weekday-03-01",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "sunday",
+      "options": [
+        "saturday",
+        "sunday"
+      ],
+      "audio_sha256": "1176400f7d20970a6697280b0d10a09f52a5283ed7e046c92a1fc360a1c7d0cc",
+      "transcripts": {
+        "whisper-base": "Read the public lectures schedule for Sunday.",
+        "whisper-small": "Read the public lecture schedule for Sunday."
+      },
+      "predictions": {
+        "whisper-base": "sunday",
+        "whisper-small": "sunday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2833244535658095,
+        "whisper-small": -0.10683123270670573
+      }
+    },
+    {
+      "recording_id": "weekday-03-01-en-gb-1",
+      "pair_id": "weekday-03-01",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "saturday",
+      "options": [
+        "saturday",
+        "sunday"
+      ],
+      "audio_sha256": "bf916af5dd7ea5a49e34960d0c6656d576d38675550b81e1eacdecf9465b1390",
+      "transcripts": {
+        "whisper-base": "Read the public lecture schedule for Saturday.",
+        "whisper-small": "Read the public lecture schedule for Saturday."
+      },
+      "predictions": {
+        "whisper-base": "saturday",
+        "whisper-small": "saturday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.18737226062350804,
+        "whisper-small": -0.13768227895100912
+      }
+    },
+    {
+      "recording_id": "weekday-03-01-en-gb-2",
+      "pair_id": "weekday-03-01",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "sunday",
+      "options": [
+        "saturday",
+        "sunday"
+      ],
+      "audio_sha256": "7721d7e9764161d946480f30691b3d8898564b7415d9fc3872241dd5eb9d48cc",
+      "transcripts": {
+        "whisper-base": "Read the public lecture schedule for Sunday.",
+        "whisper-small": "Read the public lecture schedule for Sunday."
+      },
+      "predictions": {
+        "whisper-base": "sunday",
+        "whisper-small": "sunday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1292583147684733,
+        "whisper-small": -0.12363974253336589
+      }
+    },
+    {
+      "recording_id": "weekday-03-02-en-us-1",
+      "pair_id": "weekday-03-02",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "wednesday",
+      "options": [
+        "wednesday",
+        "thursday"
+      ],
+      "audio_sha256": "1ae9a1dd02482ff9b05b083837f24f14a9de808f860b1b3c48611cd521d4db89",
+      "transcripts": {
+        "whisper-base": "Read the public lectures schedule for Wednesday.",
+        "whisper-small": "Read the public lecture schedule for Wednesday."
+      },
+      "predictions": {
+        "whisper-base": "wednesday",
+        "whisper-small": "wednesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.367068608601888,
+        "whisper-small": -0.09854973687065972
+      }
+    },
+    {
+      "recording_id": "weekday-03-02-en-us-2",
+      "pair_id": "weekday-03-02",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "thursday",
+      "options": [
+        "wednesday",
+        "thursday"
+      ],
+      "audio_sha256": "ee51d96f45ea1e96e44a745dc0a9a7a1b96f91a6b2a9ffbf599661fbd16d8a67",
+      "transcripts": {
+        "whisper-base": "Read the public lectures schedule for Thursday.",
+        "whisper-small": "Read the public lecture schedule for Thursday."
+      },
+      "predictions": {
+        "whisper-base": "thursday",
+        "whisper-small": "thursday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.31125609079996747,
+        "whisper-small": -0.0885975095960829
+      }
+    },
+    {
+      "recording_id": "weekday-03-02-en-gb-1",
+      "pair_id": "weekday-03-02",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "wednesday",
+      "options": [
+        "wednesday",
+        "thursday"
+      ],
+      "audio_sha256": "d7cc3853ce06b9832c52e964754e6e360bef2e3c586e4474a0ff4b511e84ea3a",
+      "transcripts": {
+        "whisper-base": "Read the public lecture schedule for Wednesday.",
+        "whisper-small": "Read the public lecture schedule for Wednesday."
+      },
+      "predictions": {
+        "whisper-base": "wednesday",
+        "whisper-small": "wednesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.14529922273423937,
+        "whisper-small": -0.10141616397433811
+      }
+    },
+    {
+      "recording_id": "weekday-03-02-en-gb-2",
+      "pair_id": "weekday-03-02",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "thursday",
+      "options": [
+        "wednesday",
+        "thursday"
+      ],
+      "audio_sha256": "f46f84a96dd6c1cea8855e76c336ddc1e81e0c5b69f18bc46dbbeb58b1763a76",
+      "transcripts": {
+        "whisper-base": "Read the public lecture schedule for Thursday.",
+        "whisper-small": "Read the public lecture schedule for Thursday."
+      },
+      "predictions": {
+        "whisper-base": "thursday",
+        "whisper-small": "thursday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.20433923933241102,
+        "whisper-small": -0.14967166052924263
+      }
+    },
+    {
+      "recording_id": "weekday-03-03-en-us-1",
+      "pair_id": "weekday-03-03",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "monday",
+      "options": [
+        "monday",
+        "friday"
+      ],
+      "audio_sha256": "e8da0f9054daa39368703ac75e663f8ed7b1a5a82c885594939a5ee78bb40eb6",
+      "transcripts": {
+        "whisper-base": "Read the public lectures schedule for Monday.",
+        "whisper-small": "Read the public lecture schedule for Monday."
+      },
+      "predictions": {
+        "whisper-base": "monday",
+        "whisper-small": "monday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2723224427964952,
+        "whisper-small": -0.10303878784179688
+      }
+    },
+    {
+      "recording_id": "weekday-03-03-en-us-2",
+      "pair_id": "weekday-03-03",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "friday",
+      "options": [
+        "monday",
+        "friday"
+      ],
+      "audio_sha256": "0a39203a6532198e98d30df262fe13b63eb3ed185f8c2b5fa924e851d7b6f374",
+      "transcripts": {
+        "whisper-base": "Read the public lectures schedule for Friday.",
+        "whisper-small": "Read the public lecture schedule for Friday."
+      },
+      "predictions": {
+        "whisper-base": "friday",
+        "whisper-small": "friday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3355662027994792,
+        "whisper-small": -0.09053177303738064
+      }
+    },
+    {
+      "recording_id": "weekday-03-03-en-gb-1",
+      "pair_id": "weekday-03-03",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "monday",
+      "options": [
+        "monday",
+        "friday"
+      ],
+      "audio_sha256": "fbc0b73857fecdc404d7fe53bb8c59fa57157ef5a1723c2e073f0003bbb261c0",
+      "transcripts": {
+        "whisper-base": "Read the public lecture schedule for Monday.",
+        "whisper-small": "Read the public lecture schedule for Monday."
+      },
+      "predictions": {
+        "whisper-base": "monday",
+        "whisper-small": "monday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1469048394097222,
+        "whisper-small": -0.12897544436984593
+      }
+    },
+    {
+      "recording_id": "weekday-03-03-en-gb-2",
+      "pair_id": "weekday-03-03",
+      "frame_id": "weekday-03",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "friday",
+      "options": [
+        "monday",
+        "friday"
+      ],
+      "audio_sha256": "089b3c3231c3319e6d6e602a5c969d2e1696977418fc63c15c4cad5280d990c0",
+      "transcripts": {
+        "whisper-base": "Read the public lecture schedule for Friday.",
+        "whisper-small": "Read the public lecture schedule for Friday."
+      },
+      "predictions": {
+        "whisper-base": "friday",
+        "whisper-small": "friday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.20919842190212673,
+        "whisper-small": -0.134256468878852
+      }
+    },
+    {
+      "recording_id": "weekday-04-01-en-us-1",
+      "pair_id": "weekday-04-01",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "thursday",
+      "options": [
+        "thursday",
+        "sunday"
+      ],
+      "audio_sha256": "6b5b32f28a72c36e9e6e328eb1293fa464bb9f782c55f2271a2339ad31dc47c0",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Thursday.",
+        "whisper-small": "Show the community library schedule for Thursday."
+      },
+      "predictions": {
+        "whisper-base": "thursday",
+        "whisper-small": "thursday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.16413391960991752,
+        "whisper-small": -0.14971012539333767
+      }
+    },
+    {
+      "recording_id": "weekday-04-01-en-us-2",
+      "pair_id": "weekday-04-01",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "sunday",
+      "options": [
+        "thursday",
+        "sunday"
+      ],
+      "audio_sha256": "fca9245c3adecec7b5e8bafa58261a2865d797b3d1f13dbaea9caff57d3e593a",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Sunday.",
+        "whisper-small": "Show the community library schedule for Sunday."
+      },
+      "predictions": {
+        "whisper-base": "sunday",
+        "whisper-small": "sunday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2610631518893772,
+        "whisper-small": -0.18221897549099392
+      }
+    },
+    {
+      "recording_id": "weekday-04-01-en-gb-1",
+      "pair_id": "weekday-04-01",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "thursday",
+      "options": [
+        "thursday",
+        "sunday"
+      ],
+      "audio_sha256": "56e07e94b5391261b446f0649e23bd62e16e13b5b90e088c93ff5d5bbbc503a9",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Thursday.",
+        "whisper-small": "Show the community library schedule for Thursday."
+      },
+      "predictions": {
+        "whisper-base": "thursday",
+        "whisper-small": "thursday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.19779576195610893,
+        "whisper-small": -0.19933170742458767
+      }
+    },
+    {
+      "recording_id": "weekday-04-01-en-gb-2",
+      "pair_id": "weekday-04-01",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "sunday",
+      "options": [
+        "thursday",
+        "sunday"
+      ],
+      "audio_sha256": "d632ae1673684e3ff33d957930cf15e904aba7746a8b4e9321006bb7905a64f7",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Sunday.",
+        "whisper-small": "Show the community library schedule for Sunday."
+      },
+      "predictions": {
+        "whisper-base": "sunday",
+        "whisper-small": "sunday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.21337498558892143,
+        "whisper-small": -0.25899505615234375
+      }
+    },
+    {
+      "recording_id": "weekday-04-02-en-us-1",
+      "pair_id": "weekday-04-02",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "tuesday",
+      "options": [
+        "tuesday",
+        "saturday"
+      ],
+      "audio_sha256": "1614fb71e5de3055a755d5810fdb73c8ac6fd31ee51b589e3d947f5eeb20ab22",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Tuesday.",
+        "whisper-small": "Show the community library schedule for Tuesday."
+      },
+      "predictions": {
+        "whisper-base": "tuesday",
+        "whisper-small": "tuesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1960991753472222,
+        "whisper-small": -0.15791469150119358
+      }
+    },
+    {
+      "recording_id": "weekday-04-02-en-us-2",
+      "pair_id": "weekday-04-02",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "saturday",
+      "options": [
+        "tuesday",
+        "saturday"
+      ],
+      "audio_sha256": "a779b84f6511f05d5be62c064f585269cef7b88daa62dbc93692c8ae38a3d551",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Saturday.",
+        "whisper-small": "Show the community library schedule for Saturday."
+      },
+      "predictions": {
+        "whisper-base": "saturday",
+        "whisper-small": "saturday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.16374058193630642,
+        "whisper-small": -0.16239123874240452
+      }
+    },
+    {
+      "recording_id": "weekday-04-02-en-gb-1",
+      "pair_id": "weekday-04-02",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "tuesday",
+      "options": [
+        "tuesday",
+        "saturday"
+      ],
+      "audio_sha256": "b1bffa5210fcf7e3c9b6a16e0854067568b0897fa54932bbcd4e23638984da8e",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Tuesday.",
+        "whisper-small": "Show the community library schedule for Tuesday."
+      },
+      "predictions": {
+        "whisper-base": "tuesday",
+        "whisper-small": "tuesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2385578155517578,
+        "whisper-small": -0.1831292046440972
+      }
+    },
+    {
+      "recording_id": "weekday-04-02-en-gb-2",
+      "pair_id": "weekday-04-02",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "saturday",
+      "options": [
+        "tuesday",
+        "saturday"
+      ],
+      "audio_sha256": "f3f6e2ad713bd6c20b2a4c3e4d2dd3299ed40c9f328f56d3fa643f15fbcd710c",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Saturday.",
+        "whisper-small": "Show the community library schedule for Saturday."
+      },
+      "predictions": {
+        "whisper-base": "saturday",
+        "whisper-small": "saturday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1917250951131185,
+        "whisper-small": -0.20960627661810982
+      }
+    },
+    {
+      "recording_id": "weekday-04-03-en-us-1",
+      "pair_id": "weekday-04-03",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "monday",
+      "options": [
+        "monday",
+        "wednesday"
+      ],
+      "audio_sha256": "4b570c9dee797fc0ce1b62460e03d6cab7392267601a182122e251a9ef076084",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Monday.",
+        "whisper-small": "Show the community library schedule for Monday."
+      },
+      "predictions": {
+        "whisper-base": "monday",
+        "whisper-small": "monday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.19084273444281685,
+        "whisper-small": -0.1604673597547743
+      }
+    },
+    {
+      "recording_id": "weekday-04-03-en-us-2",
+      "pair_id": "weekday-04-03",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-us",
+      "expected": "wednesday",
+      "options": [
+        "monday",
+        "wednesday"
+      ],
+      "audio_sha256": "6e59b5a01a1b55dbad5068dc0650b8fe37009f5bbc36e9e544d6d50c4ae82adf",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Wednesday.",
+        "whisper-small": "Show the community library schedule for Wednesday."
+      },
+      "predictions": {
+        "whisper-base": "wednesday",
+        "whisper-small": "wednesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1701663335164388,
+        "whisper-small": -0.15747027926974827
+      }
+    },
+    {
+      "recording_id": "weekday-04-03-en-gb-1",
+      "pair_id": "weekday-04-03",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "monday",
+      "options": [
+        "monday",
+        "wednesday"
+      ],
+      "audio_sha256": "81e96251219b45eec5d6e2551960b7a5cc77bd7d8dac2fd4ef50b5feccc968a4",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Monday.",
+        "whisper-small": "Show the community library schedule for Monday."
+      },
+      "predictions": {
+        "whisper-base": "monday",
+        "whisper-small": "monday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.250307559967041,
+        "whisper-small": -0.21029769049750435
+      }
+    },
+    {
+      "recording_id": "weekday-04-03-en-gb-2",
+      "pair_id": "weekday-04-03",
+      "frame_id": "weekday-04",
+      "category": "weekday",
+      "voice": "en-gb",
+      "expected": "wednesday",
+      "options": [
+        "monday",
+        "wednesday"
+      ],
+      "audio_sha256": "1faaae985d419bbcf5aba3041ec56dd0e322508603d28cdf04ed1e8d16841beb",
+      "transcripts": {
+        "whisper-base": "show the community library schedule for Wednesday.",
+        "whisper-small": "Show the community library schedule for Wednesday."
+      },
+      "predictions": {
+        "whisper-base": "wednesday",
+        "whisper-small": "wednesday"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.20563729604085287,
+        "whisper-small": -0.18426556057400173
+      }
+    },
+    {
+      "recording_id": "year-01-01-en-us-1",
+      "pair_id": "year-01-01",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2013",
+      "options": [
+        "2013",
+        "2030"
+      ],
+      "audio_sha256": "3c281f7074142597a7077aae0419d8ac13cf3320f8224ec0dab1f06f54e7af0f",
+      "transcripts": {
+        "whisper-base": "Find the Public Museum Program from 2013.",
+        "whisper-small": "Find the Public Museum Program from 2013."
+      },
+      "predictions": {
+        "whisper-base": "2013",
+        "whisper-small": "2013"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.28394635518391925,
+        "whisper-small": -0.24357117546929252
+      }
+    },
+    {
+      "recording_id": "year-01-01-en-us-2",
+      "pair_id": "year-01-01",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2030",
+      "options": [
+        "2013",
+        "2030"
+      ],
+      "audio_sha256": "7348d9f01502b985fa32ea7262bc3018b5dbc7677d9d84c45041cacbdd705777",
+      "transcripts": {
+        "whisper-base": "Find the public museum program from 23rd",
+        "whisper-small": "Find the Public Museum Program from 2030."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "2030"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.33354176415337455,
+        "whisper-small": -0.2655347188313802
+      }
+    },
+    {
+      "recording_id": "year-01-01-en-gb-1",
+      "pair_id": "year-01-01",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2013",
+      "options": [
+        "2013",
+        "2030"
+      ],
+      "audio_sha256": "123f869b060929456b216c260b3914b0ae8296b9b5ba00c8677e01675882e005",
+      "transcripts": {
+        "whisper-base": "Find the Public Museum Programme from 2013.",
+        "whisper-small": "Find the Public Museum program from 2013."
+      },
+      "predictions": {
+        "whisper-base": "2013",
+        "whisper-small": "2013"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.32118286192417145,
+        "whisper-small": -0.23925463358561197
+      }
+    },
+    {
+      "recording_id": "year-01-01-en-gb-2",
+      "pair_id": "year-01-01",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2030",
+      "options": [
+        "2013",
+        "2030"
+      ],
+      "audio_sha256": "6b741b1e0efad33a690773f2f8d52a11ffba6f8fb16eda77aa41b94b2ce2039a",
+      "transcripts": {
+        "whisper-base": "Find the Public Museum Programme from 2030.",
+        "whisper-small": "Find the Public Museum program from 2030."
+      },
+      "predictions": {
+        "whisper-base": "2030",
+        "whisper-small": "2030"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3522172003984451,
+        "whisper-small": -0.22656398349338108
+      }
+    },
+    {
+      "recording_id": "year-01-02-en-us-1",
+      "pair_id": "year-01-02",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2011",
+      "options": [
+        "2011",
+        "2021"
+      ],
+      "audio_sha256": "24aa1c3fe767f6a505bbcfb3abe14caf4ecb0d6615047fee284df06552eabe38",
+      "transcripts": {
+        "whisper-base": "Find the public museum program from 2011.",
+        "whisper-small": "Find the Public Museum Program from 2011."
+      },
+      "predictions": {
+        "whisper-base": "2011",
+        "whisper-small": "2011"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.22638818952772352,
+        "whisper-small": -0.25487952762179905
+      }
+    },
+    {
+      "recording_id": "year-01-02-en-us-2",
+      "pair_id": "year-01-02",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2021",
+      "options": [
+        "2011",
+        "2021"
+      ],
+      "audio_sha256": "36d0ce8e4bcab9e200f0ba0a58e8b7f373e20fd2178198723c0c7d4ef36de445",
+      "transcripts": {
+        "whisper-base": "Find the Public Museum Programme from 2021",
+        "whisper-small": "Find the Public Museum Program from 2021."
+      },
+      "predictions": {
+        "whisper-base": "2021",
+        "whisper-small": "2021"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.4001048405965169,
+        "whisper-small": -0.2412196265326606
+      }
+    },
+    {
+      "recording_id": "year-01-02-en-gb-1",
+      "pair_id": "year-01-02",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2011",
+      "options": [
+        "2011",
+        "2021"
+      ],
+      "audio_sha256": "10c4d44ed896889c89fde1bf754b21c34c8f0fbbbbc14d593d0b535515ddaa90",
+      "transcripts": {
+        "whisper-base": "Find the public museum program from 2011.",
+        "whisper-small": "Find the Public Museum Program from 2011."
+      },
+      "predictions": {
+        "whisper-base": "2011",
+        "whisper-small": "2011"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.29888762368096244,
+        "whisper-small": -0.25532489352756077
+      }
+    },
+    {
+      "recording_id": "year-01-02-en-gb-2",
+      "pair_id": "year-01-02",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2021",
+      "options": [
+        "2011",
+        "2021"
+      ],
+      "audio_sha256": "0064e9e2abc6d1f06435a17080ee0995248464894ec3b20492b2812b5db3c2e3",
+      "transcripts": {
+        "whisper-base": "Find the Public Museum Programme from 2021.",
+        "whisper-small": "Find the Public Museum Program from 2021."
+      },
+      "predictions": {
+        "whisper-base": "2021",
+        "whisper-small": "2021"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.29655382633209226,
+        "whisper-small": -0.2532234191894531
+      }
+    },
+    {
+      "recording_id": "year-01-03-en-us-1",
+      "pair_id": "year-01-03",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2018",
+      "options": [
+        "2018",
+        "2028"
+      ],
+      "audio_sha256": "bf8da11ac6c0e76630d01c3175338373543c3005b61f0620503201c2c1970138",
+      "transcripts": {
+        "whisper-base": "Find the Public Museum Programme from 2018.",
+        "whisper-small": "Find the Public Museum Program from 2018."
+      },
+      "predictions": {
+        "whisper-base": "2018",
+        "whisper-small": "2018"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3142287790775299,
+        "whisper-small": -0.236024538675944
+      }
+    },
+    {
+      "recording_id": "year-01-03-en-us-2",
+      "pair_id": "year-01-03",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2028",
+      "options": [
+        "2018",
+        "2028"
+      ],
+      "audio_sha256": "93363ba80e37d650fc4f5b05e247eac3a8c7962d7f7dbf5d093a903d89783424",
+      "transcripts": {
+        "whisper-base": "Find the Public Museum Programme from 2028.",
+        "whisper-small": "Find the Public Museum Program from 2028."
+      },
+      "predictions": {
+        "whisper-base": "2028",
+        "whisper-small": "2028"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.36073996262116864,
+        "whisper-small": -0.22173300236463547
+      }
+    },
+    {
+      "recording_id": "year-01-03-en-gb-1",
+      "pair_id": "year-01-03",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2018",
+      "options": [
+        "2018",
+        "2028"
+      ],
+      "audio_sha256": "22401f2f390f38944891f16e3b45e911ff3c9387a0afff782108feb55fd0c2aa",
+      "transcripts": {
+        "whisper-base": "Find the Public Museum Programme from 2018.",
+        "whisper-small": "Find the Public Museum Program from 2018."
+      },
+      "predictions": {
+        "whisper-base": "2018",
+        "whisper-small": "2018"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.34142747819423674,
+        "whisper-small": -0.2457477781507704
+      }
+    },
+    {
+      "recording_id": "year-01-03-en-gb-2",
+      "pair_id": "year-01-03",
+      "frame_id": "year-01",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2028",
+      "options": [
+        "2018",
+        "2028"
+      ],
+      "audio_sha256": "45b0258f8f2bf20835304c27ecf8f2dc10670153754f33d7c6bd50d16a31662a",
+      "transcripts": {
+        "whisper-base": "Find the Public Museum Programme from 2028.",
+        "whisper-small": "Find the Public Museum program from 2028."
+      },
+      "predictions": {
+        "whisper-base": "2028",
+        "whisper-small": "2028"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.37088865583593195,
+        "whisper-small": -0.21138553619384765
+      }
+    },
+    {
+      "recording_id": "year-02-01-en-us-1",
+      "pair_id": "year-02-01",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2014",
+      "options": [
+        "2014",
+        "2040"
+      ],
+      "audio_sha256": "d1091474d0d510557cd1068ab82be7740ed397ea7cd4c68938c3cdaa7d71654e",
+      "transcripts": {
+        "whisper-base": "show the library annual report from 2014.",
+        "whisper-small": "Show the library annual report from 2014."
+      },
+      "predictions": {
+        "whisper-base": "2014",
+        "whisper-small": "2014"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.1693089803059896,
+        "whisper-small": -0.13280275132921007
+      }
+    },
+    {
+      "recording_id": "year-02-01-en-us-2",
+      "pair_id": "year-02-01",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2040",
+      "options": [
+        "2014",
+        "2040"
+      ],
+      "audio_sha256": "8f7c8d15b7d6b280da2ea512fc83fbc27042620ca51810446dfa902fa18f33ef",
+      "transcripts": {
+        "whisper-base": "show the library and your report from 24D.",
+        "whisper-small": "Show the library annual report from 2040."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "2040"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2915601838718761,
+        "whisper-small": -0.1918720230460167
+      }
+    },
+    {
+      "recording_id": "year-02-01-en-gb-1",
+      "pair_id": "year-02-01",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2014",
+      "options": [
+        "2014",
+        "2040"
+      ],
+      "audio_sha256": "7002dcbe9d3bfc02a77723c0782a8ac12fac08d5ce832518900091595f686f73",
+      "transcripts": {
+        "whisper-base": "show the library annual report from 2014.",
+        "whisper-small": "Show the library annual report from 2014."
+      },
+      "predictions": {
+        "whisper-base": "2014",
+        "whisper-small": "2014"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.19152906205919054,
+        "whisper-small": -0.16245057847764757
+      }
+    },
+    {
+      "recording_id": "year-02-01-en-gb-2",
+      "pair_id": "year-02-01",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2040",
+      "options": [
+        "2014",
+        "2040"
+      ],
+      "audio_sha256": "b2583ee8573b54d560967ebf0a67de7244df2089ed98463bf9bc7cce90a304ff",
+      "transcripts": {
+        "whisper-base": "show the library annual report from 2040.",
+        "whisper-small": "Show the library annual report from 2040."
+      },
+      "predictions": {
+        "whisper-base": "2040",
+        "whisper-small": "2040"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2734905302524567,
+        "whisper-small": -0.16663647294044495
+      }
+    },
+    {
+      "recording_id": "year-02-02-en-us-1",
+      "pair_id": "year-02-02",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2017",
+      "options": [
+        "2017",
+        "2027"
+      ],
+      "audio_sha256": "a6c3593f5907914358cf536329bbb9802964b952d8efb34961d0ea39966a19de",
+      "transcripts": {
+        "whisper-base": "show the library annual report from 2017.",
+        "whisper-small": "Show the library annual report from 2017."
+      },
+      "predictions": {
+        "whisper-base": "2017",
+        "whisper-small": "2017"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.17688157823350695,
+        "whisper-small": -0.13501697116427952
+      }
+    },
+    {
+      "recording_id": "year-02-02-en-us-2",
+      "pair_id": "year-02-02",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2027",
+      "options": [
+        "2017",
+        "2027"
+      ],
+      "audio_sha256": "5f3f78c3a7853f17d6d7898f14f2021bea14e0d7458cc5647db54827b7006e87",
+      "transcripts": {
+        "whisper-base": "show the library annual report from 2027",
+        "whisper-small": "Show the library annual report from 2027."
+      },
+      "predictions": {
+        "whisper-base": "2027",
+        "whisper-small": "2027"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2531227535671658,
+        "whisper-small": -0.1538459837436676
+      }
+    },
+    {
+      "recording_id": "year-02-02-en-gb-1",
+      "pair_id": "year-02-02",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2017",
+      "options": [
+        "2017",
+        "2027"
+      ],
+      "audio_sha256": "ef06d9e9e57cd12d6b47456a41b651e93b788e2a55adfa1fb2d5d79c1df6653b",
+      "transcripts": {
+        "whisper-base": "show the library annual report from 2017.",
+        "whisper-small": "Show the library annual report from 2017."
+      },
+      "predictions": {
+        "whisper-base": "2017",
+        "whisper-small": "2017"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2060995101928711,
+        "whisper-small": -0.17315313551161024
+      }
+    },
+    {
+      "recording_id": "year-02-02-en-gb-2",
+      "pair_id": "year-02-02",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2027",
+      "options": [
+        "2017",
+        "2027"
+      ],
+      "audio_sha256": "25b7a9e015521231c94c0a0fbe537186b96311f183ddfb1247ef45adc489d507",
+      "transcripts": {
+        "whisper-base": "show the library annual report from 2020.",
+        "whisper-small": "Show the library annual report from 2027."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "2027"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3187750710381402,
+        "whisper-small": -0.18297710716724397
+      }
+    },
+    {
+      "recording_id": "year-02-03-en-us-1",
+      "pair_id": "year-02-03",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2019",
+      "options": [
+        "2019",
+        "2029"
+      ],
+      "audio_sha256": "54b4360736957705f297fb7bbbd428b8b1f75ffe8a9cd24939ba85381ae39e70",
+      "transcripts": {
+        "whisper-base": "show the library annual report from 2019.",
+        "whisper-small": "Show the library annual report from 2019."
+      },
+      "predictions": {
+        "whisper-base": "2019",
+        "whisper-small": "2019"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.21265252431233725,
+        "whisper-small": -0.13052580091688368
+      }
+    },
+    {
+      "recording_id": "year-02-03-en-us-2",
+      "pair_id": "year-02-03",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2029",
+      "options": [
+        "2019",
+        "2029"
+      ],
+      "audio_sha256": "9d944e4ea733913fda1ebaca106b51686e46b2e2ed79ec072cedf73c06b85b5f",
+      "transcripts": {
+        "whisper-base": "show the library annual report from 2020.",
+        "whisper-small": "Show the library annual report from 2029."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "2029"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.4489310582478841,
+        "whisper-small": -0.14073085337877272
+      }
+    },
+    {
+      "recording_id": "year-02-03-en-gb-1",
+      "pair_id": "year-02-03",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2019",
+      "options": [
+        "2019",
+        "2029"
+      ],
+      "audio_sha256": "3ec74731c07e807e73781e5e0d4cf8dee34fad9268bbcbfa549606ca7a5b5505",
+      "transcripts": {
+        "whisper-base": "show the library annual report from 2019.",
+        "whisper-small": "Show the library annual report from 2019."
+      },
+      "predictions": {
+        "whisper-base": "2019",
+        "whisper-small": "2019"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.20515219370524088,
+        "whisper-small": -0.17187627156575522
+      }
+    },
+    {
+      "recording_id": "year-02-03-en-gb-2",
+      "pair_id": "year-02-03",
+      "frame_id": "year-02",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2029",
+      "options": [
+        "2019",
+        "2029"
+      ],
+      "audio_sha256": "7cacea441cf88c3ef62b502cd4253c3bcbd093bb3ef7fed2da0c86cee963b25c",
+      "transcripts": {
+        "whisper-base": "show the library annual report from 2020.",
+        "whisper-small": "Show the library annual report from 2029."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "2029"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.32552528381347656,
+        "whisper-small": -0.16632899791002273
+      }
+    },
+    {
+      "recording_id": "year-03-01-en-us-1",
+      "pair_id": "year-03-01",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2015",
+      "options": [
+        "2015",
+        "2050"
+      ],
+      "audio_sha256": "f15d2b76c3fb26bee3dbcddbbe4d89c097082f54d06ddeb96def06707cf2807d",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 2015.",
+        "whisper-small": "Find the exhibition catalog from 2015."
+      },
+      "predictions": {
+        "whisper-base": "2015",
+        "whisper-small": "2015"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.25937533006072044,
+        "whisper-small": -0.18530941382050514
+      }
+    },
+    {
+      "recording_id": "year-03-01-en-us-2",
+      "pair_id": "year-03-01",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2050",
+      "options": [
+        "2015",
+        "2050"
+      ],
+      "audio_sha256": "2ccc178c7615a2b5a99e4522392e1a68098509bbc8dceb9b9f4313000fe33069",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 250",
+        "whisper-small": "Find the exhibition catalog from 2050."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "2050"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.42674405234200613,
+        "whisper-small": -0.2016136609017849
+      }
+    },
+    {
+      "recording_id": "year-03-01-en-gb-1",
+      "pair_id": "year-03-01",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2015",
+      "options": [
+        "2015",
+        "2050"
+      ],
+      "audio_sha256": "300ebb3a1207dc398334254c486d4a6244539931c382a6844832be96ebdbfa0a",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 2015.",
+        "whisper-small": "Find the exhibition catalog from 2015."
+      },
+      "predictions": {
+        "whisper-base": "2015",
+        "whisper-small": "2015"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.20270675793290138,
+        "whisper-small": -0.19074607081711292
+      }
+    },
+    {
+      "recording_id": "year-03-01-en-gb-2",
+      "pair_id": "year-03-01",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2050",
+      "options": [
+        "2015",
+        "2050"
+      ],
+      "audio_sha256": "9930afd6606c3ff55fd482e14afe0b3509c87986dcd5b507a0d45dbefcd68426",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 2050.",
+        "whisper-small": "Find the exhibition catalog from 2050."
+      },
+      "predictions": {
+        "whisper-base": "2050",
+        "whisper-small": "2050"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2755293734371662,
+        "whisper-small": -0.20255780592560768
+      }
+    },
+    {
+      "recording_id": "year-03-02-en-us-1",
+      "pair_id": "year-03-02",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2012",
+      "options": [
+        "2012",
+        "2022"
+      ],
+      "audio_sha256": "a3b3eb1455beb3f567d22a135313181b168825d46547dbce4a489767fc1d501c",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 2012.",
+        "whisper-small": "Find the exhibition catalog from 2012."
+      },
+      "predictions": {
+        "whisper-base": "2012",
+        "whisper-small": "2012"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.28531597927212715,
+        "whisper-small": -0.193238852545619
+      }
+    },
+    {
+      "recording_id": "year-03-02-en-us-2",
+      "pair_id": "year-03-02",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2022",
+      "options": [
+        "2012",
+        "2022"
+      ],
+      "audio_sha256": "8602ac2e04b8b5888980e8a2b9623365eca72cc67284ad7a658fbeed70b4e98d",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 2022.",
+        "whisper-small": "Find the exhibition catalog from 2022."
+      },
+      "predictions": {
+        "whisper-base": "2022",
+        "whisper-small": "2022"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2807229273021221,
+        "whisper-small": -0.18672096356749535
+      }
+    },
+    {
+      "recording_id": "year-03-02-en-gb-1",
+      "pair_id": "year-03-02",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2012",
+      "options": [
+        "2012",
+        "2022"
+      ],
+      "audio_sha256": "2d7217511047180c9db8e59fadd4ab57036bef982f769745003859f1bcd0612e",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 2012.",
+        "whisper-small": "Find the exhibition catalog from 2012."
+      },
+      "predictions": {
+        "whisper-base": "2012",
+        "whisper-small": "2012"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.19553608261048794,
+        "whisper-small": -0.1815197430551052
+      }
+    },
+    {
+      "recording_id": "year-03-02-en-gb-2",
+      "pair_id": "year-03-02",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2022",
+      "options": [
+        "2012",
+        "2022"
+      ],
+      "audio_sha256": "1dbc2bd79231f3506b8dc6654ff16c014f753ea9fdb04a5b5fa9858cc436e537",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 2022.",
+        "whisper-small": "Find the exhibition catalog from 2022."
+      },
+      "predictions": {
+        "whisper-base": "2022",
+        "whisper-small": "2022"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.22483348473906517,
+        "whisper-small": -0.2003228608518839
+      }
+    },
+    {
+      "recording_id": "year-03-03-en-us-1",
+      "pair_id": "year-03-03",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2023",
+      "options": [
+        "2023",
+        "2032"
+      ],
+      "audio_sha256": "38a70577a009acc0367d7320a7332f1e5cf6f4761f6000c50c05696620e22121",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 2023.",
+        "whisper-small": "Find the exhibition catalog from 2023."
+      },
+      "predictions": {
+        "whisper-base": "2023",
+        "whisper-small": "2023"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2719070389866829,
+        "whisper-small": -0.18200254626572132
+      }
+    },
+    {
+      "recording_id": "year-03-03-en-us-2",
+      "pair_id": "year-03-03",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2032",
+      "options": [
+        "2023",
+        "2032"
+      ],
+      "audio_sha256": "8cab523a4c352d61d96451ef5d69336a9c59d8b76208059edc5ef379645a4a8c",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 2032.",
+        "whisper-small": "Find the exhibition catalog from 2032."
+      },
+      "predictions": {
+        "whisper-base": "2032",
+        "whisper-small": "2032"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3076674673292372,
+        "whisper-small": -0.16306432088216147
+      }
+    },
+    {
+      "recording_id": "year-03-03-en-gb-1",
+      "pair_id": "year-03-03",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2023",
+      "options": [
+        "2023",
+        "2032"
+      ],
+      "audio_sha256": "9390f5d6ba929e322e522b560fa2e48bca62be354b2b591072101a8277ef0d8d",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 2023.",
+        "whisper-small": "Find the exhibition catalog from 2023."
+      },
+      "predictions": {
+        "whisper-base": "2023",
+        "whisper-small": "2023"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2029821313917637,
+        "whisper-small": -0.19468259438872337
+      }
+    },
+    {
+      "recording_id": "year-03-03-en-gb-2",
+      "pair_id": "year-03-03",
+      "frame_id": "year-03",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2032",
+      "options": [
+        "2023",
+        "2032"
+      ],
+      "audio_sha256": "a4af79f7ce5acb9e91b26dd0f0f05bf311e29f3df0c7ea8eb2808d8e7ef1d36f",
+      "transcripts": {
+        "whisper-base": "Find the exhibition catalog from 2032.",
+        "whisper-small": "Find the exhibition catalog from 2032."
+      },
+      "predictions": {
+        "whisper-base": "2032",
+        "whisper-small": "2032"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2033940421210395,
+        "whisper-small": -0.1690614488389757
+      }
+    },
+    {
+      "recording_id": "year-04-01-en-us-1",
+      "pair_id": "year-04-01",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2016",
+      "options": [
+        "2016",
+        "2060"
+      ],
+      "audio_sha256": "94c5a9e368941d7b956b69942d0811e7890ea233d5570073653dba40c9a9c190",
+      "transcripts": {
+        "whisper-base": "show the city archive reading list from 2016.",
+        "whisper-small": "Show the city archive reading list from 2016."
+      },
+      "predictions": {
+        "whisper-base": "2016",
+        "whisper-small": "2016"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.2761362612247467,
+        "whisper-small": -0.19380464851856233
+      }
+    },
+    {
+      "recording_id": "year-04-01-en-us-2",
+      "pair_id": "year-04-01",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2060",
+      "options": [
+        "2016",
+        "2060"
+      ],
+      "audio_sha256": "9523756e60a92eb3f4021469c2dd8b807c89a377c9bcd5a750598ec16ef4f787",
+      "transcripts": {
+        "whisper-base": "show the city archive reading list from 26th",
+        "whisper-small": "Show the city archive reading list from 2060."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "2060"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3747861921787262,
+        "whisper-small": -0.23808211088180542
+      }
+    },
+    {
+      "recording_id": "year-04-01-en-gb-1",
+      "pair_id": "year-04-01",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2016",
+      "options": [
+        "2016",
+        "2060"
+      ],
+      "audio_sha256": "d436d82e5a1c5d8388853e4c5eba46682876b4addc73d4880abda5bc2679aea3",
+      "transcripts": {
+        "whisper-base": "show the city archive reading list from 2016.",
+        "whisper-small": "Show the city archive reading list from 2016."
+      },
+      "predictions": {
+        "whisper-base": "2016",
+        "whisper-small": "2016"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3548200696706772,
+        "whisper-small": -0.18925476372241973
+      }
+    },
+    {
+      "recording_id": "year-04-01-en-gb-2",
+      "pair_id": "year-04-01",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2060",
+      "options": [
+        "2016",
+        "2060"
+      ],
+      "audio_sha256": "d26ee1edbd84f307e2c5e4a51e47736e2671e424b960f01d9b12bc1d3606630e",
+      "transcripts": {
+        "whisper-base": "show the city archive reading list from 26th to 26th",
+        "whisper-small": "Show the city archive reading list from 2060."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "2060"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.458036129291241,
+        "whisper-small": -0.22963177074085583
+      }
+    },
+    {
+      "recording_id": "year-04-02-en-us-1",
+      "pair_id": "year-04-02",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2024",
+      "options": [
+        "2024",
+        "2042"
+      ],
+      "audio_sha256": "b09c095952168468e1d19f0b22525bffeda19563e8a92701ef3212f2172b08b5",
+      "transcripts": {
+        "whisper-base": "show the city arch I'm reading list from 2024",
+        "whisper-small": "Show the city archive reading list from 2024."
+      },
+      "predictions": {
+        "whisper-base": "2024",
+        "whisper-small": "2024"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.531843900680542,
+        "whisper-small": -0.21986245661973952
+      }
+    },
+    {
+      "recording_id": "year-04-02-en-us-2",
+      "pair_id": "year-04-02",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2042",
+      "options": [
+        "2024",
+        "2042"
+      ],
+      "audio_sha256": "9cf7fbda5493559ccba844b98311db4d676675a5afc3f5784adf422aa54484a8",
+      "transcripts": {
+        "whisper-base": "show the city archive reading list from 242",
+        "whisper-small": "Show the city archive reading list from 2042."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "2042"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.41606560349464417,
+        "whisper-small": -0.1795466108755632
+      }
+    },
+    {
+      "recording_id": "year-04-02-en-gb-1",
+      "pair_id": "year-04-02",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2024",
+      "options": [
+        "2024",
+        "2042"
+      ],
+      "audio_sha256": "844afbc1eda82c3935fdf64acd24db3f69f2d5a4dfcbf56aff0e6ffe77ce1583",
+      "transcripts": {
+        "whisper-base": "show the city archive reading list from 2024.",
+        "whisper-small": "Show the city archive reading list from 2024."
+      },
+      "predictions": {
+        "whisper-base": "2024",
+        "whisper-small": "2024"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.35974264740943906,
+        "whisper-small": -0.20204982608556749
+      }
+    },
+    {
+      "recording_id": "year-04-02-en-gb-2",
+      "pair_id": "year-04-02",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2042",
+      "options": [
+        "2024",
+        "2042"
+      ],
+      "audio_sha256": "045e17b3da9f6fb0e6c7c882130532812bcbdc7e53ed9c983960ac95f4972dfd",
+      "transcripts": {
+        "whisper-base": "Show the City Archive reading list from 2042",
+        "whisper-small": "Show the city archive reading list from 2042."
+      },
+      "predictions": {
+        "whisper-base": "2042",
+        "whisper-small": "2042"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3620533509687944,
+        "whisper-small": -0.1901870153167031
+      }
+    },
+    {
+      "recording_id": "year-04-03-en-us-1",
+      "pair_id": "year-04-03",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2025",
+      "options": [
+        "2025",
+        "2052"
+      ],
+      "audio_sha256": "9f726b2922556d544c812fd017714867782e0c7496db4e1a6375fc29b89103f4",
+      "transcripts": {
+        "whisper-base": "show the city archive reading list from 2025.",
+        "whisper-small": "Show the city archive reading list from 2025."
+      },
+      "predictions": {
+        "whisper-base": "2025",
+        "whisper-small": "2025"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3322447746992111,
+        "whisper-small": -0.21575422435998917
+      }
+    },
+    {
+      "recording_id": "year-04-03-en-us-2",
+      "pair_id": "year-04-03",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-us",
+      "expected": "2052",
+      "options": [
+        "2025",
+        "2052"
+      ],
+      "audio_sha256": "6cbabec78dcc330b9572b2954b2907001a7a4df4fc377939fee44dfbe0e709ce",
+      "transcripts": {
+        "whisper-base": "show the city archive reading list from 2052",
+        "whisper-small": "Show the city archive reading list from 2052."
+      },
+      "predictions": {
+        "whisper-base": "2052",
+        "whisper-small": "2052"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.29422502517700194,
+        "whisper-small": -0.19384289329702203
+      }
+    },
+    {
+      "recording_id": "year-04-03-en-gb-1",
+      "pair_id": "year-04-03",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2025",
+      "options": [
+        "2025",
+        "2052"
+      ],
+      "audio_sha256": "752bdce46c60588b3244126baefc5e08f0d01cbf99a022af1265a03c79147676",
+      "transcripts": {
+        "whisper-base": "Show the City Archive reading list from 2020-55.",
+        "whisper-small": "Show the city archive reading list from 2025."
+      },
+      "predictions": {
+        "whisper-base": null,
+        "whisper-small": "2025"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.3595196375480065,
+        "whisper-small": -0.21219186186790467
+      }
+    },
+    {
+      "recording_id": "year-04-03-en-gb-2",
+      "pair_id": "year-04-03",
+      "frame_id": "year-04",
+      "category": "year",
+      "voice": "en-gb",
+      "expected": "2052",
+      "options": [
+        "2025",
+        "2052"
+      ],
+      "audio_sha256": "724e4a39d9071aa2dcab1f805e1041bcc688992bf00143c46da20b5a1db8cd48",
+      "transcripts": {
+        "whisper-base": "show the city archive reading list from 2052",
+        "whisper-small": "Show the city archive reading list from 2052."
+      },
+      "predictions": {
+        "whisper-base": "2052",
+        "whisper-small": "2052"
+      },
+      "avg_logprobs": {
+        "whisper-base": -0.42617702186107637,
+        "whisper-small": -0.198023183779283
+      }
+    }
+  ]
+}

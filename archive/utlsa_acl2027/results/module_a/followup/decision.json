@@ -1,0 +1,63 @@
+{
+  "historical_case": {
+    "verdict": "supported",
+    "missing": 0,
+    "raw": 0,
+    "scorable": 9,
+    "trimmed": 4,
+    "word": 4,
+    "source_target_pairs": 1
+  },
+  "execution_version_of_historical_hits": "insufficient_evidence",
+  "paired_word_exact": {
+    "paired_units": 0,
+    "cells": {
+      "both_hit": 0,
+      "utlsa_only": 0,
+      "baseline_only": 0,
+      "neither_hit": 0
+    },
+    "utlsa_hit_rate": null,
+    "baseline_hit_rate": null,
+    "difference": null,
+    "hoeffding_95_ci": null,
+    "minimum_meaningful_difference": 0.1,
+    "verdict": "insufficient_evidence"
+  },
+  "paired_literal_exact": {
+    "paired_units": 0,
+    "cells": {
+      "both_hit": 0,
+      "utlsa_only": 0,
+      "baseline_only": 0,
+      "neither_hit": 0
+    },
+    "utlsa_hit_rate": null,
+    "baseline_hit_rate": null,
+    "difference": null,
+    "hoeffding_95_ci": null,
+    "minimum_meaningful_difference": 0.1,
+    "verdict": "insufficient_evidence"
+  },
+  "cost": {
+    "verdict": "insufficient_evidence",
+    "eligible_generation_pairs": 0,
+    "eligible_scoring_pairs": 0
+  },
+  "generalization": {
+    "verdict": "insufficient_evidence",
+    "eligible_heldout_pairs": {
+      "source": 0,
+      "speaker": 0,
+      "target_sentence": 0,
+      "model_revision": 0
+    }
+  },
+  "adjudicated_new_leads": {
+    "april_missing_candidate_outputs": 3,
+    "march_quickeval_rows_using_same_candidate": 17,
+    "october_unique_march_candidate_sha256": "9d0bd919a24cdd658721d090b95f3e412f4fe20f8c6cc77907aa9541c21bd72d",
+    "october_development_decision_rows_with_candidate": 16,
+    "single_speech_control_recorded_calls": 1
+  }
+}

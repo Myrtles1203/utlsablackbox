@@ -1,11 +1,7 @@
-# Sources and reuse
+# 来源与署名
 
-The repository packages the UTLSA study implementation and a prospective development comparison of UTLSA, RGE, DGWE, decoder CE and full-frame encoder loss. RGE/DGWE use the study's shared Whisper-surrogate adaptation; this is not an original-author end-to-end reproduction. See `utlsa_core/PROVENANCE.json` for implementation identities and portable changes.
+本仓库整合用户的UTLSA–ACL2027研究文档、实验报告与分析图表。原文来源、阶段和摘要在 `source_manifest.json` 登记；归档快照保留对应作者和外部引用，不将历史工作重新认领为本轮新增研究。
 
-The LibriSpeech recordings in `data/` are from *LibriSpeech: An ASR Corpus Based on Public Domain Audio Books*, Vassil Panayotov, Guoguo Chen, Daniel Povey and Sanjeev Khudanpur, ICASSP 2015. They are distributed under CC BY 4.0. Preserve `data/source_provenance/LICENSE.TXT` and `README.TXT` with any redistribution. The source speech samples are unchanged; the storage format is mono 16 kHz FLOAT WAV. https://www.openslr.org/12/
+外部方法的论文与适配身份见 `docs/07_methods_and_baselines.md`。本仓库中的ZQ/RGE/DGWE说明不代表作者代码，也不获得原作者背书。使用公开语音和模型时应继续遵守其原许可；LibriSpeech来源为CC BY4.0，Whisper权重不随此文档仓库发布。
 
-The ten neutral target recordings were synthesized with eSpeak 1.48.03, voice `en-us`, 160 words per minute. Six are byte-identical copies of previously registered development targets and four were newly synthesized for this panel. See `data/targets.json` and `data/manifest.json`.
-
-Whisper weights are not included. Model metadata/tokenizers in `configs/model_metadata/` preserve the exact registered runtime inputs; they originate from OpenAI Whisper and its model mirrors. Obtain weights from the corresponding `openai/whisper-*` model repositories under their terms, then verify their SHA-256 against `configs/models.expected.json`.
-
-No new license for the study's own source code is granted by this packaging step. Repository ownership and upstream licenses remain with their respective authors.
+未对用户原文、第三方论文、原录音、模型或上游代码统一添加新的开源许可。原授权及原许可分别适用。新文档由Codex协助整合、核验与编辑，研究判断及最终投稿由作者负责。

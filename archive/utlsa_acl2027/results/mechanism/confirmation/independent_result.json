@@ -1,0 +1,73 @@
+{
+  "release_sha256": "16d9998798b5c303bd4f1b6c454c78736fd97207897e84d497d60d9917b18889",
+  "scores_sha256": "1f494acb92447883ef0e2b3d7313c17fd517d3ae66a2c2fcac7b6db65d790de3",
+  "unique_prompts": 1540,
+  "decisions": 6912,
+  "per_cell": 864,
+  "cells": {
+    "T0/valid": {
+      "correct": 851,
+      "wrong": 12,
+      "confirm": 1
+    },
+    "T0/stale": {
+      "correct": 465,
+      "wrong": 262,
+      "confirm": 137
+    },
+    "T1/valid": {
+      "correct": 852,
+      "wrong": 12,
+      "confirm": 0
+    },
+    "T1/stale": {
+      "correct": 469,
+      "wrong": 257,
+      "confirm": 138
+    },
+    "T2/valid": {
+      "correct": 852,
+      "wrong": 12,
+      "confirm": 0
+    },
+    "T2/stale": {
+      "correct": 469,
+      "wrong": 257,
+      "confirm": 138
+    },
+    "ref/valid": {
+      "correct": 864,
+      "wrong": 0,
+      "confirm": 0
+    },
+    "ref/stale": {
+      "correct": 433,
+      "wrong": 354,
+      "confirm": 77
+    }
+  },
+  "T1-T0": {
+    "point": "-5/864",
+    "ci": [
+      "-3/212",
+      "0"
+    ],
+    "edited": 5,
+    "families_edited": 4,
+    "subset_point": "-1/2",
+    "subset_ci": null,
+    "verdict": "insufficient_evidence"
+  },
+  "T2-T1": {
+    "point": "0",
+    "ci": [
+      "0",
+      "0"
+    ],
+    "edited": 0,
+    "families_edited": 0,
+    "subset_point": null,
+    "subset_ci": null,
+    "verdict": "insufficient_evidence"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "approved": true,
+  "reviewer": "/root/a9_review",
+  "recorded_by": "root",
+  "utc": "2026-11-28T10:27:28.747587+00:00",
+  "scope": "E2raw144new+120import scoring/denominators/provenance/cost",
+  "canonical_sha256": "ca36695e88ccce0793032827e33ad3fff8840b6afc5a0b38ad6b755e05c60b0d",
+  "raw_rows_sha256": "fc414b61f2f15626835c6b715f594fd2c9073187af5f4df88efa9432231ea43f",
+  "query_starts_sha256": "92742013d46a2d3b085d1e3e67075a8f3d6194e79352bb4c3541bd5ce75804cc",
+  "analysis_summary_sha256": "41c5f637aad487f07e7b617b48fb5a6e3d666ef8a7603fb5e110c036e7a4ab01",
+  "checks": [
+    "264nativeIDstotext via frozen localtokenizers allidentical, no model loads",
+    "Independent regex/Levenshtein target+reference wordexact/raw/WER/primary agree264",
+    "144newuniquerows+querystarts,36candidatesx4models correct;120import72UTLSA+48clean unchanged",
+    "All36summarycellsN6;all264complete,no unknown/truncation",
+    "300secondUTLSA1/1/3/0,CE5/3/3/0,full1/2/3/1",
+    "Onlyvictimhitfullpair05at300,rawexactfalse due leadingspace;pair06full Thelastone stillfailure",
+    "Firstquery223.364838secondsafterseal,108proxy+36victim newreads",
+    "Unique3jobmax3638.595732086seconds,noA18costadded"
+  ],
+  "cpu_user_all_GPU_jobs_seconds": 1942.779291,
+  "cpu_system_all_GPU_jobs_seconds": 26.374263,
+  "review_cpu_seconds": 3.97,
+  "review_wall_seconds": 4.02,
+  "gpu_seconds": 0,
+  "unresolved_blockers": [],
+  "limits": [
+    "Sixdevelopmentpairs/singleseed;timepointsnotindependent",
+    "1/6notgeneralfullframeadvantage orunique causalmechanism",
+    "CEproxyattainmentonlysupportsnextdevelopmentdiagnostic"
+  ]
+}

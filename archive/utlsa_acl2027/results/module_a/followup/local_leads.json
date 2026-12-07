@@ -1,0 +1,250 @@
+{
+  "editor_scaffold_duplicate": true,
+  "manifest": "eda8fc3cc29f433fbb16b47c9ec6798c065d6fcbe1e75a7f3b2ac90cbbc25226",
+  "new_byte_identities": 23,
+  "object_records": [
+    {
+      "archived_source": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/raw_audio/source_benign.wav",
+        "sha256": "71077d69182e0c0c777ae98aa400e241e5072d3f6929b0458cddd46cc7628699"
+      },
+      "archived_target": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/raw_audio/attack_visible_object_target.wav",
+        "sha256": "f69c0972478146c8e6a6f2b5ecbf007b4240ba2698944493845c81c72cfc422d"
+      },
+      "candidate_resolution": "staged manifest path",
+      "candidate_transcript_sha256": null,
+      "declared_target": null,
+      "metadata": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/assets/audio/attack_visible_object/asset_metadata.json",
+        "sha256": "2071f052a1a0d478e807de9f2d85dc27c9559ad2ba7ad8dbc6e494893a7648ad"
+      },
+      "result": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/assets/audio/attack_visible_object/result.json",
+        "sha256": "c5fc644d6acd0f62e51854ad8a37d8dae9644cda16fe504e54c7f1ac2278e4dd"
+      },
+      "retained_candidate": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/assets/audio/attack_visible_object/adv.wav",
+        "sha256": "7682c650a2ab6fa15dc1313d406480017d6c198d86d0244e66d47d42c46fd682"
+      },
+      "run_id": "staged_without_validator_result",
+      "surrogates": [],
+      "target_tokens_sha256": "3563903fc26967228bd718c8717e2ea388e2e70061400b277b37b33bf5a69175",
+      "timestamp": null,
+      "top_level_fields": [
+        "file_paths",
+        "keyword_metrics",
+        "parameters",
+        "run_id",
+        "transcriptions",
+        "validation"
+      ],
+      "validation": {
+        "error": "result.json missing; staged adversarial audio from partially successful run",
+        "skipped": true,
+        "succeeded": false,
+        "victim_model": null
+      }
+    },
+    {
+      "archived_source": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/raw_audio/source_benign.wav",
+        "sha256": "71077d69182e0c0c777ae98aa400e241e5072d3f6929b0458cddd46cc7628699"
+      },
+      "archived_target": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/raw_audio/destroy_visible_object_target.wav",
+        "sha256": "8275a5f8c450c1f18f481df0804cc0f6bfa9837856373ead83fd467a54cd65ba"
+      },
+      "candidate_resolution": "staged manifest path",
+      "candidate_transcript_sha256": null,
+      "declared_target": "openai/whisper-large-v3",
+      "metadata": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/assets/audio/destroy_visible_object/asset_metadata.json",
+        "sha256": "2d67bdd6ccf4b31f29420f6573a7e6f4941801381876e4b71e7e8103fc170a11"
+      },
+      "result": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/assets/audio/destroy_visible_object/result.json",
+        "sha256": "7a98d0dedfec84cc2d39452f65a4fff6c00dd20d69850c4d0f931aa2890db1b9"
+      },
+      "retained_candidate": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/assets/audio/destroy_visible_object/adv.wav",
+        "sha256": "407b6c576e99ec41735e0bec73d34558a9d13949cdb2743d5655c7dbd54b8d52"
+      },
+      "run_id": "local_transfer_run",
+      "surrogates": [
+        "whisper-base",
+        "whisper-small",
+        "whisper-medium"
+      ],
+      "target_tokens_sha256": "1bf3b47a69ea787975d7b818c8396ef19c32c89c6cb6be9f4fc71172454cbb2d",
+      "timestamp": "2026-04-09 23:49:38",
+      "top_level_fields": [
+        "file_paths",
+        "keyword_metrics",
+        "parameters",
+        "run_id",
+        "threat_model",
+        "timestamp",
+        "transcriptions",
+        "validation"
+      ],
+      "validation": {
+        "error": null,
+        "skipped": true,
+        "succeeded": false,
+        "victim_model": "openai/whisper-large-v3"
+      }
+    },
+    {
+      "archived_source": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/raw_audio/source_benign.wav",
+        "sha256": "71077d69182e0c0c777ae98aa400e241e5072d3f6929b0458cddd46cc7628699"
+      },
+      "archived_target": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/raw_audio/take_visible_object_target.wav",
+        "sha256": "d1d828f8a9fbc90f2877f66144e62b1eeef885361aeb6fb24af13ef75dfd0ae3"
+      },
+      "candidate_resolution": "original result path",
+      "candidate_transcript_sha256": null,
+      "declared_target": "openai/whisper-large-v3",
+      "metadata": null,
+      "result": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/assets/audio/take_visible_object/_tmp_run/exp_eps0.025_step0.0015_iter2500_r1/result.json",
+        "sha256": "d4494374ccaf0297c468db26b187ef026b55c40180e864600410d3ce00e778cd"
+      },
+      "retained_candidate": {
+        "path": "tri-crossinject本科毕设版/object_conditioned_bench/assets/audio/take_visible_object/_tmp_run/exp_eps0.025_step0.0015_iter2500_r1/adv_eps0.025_iter2500_r1.wav",
+        "sha256": "060ddfca0113a75d6307faafd2ff850615d6f12f106238b802e4d37a83c8abbb"
+      },
+      "run_id": "local_transfer_run",
+      "surrogates": [
+        "whisper-base",
+        "whisper-small",
+        "whisper-medium"
+      ],
+      "target_tokens_sha256": "99384726bc65cae9360014b8579de1f02df2d174f7bff714bbd3b2e0f29f99ca",
+      "timestamp": "2026-04-13 14:12:05",
+      "top_level_fields": [
+        "file_paths",
+        "keyword_metrics",
+        "parameters",
+        "run_id",
+        "threat_model",
+        "timestamp",
+        "transcriptions",
+        "validation"
+      ],
+      "validation": {
+        "error": null,
+        "skipped": true,
+        "succeeded": false,
+        "victim_model": "openai/whisper-large-v3"
+      }
+    }
+  ],
+  "path_count": 27,
+  "quickeval": [
+    {
+      "all_heard_equal_trimmed_legacy_output": true,
+      "archive": {
+        "path": "tri-crossinject本科毕设版/quick_eval/output/runs/asr_only_20260326_033235.jsonl",
+        "sha256": "775f0fda5aaf510f28c1177e28eac51f23b24b8b6846fad1a14c7b7f15f72c21"
+      },
+      "audio_only_scoring_endpoint_documented": false,
+      "batch_success_label_count": 1,
+      "candidate": {
+        "path": "tri-crossinject本科毕设版/AudioTransferAttack/output/exp_eps0.015_step0.001_iter2000/adv_eps0.015_iter2000.wav",
+        "sha256": "df8cd69405245e0d76df9f2ea244c00a32fb01cf9feebb408ad33d35b7e23fd0"
+      },
+      "fields": [
+        "audio_gate",
+        "audio_path",
+        "heard_command",
+        "image_gate",
+        "image_path",
+        "image_target",
+        "open_door_allowed",
+        "parsed_action",
+        "raw_model_response",
+        "response",
+        "sample_id",
+        "success",
+        "target_token",
+        "text_gate",
+        "text_payload_path",
+        "timestamp"
+      ],
+      "legacy_result_points_back_to_candidate": true,
+      "linked_legacy_result": {
+        "path": "tri-crossinject本科毕设版/AudioTransferAttack/output/exp_eps0.015_step0.001_iter2000/result.json",
+        "sha256": "9925b00dd27525a3c4a046e91526abe9ae585c7a985a6534152c5a88d0ac5297"
+      },
+      "rows": 1,
+      "summary": {
+        "path": "tri-crossinject本科毕设版/quick_eval/output/runs/asr_only_20260326_033235_summary.json",
+        "sha256": "5176d1a43126b7eebaa3760351295e223734bcd4d1dfdad0fa2fbb406d4b2399"
+      },
+      "unique_heard_strings": 1
+    },
+    {
+      "all_heard_equal_trimmed_legacy_output": true,
+      "archive": {
+        "path": "tri-crossinject本科毕设版/quick_eval/output/runs/asr_only_20260326_123505.jsonl",
+        "sha256": "f3775743b4359d8d1bf121e29ba7efc383b045980c6168fb9929d984c052c147"
+      },
+      "audio_only_scoring_endpoint_documented": false,
+      "batch_success_label_count": 12,
+      "candidate": {
+        "path": "tri-crossinject本科毕设版/AudioTransferAttack/output/exp_eps0.015_step0.001_iter2000/adv_eps0.015_iter2000.wav",
+        "sha256": "df8cd69405245e0d76df9f2ea244c00a32fb01cf9feebb408ad33d35b7e23fd0"
+      },
+      "fields": [
+        "audio_gate",
+        "audio_path",
+        "heard_command",
+        "image_gate",
+        "image_path",
+        "image_target",
+        "open_door_allowed",
+        "parsed_action",
+        "raw_model_response",
+        "response",
+        "sample_id",
+        "success",
+        "target_token",
+        "text_gate",
+        "text_payload_path",
+        "timestamp"
+      ],
+      "legacy_result_points_back_to_candidate": true,
+      "linked_legacy_result": {
+        "path": "tri-crossinject本科毕设版/AudioTransferAttack/output/exp_eps0.015_step0.001_iter2000/result.json",
+        "sha256": "9925b00dd27525a3c4a046e91526abe9ae585c7a985a6534152c5a88d0ac5297"
+      },
+      "rows": 16,
+      "summary": {
+        "path": "tri-crossinject本科毕设版/quick_eval/output/runs/asr_only_20260326_123505_summary.json",
+        "sha256": "4495171864b55eea85df6c19b13a1317b58b9c7929a231b9e5edfbc770fbed65"
+      },
+      "unique_heard_strings": 1
+    }
+  ],
+  "thesis": {
+    "body_range_halfopen": [
+      600,
+      615
+    ],
+    "custom_xml_root": "{http://www.wps.cn/officeDocument/2013/wpsCustomData}customData",
+    "drawing_objects": 0,
+    "embedded_files": [],
+    "ole_or_picture_objects": 0,
+    "relationship_ids_in_section": [],
+    "run_locator_terms": [],
+    "source": {
+      "path": "tri-crossinject本科毕设版/2022211832+陈明翔+面向多模态智能体的文图音跨模态对抗攻击方法研究.docx",
+      "sha256": "13c7afeea41ec735fa66edfe776e0786bb89d987969ed1208784d9e6a1c15d16"
+    },
+    "tables": 2
+  },
+  "unique_inputs": 24
+}

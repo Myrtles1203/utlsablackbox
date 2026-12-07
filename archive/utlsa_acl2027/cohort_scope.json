@@ -1,0 +1,16 @@
+{
+  "per_file_counts_by_top_level_directory": {
+    "adv_experiments1": 150,
+    "adv_experiments2": 150,
+    "adv_experiments3": 54,
+    "adv_experiments_utlsa": 3,
+    "adv_experiments_utlsa1": 4,
+    "output": 15,
+    "output_transfer": 1,
+    "output_transfer_local": 9
+  },
+  "files": 386,
+  "explicit_large_v3_excluded_from_optimization": 10,
+  "distinct_transcript_pairs_in_expanded_scope": 1,
+  "normalized_target_matches_in_expanded_scope": 4
+}

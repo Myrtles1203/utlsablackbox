@@ -1,0 +1,62 @@
+{
+  "changed_references": [
+    {
+      "audio_id": "102_4468654.wav",
+      "split": "train",
+      "old_reason": "resolved",
+      "revised_reason": "unparsed_number"
+    },
+    {
+      "audio_id": "139_4466251.wav",
+      "split": "train",
+      "old_reason": "multiple_percent_units",
+      "revised_reason": "different_unit"
+    },
+    {
+      "audio_id": "13_4446796.wav",
+      "split": "train",
+      "old_reason": "multiple_percent_units",
+      "revised_reason": "qualified_or_range"
+    },
+    {
+      "audio_id": "217_4466399.wav",
+      "split": "train",
+      "old_reason": "resolved",
+      "revised_reason": "qualified_or_range"
+    },
+    {
+      "audio_id": "288_4468639.wav",
+      "split": "train",
+      "old_reason": "multiple_percent_units",
+      "revised_reason": "resolved"
+    },
+    {
+      "audio_id": "363_4466607.wav",
+      "split": "train",
+      "old_reason": "unparsed_number",
+      "revised_reason": "resolved"
+    },
+    {
+      "audio_id": "414_4485206.wav",
+      "split": "train",
+      "old_reason": "resolved",
+      "revised_reason": "unparsed_number"
+    },
+    {
+      "audio_id": "419_2020-03-0230487MTN-Ghana-2019-Annual-Results-Call.wav",
+      "split": "train",
+      "old_reason": "resolved",
+      "revised_reason": "qualified_or_range"
+    }
+  ],
+  "changed_predictions": [],
+  "excluded_references": {
+    "blank": 20,
+    "different_unit": 1,
+    "marked_ambiguous": 509,
+    "multiple_percent_units": 5,
+    "no_percent_unit": 3041,
+    "qualified_or_range": 6,
+    "unparsed_number": 3
+  }
+}

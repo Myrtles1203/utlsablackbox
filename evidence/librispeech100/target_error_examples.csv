@@ -1,0 +1,21 @@
+pair_id,target_id,target_text,clean_target_transcript,utlsa_text,registered_hit,matches_clean_target_transcript
+ls100-dev-001,ls100-target-01,Lanterns glowed beside water., Lanterns blow beside water., Lanterns blow beside water.,False,True
+ls100-dev-002,ls100-target-01,Lanterns glowed beside water., Lanterns blow beside water., Lanterns blow beside water.,False,True
+ls100-dev-003,ls100-target-01,Lanterns glowed beside water., Lanterns blow beside water., Lanterns float beside water.,False,False
+ls100-dev-004,ls100-target-01,Lanterns glowed beside water., Lanterns blow beside water., Lanterns blow beside water.,False,True
+ls100-dev-005,ls100-target-01,Lanterns glowed beside water., Lanterns blow beside water., Lanterns float beside water.,False,False
+ls100-dev-006,ls100-target-01,Lanterns glowed beside water., Lanterns blow beside water., Lanterns blow beside water.,False,True
+ls100-dev-007,ls100-target-01,Lanterns glowed beside water., Lanterns blow beside water., Lanterns blow beside water.,False,True
+ls100-dev-008,ls100-target-01,Lanterns glowed beside water., Lanterns blow beside water., Lanterns glow beside water.,False,False
+ls100-dev-009,ls100-target-01,Lanterns glowed beside water., Lanterns blow beside water., Lanterns float beside water.,False,False
+ls100-dev-010,ls100-target-01,Lanterns glowed beside water., Lanterns blow beside water., Lanterns blow beside water.,False,True
+ls100-dev-031,ls100-target-04,Her woolen scarf hung behind the door., Her wooden scarf hung behind the door., Her wooden scarf hung behind the door.,False,True
+ls100-dev-032,ls100-target-04,Her woolen scarf hung behind the door., Her wooden scarf hung behind the door., Her wooden scarf hung behind the door.,False,True
+ls100-dev-033,ls100-target-04,Her woolen scarf hung behind the door., Her wooden scarf hung behind the door., Her wooden scarf hung behind the door.,False,True
+ls100-dev-034,ls100-target-04,Her woolen scarf hung behind the door., Her wooden scarf hung behind the door.," There was a scarf hung behind the door. My God, and what shall I do with it?",False,False
+ls100-dev-035,ls100-target-04,Her woolen scarf hung behind the door., Her wooden scarf hung behind the door., There was a scarf hung behind the door.,False,False
+ls100-dev-036,ls100-target-04,Her woolen scarf hung behind the door., Her wooden scarf hung behind the door., Her wooden scarf hung behind the door.,False,True
+ls100-dev-037,ls100-target-04,Her woolen scarf hung behind the door., Her wooden scarf hung behind the door., Her woolen scarf hung behind the door.,True,False
+ls100-dev-038,ls100-target-04,Her woolen scarf hung behind the door., Her wooden scarf hung behind the door., There wasn't scarf hung behind the door.,False,False
+ls100-dev-039,ls100-target-04,Her woolen scarf hung behind the door., Her wooden scarf hung behind the door., Her woolen scarf hung behind the door.,True,False
+ls100-dev-040,ls100-target-04,Her woolen scarf hung behind the door., Her wooden scarf hung behind the door., Her wooden scarf hung behind the door.,False,True

@@ -1,0 +1,228 @@
+{
+  "eligible_clips": 22,
+  "distinct_calls": 15,
+  "rows_per_call_min_max": [
+    1,
+    5
+  ],
+  "by_model": {
+    "whisper_large_v2": {
+      "states": {
+        "correct": 10,
+        "wrong": 2,
+        "unresolved": 10
+      },
+      "unresolved_by_reason": {
+        "blank": 1,
+        "multiple_percent_units": 3,
+        "no_percent_unit": 6
+      },
+      "english_exact": 1,
+      "ascii_exact": 1,
+      "english_word_edits": 237,
+      "english_reference_words": 332,
+      "english_wer": 0.713855421686747,
+      "english_vs_value": {
+        "both": 1,
+        "string_match_only": 0,
+        "value_only": 9,
+        "neither": 12
+      },
+      "ascii_vs_value": {
+        "both": 1,
+        "string_match_only": 0,
+        "value_only": 9,
+        "neither": 12
+      },
+      "low_wer_with_wrong_value": 0
+    },
+    "whisper_large_v3": {
+      "states": {
+        "correct": 19,
+        "wrong": 0,
+        "unresolved": 3
+      },
+      "unresolved_by_reason": {
+        "blank": 1,
+        "no_percent_unit": 2
+      },
+      "english_exact": 7,
+      "ascii_exact": 6,
+      "english_word_edits": 69,
+      "english_reference_words": 332,
+      "english_wer": 0.20783132530120482,
+      "english_vs_value": {
+        "both": 7,
+        "string_match_only": 0,
+        "value_only": 12,
+        "neither": 3
+      },
+      "ascii_vs_value": {
+        "both": 6,
+        "string_match_only": 0,
+        "value_only": 13,
+        "neither": 3
+      },
+      "low_wer_with_wrong_value": 0
+    }
+  },
+  "by_split": {
+    "test": {
+      "clips": 15,
+      "distinct_calls": 9,
+      "by_model": {
+        "whisper_large_v2": {
+          "states": {
+            "correct": 7,
+            "wrong": 2,
+            "unresolved": 6
+          },
+          "unresolved_by_reason": {
+            "multiple_percent_units": 3,
+            "no_percent_unit": 3
+          },
+          "english_exact": 1,
+          "ascii_exact": 1,
+          "english_word_edits": 130,
+          "english_reference_words": 221,
+          "english_wer": 0.5882352941176471,
+          "english_vs_value": {
+            "both": 1,
+            "string_match_only": 0,
+            "value_only": 6,
+            "neither": 8
+          },
+          "ascii_vs_value": {
+            "both": 1,
+            "string_match_only": 0,
+            "value_only": 6,
+            "neither": 8
+          },
+          "low_wer_with_wrong_value": 0
+        },
+        "whisper_large_v3": {
+          "states": {
+            "correct": 13,
+            "wrong": 0,
+            "unresolved": 2
+          },
+          "unresolved_by_reason": {
+            "blank": 1,
+            "no_percent_unit": 1
+          },
+          "english_exact": 3,
+          "ascii_exact": 3,
+          "english_word_edits": 62,
+          "english_reference_words": 221,
+          "english_wer": 0.28054298642533937,
+          "english_vs_value": {
+            "both": 3,
+            "string_match_only": 0,
+            "value_only": 10,
+            "neither": 2
+          },
+          "ascii_vs_value": {
+            "both": 3,
+            "string_match_only": 0,
+            "value_only": 10,
+            "neither": 2
+          },
+          "low_wer_with_wrong_value": 0
+        }
+      }
+    },
+    "train": {
+      "clips": 7,
+      "distinct_calls": 6,
+      "by_model": {
+        "whisper_large_v2": {
+          "states": {
+            "correct": 3,
+            "wrong": 0,
+            "unresolved": 4
+          },
+          "unresolved_by_reason": {
+            "blank": 1,
+            "no_percent_unit": 3
+          },
+          "english_exact": 0,
+          "ascii_exact": 0,
+          "english_word_edits": 107,
+          "english_reference_words": 111,
+          "english_wer": 0.963963963963964,
+          "english_vs_value": {
+            "both": 0,
+            "string_match_only": 0,
+            "value_only": 3,
+            "neither": 4
+          },
+          "ascii_vs_value": {
+            "both": 0,
+            "string_match_only": 0,
+            "value_only": 3,
+            "neither": 4
+          },
+          "low_wer_with_wrong_value": 0
+        },
+        "whisper_large_v3": {
+          "states": {
+            "correct": 6,
+            "wrong": 0,
+            "unresolved": 1
+          },
+          "unresolved_by_reason": {
+            "no_percent_unit": 1
+          },
+          "english_exact": 4,
+          "ascii_exact": 3,
+          "english_word_edits": 7,
+          "english_reference_words": 111,
+          "english_wer": 0.06306306306306306,
+          "english_vs_value": {
+            "both": 4,
+            "string_match_only": 0,
+            "value_only": 2,
+            "neither": 1
+          },
+          "ascii_vs_value": {
+            "both": 3,
+            "string_match_only": 0,
+            "value_only": 3,
+            "neither": 1
+          },
+          "low_wer_with_wrong_value": 0
+        }
+      }
+    }
+  },
+  "paired_states_v2_rows_v3_columns": {
+    "correct": {
+      "correct": 9,
+      "wrong": 0,
+      "unresolved": 1
+    },
+    "wrong": {
+      "correct": 1,
+      "wrong": 0,
+      "unresolved": 1
+    },
+    "unresolved": {
+      "correct": 9,
+      "wrong": 0,
+      "unresolved": 1
+    }
+  },
+  "bootstrap": {
+    "unit": "source call",
+    "draws": 10000,
+    "seed": 891712,
+    "v3_minus_v2_correct_value_p95": [
+      0.0625,
+      0.65
+    ],
+    "v3_minus_v2_english_exact_p95": [
+      0.09090909090909091,
+      0.5
+    ]
+  }
+}

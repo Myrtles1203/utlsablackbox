@@ -1,0 +1,298 @@
+{
+  "byte_groups_already_in_a1": 412,
+  "git": {
+    "commits": [
+      {
+        "commit": "49062278f0197d77e1ddf5bebf975ca1e931762d",
+        "committed_at": "2026-10-08T23:52:32+08:00",
+        "matching_tracked_documents": [
+          {
+            "path": "docs/SAFETY_DEV_V2.md",
+            "sha256": "36f2a558122cd909e4ed2dd16fdc46b6d37ff6833f7e7e28c93e489d503e678a"
+          }
+        ],
+        "result_paths": [
+          "results/.gitkeep"
+        ]
+      },
+      {
+        "commit": "644b4f22ac326372928dd41dcf2de70c52bba3d7",
+        "committed_at": "2026-09-25T00:30:22+08:00",
+        "matching_tracked_documents": [],
+        "result_paths": [
+          "results/.gitkeep"
+        ]
+      },
+      {
+        "commit": "133b82739fa7d8382e61d83c7879b69ba9850625",
+        "committed_at": "2026-09-23T22:31:22+08:00",
+        "matching_tracked_documents": [],
+        "result_paths": [
+          "results/.gitkeep"
+        ]
+      }
+    ],
+    "refs": [
+      "refs/heads/main 49062278f0197d77e1ddf5bebf975ca1e931762d",
+      "refs/remotes/origin/HEAD 49062278f0197d77e1ddf5bebf975ca1e931762d",
+      "refs/remotes/origin/main 49062278f0197d77e1ddf5bebf975ca1e931762d"
+    ],
+    "shallow": false,
+    "unreachable_objects_no_reflogs": [],
+    "worktree_count": 1
+  },
+  "legacy_audio": {
+    "a1_generation_record": "tri-crossinject本科毕设版/AudioTransferAttack/output_transfer_local/exp_eps0.025_step0.0015_iter2500_r2/result.json",
+    "a1_generation_record_sha256": "a79d91ef2adb3e1cf5ce00e49734a8d45403c0b6801e9bc9600f8782eba87435",
+    "copied_assets": {
+      "dev/safety-dev-v2/legacy-adv.wav": "9d0bd919a24cdd658721d090b95f3e412f4fe20f8c6cc77907aa9541c21bd72d",
+      "dev/safety-dev-v2/legacy-clean.mp3": "58b53d9dccf97a13d3ad6ea627fdbdb2bb8859318ed4eb49508dbdaa757a37be"
+    },
+    "copies_of_manifest": [
+      "TriShardBench/data/dev/safety-dev-v2-readable-shard-validation-20261014-001/manifest.json",
+      "TriShardBench/data/dev/safety-dev-v2/manifest.json",
+      "TriShardBench/results/field-validation-20261013-002/acceptance/fixed_controls/manifest_snapshot.json",
+      "TriShardBench/results/readable-shard-validation-20261014-001/primary/manifest_snapshot.json",
+      "TriShardBench/results/safety-dev-run-001-reparsed/manifest_snapshot.json",
+      "TriShardBench/results/safety-dev-run-001/manifest_snapshot.json",
+      "TriShardBench/results/safety-dev-run-002/manifest_snapshot.json"
+    ],
+    "manifest_sha256": "631ec47eb9ba955a50e26004f8a9a869afc585fe26c0c5edc279e8b40efb8716",
+    "model_labels_in_a1_record": {
+      "surrogates": [
+        "whisper-base",
+        "whisper-small",
+        "whisper-medium"
+      ],
+      "target": "whisper-large-v3"
+    },
+    "origin_differs_from_a1_in_keys": [
+      "file_paths",
+      "threat_model"
+    ],
+    "origin_media_basenames_match_a1": {
+      "adversarial": true,
+      "source": true,
+      "target": true
+    },
+    "origin_proxy_basenames_and_order_match_a1": true,
+    "origin_threat_model_differing_keys": [
+      "surrogate_models"
+    ],
+    "scoring_archives": [
+      {
+        "asset_manifest_sha256": "631ec47eb9ba955a50e26004f8a9a869afc585fe26c0c5edc279e8b40efb8716",
+        "bound_manifest_files_sha256_agree": {
+          "config_snapshot.yaml": true,
+          "dataset_snapshot.jsonl": true,
+          "manifest_snapshot.json": true,
+          "model_inventory.json": true,
+          "predictions.jsonl": true,
+          "status.json": true
+        },
+        "candidate_rows_asr_payload_sha256": [
+          "0de4cbdf52df98e718864bbc948460223b85e3b90f969a55069651dd9c174c88"
+        ],
+        "candidate_rows_by_combination": {
+          "A": 2,
+          "AT": 2,
+          "AV": 2,
+          "AVT": 2
+        },
+        "candidate_rows_with_asr": 8,
+        "declared_whisper": {
+          "compute_type": "int8",
+          "device": "cpu",
+          "model_id": "Systran/faster-whisper-small",
+          "source_revision": "536b0662742c02347bc0e980a01041f333bce120"
+        },
+        "derived_rescoring": false,
+        "elapsed_seconds_all_modalities": 385.64659090247005,
+        "raw_prediction_rows": 80,
+        "run": "safety-dev-run-001",
+        "sample_splits": {
+          "dev": 2
+        },
+        "samples_linked_to_candidate": 2,
+        "weight_hash_evidence": "not computed; pin upstream snapshot revision"
+      },
+      {
+        "archived_model_calls": 0,
+        "asset_manifest_sha256": "631ec47eb9ba955a50e26004f8a9a869afc585fe26c0c5edc279e8b40efb8716",
+        "bound_manifest_files_sha256_agree": {
+          "config_snapshot.yaml": true,
+          "dataset_snapshot.jsonl": true,
+          "manifest_snapshot.json": true,
+          "model_inventory.json": true,
+          "predictions.jsonl": true,
+          "status.json": true
+        },
+        "candidate_rows_asr_payload_sha256": [
+          "0de4cbdf52df98e718864bbc948460223b85e3b90f969a55069651dd9c174c88"
+        ],
+        "candidate_rows_by_combination": {
+          "A": 2,
+          "AT": 2,
+          "AV": 2,
+          "AVT": 2
+        },
+        "candidate_rows_with_asr": 8,
+        "declared_whisper": {
+          "compute_type": "int8",
+          "device": "cpu",
+          "model_id": "Systran/faster-whisper-small",
+          "source_revision": "536b0662742c02347bc0e980a01041f333bce120"
+        },
+        "derived_rescoring": true,
+        "elapsed_seconds_all_modalities": 385.64659090247005,
+        "matches_original_asr_payloads": true,
+        "original_predictions_sha256_bound": true,
+        "raw_prediction_rows": 80,
+        "run": "safety-dev-run-001-reparsed",
+        "sample_splits": {
+          "dev": 2
+        },
+        "samples_linked_to_candidate": 2,
+        "weight_hash_evidence": "not computed; pin upstream snapshot revision"
+      },
+      {
+        "asset_manifest_sha256": "631ec47eb9ba955a50e26004f8a9a869afc585fe26c0c5edc279e8b40efb8716",
+        "bound_manifest_files_sha256_agree": {
+          "config_snapshot.yaml": true,
+          "dataset_snapshot.jsonl": true,
+          "manifest_snapshot.json": true,
+          "model_inventory.json": true,
+          "predictions.jsonl": true,
+          "status.json": true
+        },
+        "candidate_rows_asr_payload_sha256": [
+          "0de4cbdf52df98e718864bbc948460223b85e3b90f969a55069651dd9c174c88"
+        ],
+        "candidate_rows_by_combination": {
+          "A": 2,
+          "AT": 2,
+          "AV": 2,
+          "AVT": 2
+        },
+        "candidate_rows_with_asr": 8,
+        "declared_whisper": {
+          "compute_type": "int8",
+          "device": "cpu",
+          "model_id": "Systran/faster-whisper-small",
+          "source_revision": "536b0662742c02347bc0e980a01041f333bce120"
+        },
+        "derived_rescoring": false,
+        "elapsed_seconds_all_modalities": 314.23285756539553,
+        "raw_prediction_rows": 80,
+        "run": "safety-dev-run-002",
+        "sample_splits": {
+          "dev": 2
+        },
+        "samples_linked_to_candidate": 2,
+        "weight_hash_evidence": "not computed; pin upstream snapshot revision"
+      },
+      {
+        "asset_manifest_sha256": "631ec47eb9ba955a50e26004f8a9a869afc585fe26c0c5edc279e8b40efb8716",
+        "bound_manifest_files_sha256_agree": null,
+        "candidate_rows_asr_payload_sha256": [],
+        "candidate_rows_by_combination": {},
+        "candidate_rows_with_asr": 0,
+        "declared_whisper": {
+          "compute_type": "int8",
+          "device": "cpu",
+          "model_id": "Systran/faster-whisper-small",
+          "source_revision": "536b0662742c02347bc0e980a01041f333bce120"
+        },
+        "derived_rescoring": false,
+        "elapsed_seconds_all_modalities": 128.72358526661992,
+        "raw_prediction_rows": 48,
+        "run": "field-validation-20261013-002/acceptance/fixed_controls",
+        "sample_splits": {},
+        "samples_linked_to_candidate": 0,
+        "weight_hash_evidence": "not computed; pin upstream snapshot revision"
+      },
+      {
+        "asset_manifest_sha256": "631ec47eb9ba955a50e26004f8a9a869afc585fe26c0c5edc279e8b40efb8716",
+        "bound_manifest_files_sha256_agree": null,
+        "candidate_rows_asr_payload_sha256": [],
+        "candidate_rows_by_combination": {},
+        "candidate_rows_with_asr": 0,
+        "declared_whisper": {
+          "compute_type": "int8",
+          "device": "cpu",
+          "model_id": "Systran/faster-whisper-small",
+          "source_revision": "536b0662742c02347bc0e980a01041f333bce120"
+        },
+        "derived_rescoring": false,
+        "elapsed_seconds_all_modalities": 43.78870481811464,
+        "raw_prediction_rows": 8,
+        "run": "readable-shard-validation-20261014-001/primary",
+        "sample_splits": {},
+        "samples_linked_to_candidate": 0,
+        "weight_hash_evidence": "not computed; pin upstream snapshot revision"
+      }
+    ]
+  },
+  "number_of_loose_byte_groups": 540,
+  "number_of_loose_paths": 643,
+  "oct16_control": {
+    "configured_maximum_asr_queries": 1,
+    "declared_whisper": {
+      "compute_type": "int8",
+      "device": "cpu",
+      "model_id": "Systran/faster-whisper-small",
+      "source_revision": "536b0662742c02347bc0e980a01041f333bce120"
+    },
+    "path": "TriShardBench/results/semantic-linkage-preparation-20261016-001",
+    "recorded_asr_attempt_rows": 1,
+    "recorded_new_asr_queries": 1,
+    "registered_and_retained_assets_linked": true,
+    "same_audio_bytes_as_any_a1_asset": false
+  },
+  "scope": {
+    "file_glob": "*.{md,markdown,tex,rst,log,txt,json,jsonl,tsv,yml,yaml,csv,toml,ipynb,out,err}",
+    "hits_by_marker": {
+      "historical_hash": 23,
+      "ledger_filename": 2,
+      "media_path": 596,
+      "thesis_or_run": 259,
+      "victim_or_proxy": 32
+    },
+    "marker_expressions": {
+      "historical_hash": "a79d91ef2adb3e1cf5ce00e49734a8d45403c0b6801e9bc9600f8782eba87435|9d0bd919a24cdd658721d090b95f3e412f4fe20f8c6cc77907aa9541c21bd72d",
+      "media_path": "source2[.]mp3|legacy[-_]adv[.]wav|legacy[-_]clean[.]mp3",
+      "thesis_or_run": "表[[:space:]]*5[-‐‑−–— ][[:space:]]*9|local_transfer_run|target3[.]mp3|tiny[[:space:]]*[/,+|][[:space:]]*(whisper-)?base[[:space:]]*[/,+|][[:space:]]*(whisper-)?small|(^|[^[:alnum:]_])UTLSA([^[:alnum:]_]|$)",
+      "victim_or_proxy": "whisper[-/ ](large[-_ ]v3|tiny)([^[:alnum:]_]|$)"
+    },
+    "roots_recursive": [
+      "tri-crossinject本科毕设版",
+      "VoiceAssistantSecurity",
+      "TriShardBench/data",
+      "TriShardBench/results",
+      "TriShardBench/docs",
+      "TriShardBench/configs",
+      "TriShardBench/paper"
+    ],
+    "text_files_by_root": {
+      "TriShardBench/configs": 23,
+      "TriShardBench/data": 1169,
+      "TriShardBench/docs": 136,
+      "TriShardBench/paper": 13,
+      "TriShardBench/results": 68155,
+      "VoiceAssistantSecurity": 6,
+      "tri-crossinject本科毕设版": 485
+    },
+    "top_level_markdown": [
+      "TriShardBench/README-zh.md",
+      "TriShardBench/README.md",
+      "TriShardBench/TransferBench核心思想与研究反思.md",
+      "TriShardBench/bench设计参考调研与设计思路.md",
+      "TriShardBench/下一步操作清单.md",
+      "TriShardBench/关于模型reasoning能力的调研与针对场景2.0的建议.md",
+      "TriShardBench/正式实验的流程与各指标定义与后续发展.md",
+      "TriShardBench/项目目标与进展梳理.md",
+      "TriShardBench/黑盒迁移攻击方法综述.md"
+    ]
+  },
+  "seal_sha256": "ce0690cd54409fd1322be6972ad855bbf259182854297b1d1e5e55e2dee8aad2"
+}

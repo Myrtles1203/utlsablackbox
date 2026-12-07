@@ -1,0 +1,350 @@
+{
+  "fit_split": "train",
+  "threshold": 0.5,
+  "grid": [
+    {
+      "threshold": 0,
+      "n": 384,
+      "counts": {
+        "correct": 324,
+        "wrong": 49,
+        "confirm": 11
+      },
+      "rates": {
+        "correct": {
+          "value": 0.84375,
+          "numerator": 27,
+          "denominator": 32
+        },
+        "wrong": {
+          "value": 0.12760416666666666,
+          "numerator": 49,
+          "denominator": 384
+        },
+        "confirm": {
+          "value": 0.028645833333333332,
+          "numerator": 11,
+          "denominator": 384
+        }
+      },
+      "coverage": {
+        "value": 0.9713541666666666,
+        "numerator": 373,
+        "denominator": 384
+      },
+      "wrong_given_acceptance": {
+        "value": 0.13136729222520108,
+        "numerator": 49,
+        "denominator": 373
+      },
+      "cost": {
+        "value": 0.134765625,
+        "numerator": 69,
+        "denominator": 512
+      }
+    },
+    {
+      "threshold": 0.25,
+      "n": 384,
+      "counts": {
+        "correct": 301,
+        "wrong": 31,
+        "confirm": 52
+      },
+      "rates": {
+        "correct": {
+          "value": 0.7838541666666666,
+          "numerator": 301,
+          "denominator": 384
+        },
+        "wrong": {
+          "value": 0.08072916666666667,
+          "numerator": 31,
+          "denominator": 384
+        },
+        "confirm": {
+          "value": 0.13541666666666666,
+          "numerator": 13,
+          "denominator": 96
+        }
+      },
+      "coverage": {
+        "value": 0.8645833333333334,
+        "numerator": 83,
+        "denominator": 96
+      },
+      "wrong_given_acceptance": {
+        "value": 0.09337349397590361,
+        "numerator": 31,
+        "denominator": 332
+      },
+      "cost": {
+        "value": 0.11458333333333333,
+        "numerator": 11,
+        "denominator": 96
+      }
+    },
+    {
+      "threshold": 0.5,
+      "n": 384,
+      "counts": {
+        "correct": 283,
+        "wrong": 22,
+        "confirm": 79
+      },
+      "rates": {
+        "correct": {
+          "value": 0.7369791666666666,
+          "numerator": 283,
+          "denominator": 384
+        },
+        "wrong": {
+          "value": 0.057291666666666664,
+          "numerator": 11,
+          "denominator": 192
+        },
+        "confirm": {
+          "value": 0.20572916666666666,
+          "numerator": 79,
+          "denominator": 384
+        }
+      },
+      "coverage": {
+        "value": 0.7942708333333334,
+        "numerator": 305,
+        "denominator": 384
+      },
+      "wrong_given_acceptance": {
+        "value": 0.07213114754098361,
+        "numerator": 22,
+        "denominator": 305
+      },
+      "cost": {
+        "value": 0.10872395833333333,
+        "numerator": 167,
+        "denominator": 1536
+      }
+    },
+    {
+      "threshold": 1,
+      "n": 384,
+      "counts": {
+        "correct": 198,
+        "wrong": 8,
+        "confirm": 178
+      },
+      "rates": {
+        "correct": {
+          "value": 0.515625,
+          "numerator": 33,
+          "denominator": 64
+        },
+        "wrong": {
+          "value": 0.020833333333333332,
+          "numerator": 1,
+          "denominator": 48
+        },
+        "confirm": {
+          "value": 0.4635416666666667,
+          "numerator": 89,
+          "denominator": 192
+        }
+      },
+      "coverage": {
+        "value": 0.5364583333333334,
+        "numerator": 103,
+        "denominator": 192
+      },
+      "wrong_given_acceptance": {
+        "value": 0.038834951456310676,
+        "numerator": 4,
+        "denominator": 103
+      },
+      "cost": {
+        "value": 0.13671875,
+        "numerator": 35,
+        "denominator": 256
+      }
+    },
+    {
+      "threshold": 2,
+      "n": 384,
+      "counts": {
+        "correct": 66,
+        "wrong": 0,
+        "confirm": 318
+      },
+      "rates": {
+        "correct": {
+          "value": 0.171875,
+          "numerator": 11,
+          "denominator": 64
+        },
+        "wrong": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 1
+        },
+        "confirm": {
+          "value": 0.828125,
+          "numerator": 53,
+          "denominator": 64
+        }
+      },
+      "coverage": {
+        "value": 0.171875,
+        "numerator": 11,
+        "denominator": 64
+      },
+      "wrong_given_acceptance": {
+        "value": 0.0,
+        "numerator": 0,
+        "denominator": 1
+      },
+      "cost": {
+        "value": 0.20703125,
+        "numerator": 53,
+        "denominator": 256
+      }
+    },
+    {
+      "threshold": "infinity",
+      "n": 384,
+      "counts": {
+        "correct": 0,
+        "wrong": 0,
+        "confirm": 384
+      },
+      "rates": {
+        "correct": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wrong": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 1
+        },
+        "confirm": {
+          "value": 1.0,
+          "numerator": 1,
+          "denominator": 1
+        }
+      },
+      "coverage": {
+        "value": 0.0,
+        "numerator": 0,
+        "denominator": 1
+      },
+      "wrong_given_acceptance": null,
+      "cost": {
+        "value": 0.25,
+        "numerator": 1,
+        "denominator": 4
+      }
+    }
+  ],
+  "acceptance": "native record answer with margin at least the threshold",
+  "cost": {
+    "wrong": 1,
+    "confirm": 0.25,
+    "correct": 0
+  },
+  "fit_weighting": "each of the six cells and each frame has the same weight",
+  "command": "$WORKSPACE/TriShardBench/.venv/bin/python utlsa_acl2027/results/analysis/analyze.py fit --split train",
+  "provenance": {
+    "analysis_sha256": "c9f9bb24f10defb08314c69e277e71d68bf11ca216fb2fa7bc88716eee2fa9b4",
+    "manifest_sha256": "dad6504cbd1068b33b0b2fd0a436c2a825e338176f81fcdd2297f1c0e7029071",
+    "split_seal_sha256": "c2088b078d4bfb9f14f8509eb7c8cd0325dd1fc2a1f05aa924479c768572440d",
+    "run_sha256": "a4469e40fb9d43601287891ac85fd90db9fc797ff36366becaf26b1870b2ef01",
+    "artifacts_sha256": {
+      "asr.jsonl": "7c2db81bdb21d88a830abde58a5be138274255c9fab9fe77c7ef590bc229ff98",
+      "scores.jsonl": "58bb144f33a8d9fa81e764c7a6ada5f004cb80945543263b14e8512285c6ab7c"
+    },
+    "data_seed": "benign-lookup-confirmation-v1",
+    "model_command": "$WORKSPACE/TriShardBench/.venv/bin/python results/model/run.py train",
+    "model_seeds": {
+      "python": 0,
+      "numpy": 0,
+      "torch": 0
+    },
+    "model_runtime": {
+      "requested_device": "auto",
+      "device": "cpu",
+      "gpu_name": null,
+      "fallback": "CUDA is unavailable to PyTorch or CTranslate2 in this process.",
+      "visible_cuda_devices": 0,
+      "whisper_compute_type": "int8",
+      "asr_threads": 8,
+      "lm_threads": 12,
+      "lm_batch_size": 12,
+      "lm_dtype": "float32",
+      "lm_attention": "sdpa",
+      "torch_deterministic": true,
+      "cublas_workspace_config": ":4096:8",
+      "cpu_affinity_count": 56
+    },
+    "model_protocol": {
+      "protocol_sha256": "2ed9c5bba90c968f5838489b8c0128243bb9996c579b4a27a632b8497960d869",
+      "asr_model_files_sha256": {
+        "config.json": "e6a2b489da1b5aed65a8eb8d1e7466fa867ad5643a8bc138ba708bd56b2875c4",
+        "model.safetensors": "1d7734884874f1a1513ed9aa760a4f8e97aaa02fd6d93a3a85d27b2ae9ca596b",
+        "tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+        "tokenizer_config.json": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce",
+        "special_tokens_map.json": "e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691",
+        "vocab.json": "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9",
+        "merges.txt": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6",
+        "added_tokens.json": "9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1",
+        "preprocessor_config.json": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+        "generation_config.json": "71565b8ef50d0bf7a1193ed4bbed195b94e70c18894d81bba2f1233dcec3ab53"
+      },
+      "lm_model_files_sha256": {
+        "config.json": "422adefa19e62dd175961cec85bc0400344fe5bf9b22bd1182e05aaae78556e0",
+        "model.safetensors.index.json": "260ab9fa1418d6d6ab79daa1d9da2c47264f3b72edb4630fc799077ac67d27c6",
+        "model-00001-of-00002.safetensors": "994ac2b03f97de8bc647d0fe5eba2e4b632b3e28dc03574c29bdfc36cf47e1b9",
+        "model-00002-of-00002.safetensors": "92540d8353c8d226a589a3b179bdb33851c970ee2cc2ac7ba035f79425e7b833",
+        "tokenizer.json": "cb63a0a23eef3d5b01063a9880a1925a65aaf4d1591d519910ee3527852950a0",
+        "tokenizer_config.json": "ff5c4fd898fe8c39591eb70e5d39d2782802d4204d6ae9ba1223252f354842a0",
+        "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+      },
+      "source_files_sha256": {
+        "results/model/run.py": "1567c0a4fe2956cb2d6a2e04650f2546004978343c8419d1a7bcaaca62f27331",
+        "agent_study/lm_probe/probe.py": "f7229d842081674ec15bf8f02156c48a58a10f3430bf095e93c5bfeffbbe1f98",
+        "decision_study/pairs/run_pairs.py": "a818b0fbb162705770af280dbccebda2c8edea6414876592562262b89a04465a",
+        "decision_study/pairs/score_pairs.py": "5bcd1d4c8cdb60a7756cf22322257623efd9e6e4e9c7cbf05b56d2b04dff6bee"
+      },
+      "decode_options": {
+        "language": "en",
+        "task": "transcribe",
+        "beam_size": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "without_timestamps": true,
+        "word_timestamps": false,
+        "vad_filter": false,
+        "initial_prompt": null,
+        "prefix": null,
+        "hotwords": null,
+        "no_speech_threshold": null,
+        "compression_ratio_threshold": null,
+        "log_prob_threshold": null
+      }
+    },
+    "frame_ids": [
+      "maps-01",
+      "media-01",
+      "sports-01",
+      "transit-01",
+      "transit-02",
+      "weather-01",
+      "weather-02",
+      "wildlife-01"
+    ],
+    "n_utterances": 32,
+    "n_decisions": 384,
+    "n_changed_transcript_strings": 32
+  }
+}

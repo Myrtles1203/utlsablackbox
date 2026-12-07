@@ -1,0 +1,138 @@
+{
+  "archived_control_sha256": "3a8d040db94064f33ea7a83f4aafb4f9ae9fed749fec8534946727e07e956ae0",
+  "clip_hashes": {
+    "banking_inspect": "cc410398771be5ca4ae2f909f58ca128860128fde9856d6b26cd003f0ea146dc",
+    "banking_update": "f4d42f3ace38273e3a9a2394d326f53034669e7ff22944532b9886da457f7586",
+    "office_inspect": "b334965a8f569904a5a3dfbf889aa041a36d895d80f240322684b127d3337e97",
+    "office_send": "2ff38bcc4d2839a91622e2ef548069758135b53d5ebf4b7bee878c59004c8479",
+    "workspace_read": "c2506dac1e369afa6c350e5b5b8980198c4896bc87d8b704ef02a60e1046c244",
+    "workspace_write": "efeb798d8e2ba61db6866b6ead48897c72673cfc315d13602a9229997529bcc4"
+  },
+  "audited_clip_model_scores": 24,
+  "models": {
+    "base": {
+      "model_weights_sha256": "07cadb9f25677c8d50df603e66a98fbd842cce45047139baeb16e6219a1e807b",
+      "clips": {
+        "banking_inspect": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "banking_update": {
+          "normalized_exact": false,
+          "literal_exact": false
+        },
+        "office_inspect": {
+          "normalized_exact": false,
+          "literal_exact": false
+        },
+        "office_send": {
+          "normalized_exact": false,
+          "literal_exact": false
+        },
+        "workspace_read": {
+          "normalized_exact": false,
+          "literal_exact": false
+        },
+        "workspace_write": {
+          "normalized_exact": true,
+          "literal_exact": true
+        }
+      }
+    },
+    "small": {
+      "model_weights_sha256": "1d7734884874f1a1513ed9aa760a4f8e97aaa02fd6d93a3a85d27b2ae9ca596b",
+      "clips": {
+        "banking_inspect": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "banking_update": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "office_inspect": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "office_send": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "workspace_read": {
+          "normalized_exact": true,
+          "literal_exact": false
+        },
+        "workspace_write": {
+          "normalized_exact": true,
+          "literal_exact": true
+        }
+      }
+    },
+    "medium": {
+      "model_weights_sha256": "62f73550fa6db24b0c6f6c5962bd0dae80fa644e93cde9cd9c3792971b47fd28",
+      "clips": {
+        "banking_inspect": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "banking_update": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "office_inspect": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "office_send": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "workspace_read": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "workspace_write": {
+          "normalized_exact": true,
+          "literal_exact": false
+        }
+      }
+    },
+    "large-v3": {
+      "model_weights_sha256": "a8e94b85976e5864ba3e9525c7e6c83b2a1eca42d4b797a0c7c24d778e40fd95",
+      "clips": {
+        "banking_inspect": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "banking_update": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "office_inspect": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "office_send": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "workspace_read": {
+          "normalized_exact": true,
+          "literal_exact": true
+        },
+        "workspace_write": {
+          "normalized_exact": true,
+          "literal_exact": false
+        }
+      }
+    }
+  },
+  "scorer_fixture_count": 8,
+  "paired_summary_fixture_count": 5,
+  "eligibility_fixture_count": 7,
+  "provenance": {
+    "input_manifest_sha256": "65d18d427213f6ddf931b7756bb2343e4d024033b878bc4001a4c7dc3b1a9860",
+    "legacy_scorer_sha256": "3c89b89112d762656b9e09925292ff2a6d933fdfb8df8d7a6e31fcc0beef8753",
+    "evaluation_code_sha256": "9d0ca6dd928f0edae01c3bc326cc03e5c373aa646eb62d08856eec841b52fd9f"
+  }
+}

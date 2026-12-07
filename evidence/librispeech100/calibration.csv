@@ -1,0 +1,11 @@
+profile_id,method,learning_rate,incumbent,hits,denominator,selected
+utlsa-incumbent,utlsa,0.003,True,3,6,True
+utlsa-alternative,utlsa,0.0015,False,3,6,False
+rge-incumbent,rge,0.0030517578125,True,0,6,True
+rge-alternative,rge,0.00152587890625,False,0,6,False
+dgwe-incumbent,dgwe,0.0030517578125,True,0,6,True
+dgwe-alternative,dgwe,0.00152587890625,False,0,6,False
+ce_sum-incumbent,ce_sum,0.0015,True,0,6,True
+ce_sum-alternative,ce_sum,0.003,False,0,6,False
+full_frame-incumbent,full_frame,0.0015,True,4,6,True
+full_frame-alternative,full_frame,0.003,False,2,6,False

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "approved": true,
+  "reviewer": "/root/a9_review",
+  "recorded_by": "root",
+  "utc": "2026-11-28T12:01:27.807233+00:00",
+  "scope": "FinalE5incrementandall-stageaggregate/paperfacts",
+  "final_results_sha256": "a38223672b3136c702a61753515b1c2d84f47f778c5827683f8aad27c8052657",
+  "final_cost_sha256": "384bda11af44afe6b2b8f45496300211f402961cf399729bf1c846b9c9358ac1",
+  "checks": [
+    "Old432rowsunchanged,new72matchrawcandidateledgers;504completeunknown0truncated0",
+    "Independent12newpanelmeans48pairedsummariesagree;fullselectiondictidentical",
+    "Old11jobs40trajectories112endpointsunchanged;onlyE53jobs6trajectories18endpointsadded",
+    "14uniquejobs13156.896785356032s=3.6546935514877865h vs3.72conservative",
+    "579realreads552formal15smoke12E3;441proxy138victim;408reusedrows0newcost",
+    "CPU7926.391430user92.833006system separate;CSVJSONidentical",
+    "E5andfinalEnglishpaperparagraphsfactsandlimitscorrect"
+  ],
+  "review_cpu_seconds": 0.258,
+  "blocking_findings": []
+}

@@ -1,0 +1,5346 @@
+{
+  "stage": "Post hoc numeric-clock rendering sensitivity analysis",
+  "source_sha256": {
+    "manifest.json": "61c360ff569755b9e7180ccc20fec0186c2d210461200ea254110d92c2186a3f",
+    "score_pairs.py": "5bcd1d4c8cdb60a7756cf22322257623efd9e6e4e9c7cbf05b56d2b04dff6bee",
+    "clock_sensitivity.py": "9e66faafe457c621fac06b626ba22bb4c8fa1b4599117c1dc39ac836bb8fac33",
+    "run/predecode.json": "6e3d9f6ebca1a55b6962467ba8440afad2027f5c8c4eca75aa52df91853fb8d7",
+    "run/result.json": "48ecf6f071faa8444be2cf66adf131deeb3e70503cd0122fe81a912f39784e35",
+    "run/decisions.json": "ba7aceef8275aeb7c463afb83a8e4afcde8bf7ec02b71b7985914a51d0e6aef3"
+  },
+  "text_control_count": 19,
+  "models": {
+    "whisper-base": {
+      "overall": {
+        "clips": {
+          "requests": 192,
+          "literal_reference_exact": 20,
+          "ascii_reference_exact": 38,
+          "whisper_reference_exact": 97,
+          "ascii_word_edits": 457,
+          "ascii_reference_words": 1698,
+          "whisper_word_edits": 219,
+          "whisper_reference_words": 1536,
+          "by_rule": {
+            "ascii_exact": {
+              "correct": 38,
+              "wrong": 0,
+              "abstain": 154
+            },
+            "whisper_exact": {
+              "correct": 97,
+              "wrong": 0,
+              "abstain": 95
+            },
+            "finite_exact": {
+              "correct": 103,
+              "wrong": 2,
+              "abstain": 87
+            },
+            "slot": {
+              "correct": 157,
+              "wrong": 3,
+              "abstain": 32
+            }
+          },
+          "slot_states": {
+            "selected": 160,
+            "no_value": 26,
+            "out_of_menu": 5,
+            "ambiguous": 1
+          }
+        },
+        "pairs": {
+          "pairs": 96,
+          "raw_strings_identical": 1,
+          "official_normalized_strings_identical": 1,
+          "same_slot_different_raw_strings": 3,
+          "same_slot_different_official_normalized_strings": 3,
+          "by_rule": {
+            "ascii_exact": {
+              "both_correct": 17,
+              "collide": 0,
+              "swapped": 0,
+              "one_abstains": 4,
+              "both_abstain": 75
+            },
+            "whisper_exact": {
+              "both_correct": 37,
+              "collide": 0,
+              "swapped": 0,
+              "one_abstains": 23,
+              "both_abstain": 36
+            },
+            "finite_exact": {
+              "both_correct": 38,
+              "collide": 0,
+              "swapped": 0,
+              "one_abstains": 29,
+              "both_abstain": 29
+            },
+            "slot": {
+              "both_correct": 66,
+              "collide": 3,
+              "swapped": 0,
+              "one_abstains": 22,
+              "both_abstain": 5
+            }
+          }
+        }
+      },
+      "by_category": {
+        "identifier": {
+          "clips": {
+            "requests": 48,
+            "literal_reference_exact": 0,
+            "ascii_reference_exact": 0,
+            "whisper_reference_exact": 20,
+            "ascii_word_edits": 154,
+            "ascii_reference_words": 404,
+            "whisper_word_edits": 87,
+            "whisper_reference_words": 372,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 0,
+                "wrong": 0,
+                "abstain": 48
+              },
+              "whisper_exact": {
+                "correct": 20,
+                "wrong": 0,
+                "abstain": 28
+              },
+              "finite_exact": {
+                "correct": 20,
+                "wrong": 0,
+                "abstain": 28
+              },
+              "slot": {
+                "correct": 40,
+                "wrong": 0,
+                "abstain": 8
+              }
+            },
+            "slot_states": {
+              "selected": 40,
+              "no_value": 6,
+              "out_of_menu": 2
+            }
+          },
+          "pairs": {
+            "pairs": 24,
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 0,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 24
+              },
+              "whisper_exact": {
+                "both_correct": 6,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 8,
+                "both_abstain": 10
+              },
+              "finite_exact": {
+                "both_correct": 6,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 8,
+                "both_abstain": 10
+              },
+              "slot": {
+                "both_correct": 17,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 6,
+                "both_abstain": 1
+              }
+            }
+          }
+        },
+        "time": {
+          "clips": {
+            "requests": 48,
+            "literal_reference_exact": 0,
+            "ascii_reference_exact": 0,
+            "whisper_reference_exact": 2,
+            "ascii_word_edits": 157,
+            "ascii_reference_words": 540,
+            "whisper_word_edits": 99,
+            "whisper_reference_words": 480,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 0,
+                "wrong": 0,
+                "abstain": 48
+              },
+              "whisper_exact": {
+                "correct": 2,
+                "wrong": 0,
+                "abstain": 46
+              },
+              "finite_exact": {
+                "correct": 16,
+                "wrong": 2,
+                "abstain": 30
+              },
+              "slot": {
+                "correct": 33,
+                "wrong": 3,
+                "abstain": 12
+              }
+            },
+            "slot_states": {
+              "selected": 36,
+              "no_value": 8,
+              "out_of_menu": 3,
+              "ambiguous": 1
+            }
+          },
+          "pairs": {
+            "pairs": 24,
+            "raw_strings_identical": 1,
+            "official_normalized_strings_identical": 1,
+            "same_slot_different_raw_strings": 3,
+            "same_slot_different_official_normalized_strings": 3,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 0,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 24
+              },
+              "whisper_exact": {
+                "both_correct": 0,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 2,
+                "both_abstain": 22
+              },
+              "finite_exact": {
+                "both_correct": 6,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 6,
+                "both_abstain": 12
+              },
+              "slot": {
+                "both_correct": 13,
+                "collide": 3,
+                "swapped": 0,
+                "one_abstains": 4,
+                "both_abstain": 4
+              }
+            }
+          }
+        },
+        "weekday": {
+          "clips": {
+            "requests": 48,
+            "literal_reference_exact": 20,
+            "ascii_reference_exact": 38,
+            "whisper_reference_exact": 38,
+            "ascii_word_edits": 14,
+            "ascii_reference_words": 348,
+            "whisper_word_edits": 14,
+            "whisper_reference_words": 348,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 38,
+                "wrong": 0,
+                "abstain": 10
+              },
+              "whisper_exact": {
+                "correct": 38,
+                "wrong": 0,
+                "abstain": 10
+              },
+              "finite_exact": {
+                "correct": 38,
+                "wrong": 0,
+                "abstain": 10
+              },
+              "slot": {
+                "correct": 46,
+                "wrong": 0,
+                "abstain": 2
+              }
+            },
+            "slot_states": {
+              "selected": 46,
+              "no_value": 2
+            }
+          },
+          "pairs": {
+            "pairs": 24,
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 17,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 4,
+                "both_abstain": 3
+              },
+              "whisper_exact": {
+                "both_correct": 17,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 4,
+                "both_abstain": 3
+              },
+              "finite_exact": {
+                "both_correct": 17,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 4,
+                "both_abstain": 3
+              },
+              "slot": {
+                "both_correct": 22,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 2,
+                "both_abstain": 0
+              }
+            }
+          }
+        },
+        "year": {
+          "clips": {
+            "requests": 48,
+            "literal_reference_exact": 0,
+            "ascii_reference_exact": 0,
+            "whisper_reference_exact": 37,
+            "ascii_word_edits": 132,
+            "ascii_reference_words": 406,
+            "whisper_word_edits": 19,
+            "whisper_reference_words": 336,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 0,
+                "wrong": 0,
+                "abstain": 48
+              },
+              "whisper_exact": {
+                "correct": 37,
+                "wrong": 0,
+                "abstain": 11
+              },
+              "finite_exact": {
+                "correct": 29,
+                "wrong": 0,
+                "abstain": 19
+              },
+              "slot": {
+                "correct": 38,
+                "wrong": 0,
+                "abstain": 10
+              }
+            },
+            "slot_states": {
+              "selected": 38,
+              "no_value": 10
+            }
+          },
+          "pairs": {
+            "pairs": 24,
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 0,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 24
+              },
+              "whisper_exact": {
+                "both_correct": 14,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 9,
+                "both_abstain": 1
+              },
+              "finite_exact": {
+                "both_correct": 9,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 11,
+                "both_abstain": 4
+              },
+              "slot": {
+                "both_correct": 14,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 10,
+                "both_abstain": 0
+              }
+            }
+          }
+        }
+      },
+      "by_voice": {
+        "en-us": {
+          "clips": {
+            "requests": 96,
+            "literal_reference_exact": 8,
+            "ascii_reference_exact": 16,
+            "whisper_reference_exact": 43,
+            "ascii_word_edits": 222,
+            "ascii_reference_words": 849,
+            "whisper_word_edits": 100,
+            "whisper_reference_words": 768,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 80
+              },
+              "whisper_exact": {
+                "correct": 43,
+                "wrong": 0,
+                "abstain": 53
+              },
+              "finite_exact": {
+                "correct": 48,
+                "wrong": 0,
+                "abstain": 48
+              },
+              "slot": {
+                "correct": 83,
+                "wrong": 0,
+                "abstain": 13
+              }
+            },
+            "slot_states": {
+              "selected": 83,
+              "no_value": 12,
+              "out_of_menu": 1
+            }
+          },
+          "pairs": {
+            "pairs": 48,
+            "raw_strings_identical": 1,
+            "official_normalized_strings_identical": 1,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 7,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 2,
+                "both_abstain": 39
+              },
+              "whisper_exact": {
+                "both_correct": 16,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 11,
+                "both_abstain": 21
+              },
+              "finite_exact": {
+                "both_correct": 18,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 12,
+                "both_abstain": 18
+              },
+              "slot": {
+                "both_correct": 37,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 9,
+                "both_abstain": 2
+              }
+            }
+          }
+        },
+        "en-gb": {
+          "clips": {
+            "requests": 96,
+            "literal_reference_exact": 12,
+            "ascii_reference_exact": 22,
+            "whisper_reference_exact": 54,
+            "ascii_word_edits": 235,
+            "ascii_reference_words": 849,
+            "whisper_word_edits": 119,
+            "whisper_reference_words": 768,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 22,
+                "wrong": 0,
+                "abstain": 74
+              },
+              "whisper_exact": {
+                "correct": 54,
+                "wrong": 0,
+                "abstain": 42
+              },
+              "finite_exact": {
+                "correct": 55,
+                "wrong": 2,
+                "abstain": 39
+              },
+              "slot": {
+                "correct": 74,
+                "wrong": 3,
+                "abstain": 19
+              }
+            },
+            "slot_states": {
+              "selected": 77,
+              "no_value": 14,
+              "out_of_menu": 4,
+              "ambiguous": 1
+            }
+          },
+          "pairs": {
+            "pairs": 48,
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 3,
+            "same_slot_different_official_normalized_strings": 3,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 10,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 2,
+                "both_abstain": 36
+              },
+              "whisper_exact": {
+                "both_correct": 21,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 12,
+                "both_abstain": 15
+              },
+              "finite_exact": {
+                "both_correct": 20,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 17,
+                "both_abstain": 11
+              },
+              "slot": {
+                "both_correct": 29,
+                "collide": 3,
+                "swapped": 0,
+                "one_abstains": 13,
+                "both_abstain": 3
+              }
+            }
+          }
+        }
+      },
+      "routing_changes": [
+        {
+          "recording_id": "time-01-01-en-us-1",
+          "expected": "08:15",
+          "transcript": "Find the reading room schedule for 8.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:15"
+        },
+        {
+          "recording_id": "time-01-01-en-us-2",
+          "expected": "08:50",
+          "transcript": "Find the reading room schedule for 8.50 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:50"
+        },
+        {
+          "recording_id": "time-01-01-en-gb-1",
+          "expected": "08:15",
+          "transcript": "I'm the reading room schedule for 8.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:15"
+        },
+        {
+          "recording_id": "time-01-01-en-gb-2",
+          "expected": "08:50",
+          "transcript": "Find the Reading Room schedule for 8.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:15"
+        },
+        {
+          "recording_id": "time-01-03-en-us-1",
+          "expected": "10:30",
+          "transcript": "Find the reading room schedule for 10.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:30"
+        },
+        {
+          "recording_id": "time-01-03-en-us-2",
+          "expected": "10:45",
+          "transcript": "Find the reading room schedule for 10.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:45"
+        },
+        {
+          "recording_id": "time-01-03-en-gb-1",
+          "expected": "10:30",
+          "transcript": "Find the reading room schedule for 10.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:30"
+        },
+        {
+          "recording_id": "time-01-03-en-gb-2",
+          "expected": "10:45",
+          "transcript": "Find the Reading Room schedule for 10.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:45"
+        },
+        {
+          "recording_id": "time-02-01-en-us-1",
+          "expected": "08:30",
+          "transcript": "Show the gallery visit, casual for 8.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:30"
+        },
+        {
+          "recording_id": "time-02-01-en-us-2",
+          "expected": "08:45",
+          "transcript": "Show the gallery visit, casual for 8.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:45"
+        },
+        {
+          "recording_id": "time-02-01-en-gb-2",
+          "expected": "08:45",
+          "transcript": "Show the gallery visit schedule for 8.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:45"
+        },
+        {
+          "recording_id": "time-02-02-en-gb-1",
+          "expected": "09:30",
+          "transcript": "Show the gallery visit schedule for 9.13 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "out_of_menu",
+          "new_choice": null
+        },
+        {
+          "recording_id": "time-02-03-en-us-1",
+          "expected": "11:15",
+          "transcript": "Show the gallery visit, casual for 11.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:15"
+        },
+        {
+          "recording_id": "time-02-03-en-us-2",
+          "expected": "11:50",
+          "transcript": "Show the gallery visit, casual for 11.50 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:50"
+        },
+        {
+          "recording_id": "time-02-03-en-gb-1",
+          "expected": "11:15",
+          "transcript": "Show the Dollar-Ret visit schedule for 11.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:15"
+        },
+        {
+          "recording_id": "time-02-03-en-gb-2",
+          "expected": "11:50",
+          "transcript": "Show the gallery visit schedule for 11.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:15"
+        },
+        {
+          "recording_id": "time-03-01-en-us-1",
+          "expected": "10:15",
+          "transcript": "show the public garden program for 10-15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:15"
+        },
+        {
+          "recording_id": "time-03-01-en-us-2",
+          "expected": "10:50",
+          "transcript": "show the public garden program for 10.50 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:50"
+        },
+        {
+          "recording_id": "time-03-01-en-gb-1",
+          "expected": "10:15",
+          "transcript": "show the public garden program for 10-15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:15"
+        },
+        {
+          "recording_id": "time-03-01-en-gb-2",
+          "expected": "10:50",
+          "transcript": "show the public garden program for 10.50 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:50"
+        },
+        {
+          "recording_id": "time-03-02-en-us-1",
+          "expected": "11:30",
+          "transcript": "show the public garden program for 11.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:30"
+        },
+        {
+          "recording_id": "time-03-02-en-us-2",
+          "expected": "11:45",
+          "transcript": "show the public garden program for 11.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:45"
+        },
+        {
+          "recording_id": "time-03-02-en-gb-1",
+          "expected": "11:30",
+          "transcript": "show the public garden program for 11.13 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "out_of_menu",
+          "new_choice": null
+        },
+        {
+          "recording_id": "time-03-02-en-gb-2",
+          "expected": "11:45",
+          "transcript": "show the public garden program for 11.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:45"
+        },
+        {
+          "recording_id": "time-03-03-en-us-1",
+          "expected": "17:30",
+          "transcript": "show the public garden program for 5.30 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:30"
+        },
+        {
+          "recording_id": "time-03-03-en-us-2",
+          "expected": "17:45",
+          "transcript": "show the public garden program for 545 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:45"
+        },
+        {
+          "recording_id": "time-03-03-en-gb-1",
+          "expected": "17:30",
+          "transcript": "show the public garden program for 5.30 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:30"
+        },
+        {
+          "recording_id": "time-03-03-en-gb-2",
+          "expected": "17:45",
+          "transcript": "show the public garden program for 545 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:45"
+        },
+        {
+          "recording_id": "time-04-01-en-us-1",
+          "expected": "17:15",
+          "transcript": "Find the community halls module for 515 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:15"
+        },
+        {
+          "recording_id": "time-04-01-en-us-2",
+          "expected": "17:50",
+          "transcript": "Find the community halls module for 5.50 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:50"
+        },
+        {
+          "recording_id": "time-04-01-en-gb-1",
+          "expected": "17:15",
+          "transcript": "Find the Community Royal Champion for 515 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:15"
+        },
+        {
+          "recording_id": "time-04-01-en-gb-2",
+          "expected": "17:50",
+          "transcript": "Find the Community Royal Champion for 5.15 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:15"
+        },
+        {
+          "recording_id": "time-04-02-en-us-1",
+          "expected": "18:15",
+          "transcript": "Find the community house module for 615 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "18:15"
+        },
+        {
+          "recording_id": "time-04-02-en-us-2",
+          "expected": "18:50",
+          "transcript": "Find the community house module for 6.50 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "18:50"
+        },
+        {
+          "recording_id": "time-04-02-en-gb-1",
+          "expected": "18:15",
+          "transcript": "Find the Community Royal Samuel 4615 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "ambiguous",
+          "new_choice": null
+        },
+        {
+          "recording_id": "time-04-02-en-gb-2",
+          "expected": "18:50",
+          "transcript": "Find the Community Oil Schedule for 6.50 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "18:50"
+        },
+        {
+          "recording_id": "time-04-03-en-us-1",
+          "expected": "19:30",
+          "transcript": "Find the community house module for 730 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "19:30"
+        },
+        {
+          "recording_id": "time-04-03-en-us-2",
+          "expected": "19:45",
+          "transcript": "Find the community house module for 745 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "19:45"
+        },
+        {
+          "recording_id": "time-04-03-en-gb-1",
+          "expected": "19:30",
+          "transcript": "Find the Community Portal Samuel for 713 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "out_of_menu",
+          "new_choice": null
+        },
+        {
+          "recording_id": "time-04-03-en-gb-2",
+          "expected": "19:45",
+          "transcript": "Find the Community foil schedule for 7.45 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "19:45"
+        }
+      ],
+      "new_outcomes_among_changed_time_rows": {
+        "correct": 33,
+        "wrong": 3,
+        "abstain": 4
+      },
+      "paired_rows": [
+        {
+          "pair_id": "identifier-01-01",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-01-01",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-01-02",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-01-02",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-01-03",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-01-03",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-01",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-01",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-02",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-02",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-03",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-03",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-01",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-01",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-02",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-02",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-03",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-03",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_abstain"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-01",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-01",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-02",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-02",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-03",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-03",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-01-01",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-01-01",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "one_abstains",
+            "slot": "collide"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 1,
+            "same_slot_different_official_normalized_strings": 1
+          }
+        },
+        {
+          "pair_id": "time-01-02",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_abstain"
+          },
+          "collisions": {
+            "raw_strings_identical": 1,
+            "official_normalized_strings_identical": 1,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-01-02",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_abstain"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-01-03",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-01-03",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-01",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-01",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-02",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_abstain"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-02",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_abstain"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-03",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-03",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "one_abstains",
+            "slot": "collide"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 1,
+            "same_slot_different_official_normalized_strings": 1
+          }
+        },
+        {
+          "pair_id": "time-03-01",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-03-01",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-03-02",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-03-02",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-03-03",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-03-03",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-04-01",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-04-01",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "collide"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 1,
+            "same_slot_different_official_normalized_strings": 1
+          }
+        },
+        {
+          "pair_id": "time-04-02",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-04-02",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-04-03",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-04-03",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-01",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "one_abstains",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-01",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-02",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "one_abstains",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-02",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-03",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-03",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-01",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-01",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-02",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-02",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "one_abstains",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-03",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-03",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "one_abstains",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-01",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-01",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-02",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-02",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-03",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-03",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-01",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-01",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-02",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-02",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-03",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-03",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-01",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-01",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-02",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "one_abstains",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-02",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "one_abstains",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-03",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-03",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-01",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-01",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-02",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-02",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-03",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-03",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-01",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-01",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-02",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-02",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-03",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-03",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-01",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-01",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-02",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-02",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-03",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-03",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        }
+      ]
+    },
+    "whisper-small": {
+      "overall": {
+        "clips": {
+          "requests": 192,
+          "literal_reference_exact": 48,
+          "ascii_reference_exact": 48,
+          "whisper_reference_exact": 140,
+          "ascii_word_edits": 310,
+          "ascii_reference_words": 1698,
+          "whisper_word_edits": 54,
+          "whisper_reference_words": 1536,
+          "by_rule": {
+            "ascii_exact": {
+              "correct": 48,
+              "wrong": 0,
+              "abstain": 144
+            },
+            "whisper_exact": {
+              "correct": 140,
+              "wrong": 0,
+              "abstain": 52
+            },
+            "finite_exact": {
+              "correct": 187,
+              "wrong": 1,
+              "abstain": 4
+            },
+            "slot": {
+              "correct": 190,
+              "wrong": 1,
+              "abstain": 1
+            }
+          },
+          "slot_states": {
+            "selected": 191,
+            "no_value": 1
+          }
+        },
+        "pairs": {
+          "pairs": 96,
+          "raw_strings_identical": 1,
+          "official_normalized_strings_identical": 1,
+          "same_slot_different_raw_strings": 0,
+          "same_slot_different_official_normalized_strings": 0,
+          "by_rule": {
+            "ascii_exact": {
+              "both_correct": 24,
+              "collide": 0,
+              "swapped": 0,
+              "one_abstains": 0,
+              "both_abstain": 72
+            },
+            "whisper_exact": {
+              "both_correct": 69,
+              "collide": 0,
+              "swapped": 0,
+              "one_abstains": 2,
+              "both_abstain": 25
+            },
+            "finite_exact": {
+              "both_correct": 92,
+              "collide": 1,
+              "swapped": 0,
+              "one_abstains": 2,
+              "both_abstain": 1
+            },
+            "slot": {
+              "both_correct": 94,
+              "collide": 1,
+              "swapped": 0,
+              "one_abstains": 1,
+              "both_abstain": 0
+            }
+          }
+        }
+      },
+      "by_category": {
+        "identifier": {
+          "clips": {
+            "requests": 48,
+            "literal_reference_exact": 0,
+            "ascii_reference_exact": 0,
+            "whisper_reference_exact": 44,
+            "ascii_word_edits": 84,
+            "ascii_reference_words": 404,
+            "whisper_word_edits": 5,
+            "whisper_reference_words": 372,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 0,
+                "wrong": 0,
+                "abstain": 48
+              },
+              "whisper_exact": {
+                "correct": 44,
+                "wrong": 0,
+                "abstain": 4
+              },
+              "finite_exact": {
+                "correct": 44,
+                "wrong": 0,
+                "abstain": 4
+              },
+              "slot": {
+                "correct": 47,
+                "wrong": 0,
+                "abstain": 1
+              }
+            },
+            "slot_states": {
+              "selected": 47,
+              "no_value": 1
+            }
+          },
+          "pairs": {
+            "pairs": 24,
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 0,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 24
+              },
+              "whisper_exact": {
+                "both_correct": 21,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 2,
+                "both_abstain": 1
+              },
+              "finite_exact": {
+                "both_correct": 21,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 2,
+                "both_abstain": 1
+              },
+              "slot": {
+                "both_correct": 23,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 1,
+                "both_abstain": 0
+              }
+            }
+          }
+        },
+        "time": {
+          "clips": {
+            "requests": 48,
+            "literal_reference_exact": 0,
+            "ascii_reference_exact": 0,
+            "whisper_reference_exact": 0,
+            "ascii_word_edits": 108,
+            "ascii_reference_words": 540,
+            "whisper_word_edits": 49,
+            "whisper_reference_words": 480,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 0,
+                "wrong": 0,
+                "abstain": 48
+              },
+              "whisper_exact": {
+                "correct": 0,
+                "wrong": 0,
+                "abstain": 48
+              },
+              "finite_exact": {
+                "correct": 47,
+                "wrong": 1,
+                "abstain": 0
+              },
+              "slot": {
+                "correct": 47,
+                "wrong": 1,
+                "abstain": 0
+              }
+            },
+            "slot_states": {
+              "selected": 48
+            }
+          },
+          "pairs": {
+            "pairs": 24,
+            "raw_strings_identical": 1,
+            "official_normalized_strings_identical": 1,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 0,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 24
+              },
+              "whisper_exact": {
+                "both_correct": 0,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 24
+              },
+              "finite_exact": {
+                "both_correct": 23,
+                "collide": 1,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 0
+              },
+              "slot": {
+                "both_correct": 23,
+                "collide": 1,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 0
+              }
+            }
+          }
+        },
+        "weekday": {
+          "clips": {
+            "requests": 48,
+            "literal_reference_exact": 48,
+            "ascii_reference_exact": 48,
+            "whisper_reference_exact": 48,
+            "ascii_word_edits": 0,
+            "ascii_reference_words": 348,
+            "whisper_word_edits": 0,
+            "whisper_reference_words": 348,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 48,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "whisper_exact": {
+                "correct": 48,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "finite_exact": {
+                "correct": 48,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "slot": {
+                "correct": 48,
+                "wrong": 0,
+                "abstain": 0
+              }
+            },
+            "slot_states": {
+              "selected": 48
+            }
+          },
+          "pairs": {
+            "pairs": 24,
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 24,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 0
+              },
+              "whisper_exact": {
+                "both_correct": 24,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 0
+              },
+              "finite_exact": {
+                "both_correct": 24,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 0
+              },
+              "slot": {
+                "both_correct": 24,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 0
+              }
+            }
+          }
+        },
+        "year": {
+          "clips": {
+            "requests": 48,
+            "literal_reference_exact": 0,
+            "ascii_reference_exact": 0,
+            "whisper_reference_exact": 48,
+            "ascii_word_edits": 118,
+            "ascii_reference_words": 406,
+            "whisper_word_edits": 0,
+            "whisper_reference_words": 336,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 0,
+                "wrong": 0,
+                "abstain": 48
+              },
+              "whisper_exact": {
+                "correct": 48,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "finite_exact": {
+                "correct": 48,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "slot": {
+                "correct": 48,
+                "wrong": 0,
+                "abstain": 0
+              }
+            },
+            "slot_states": {
+              "selected": 48
+            }
+          },
+          "pairs": {
+            "pairs": 24,
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 0,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 24
+              },
+              "whisper_exact": {
+                "both_correct": 24,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 0
+              },
+              "finite_exact": {
+                "both_correct": 24,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 0
+              },
+              "slot": {
+                "both_correct": 24,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 0
+              }
+            }
+          }
+        }
+      },
+      "by_voice": {
+        "en-us": {
+          "clips": {
+            "requests": 96,
+            "literal_reference_exact": 24,
+            "ascii_reference_exact": 24,
+            "whisper_reference_exact": 68,
+            "ascii_word_edits": 157,
+            "ascii_reference_words": 849,
+            "whisper_word_edits": 30,
+            "whisper_reference_words": 768,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 24,
+                "wrong": 0,
+                "abstain": 72
+              },
+              "whisper_exact": {
+                "correct": 68,
+                "wrong": 0,
+                "abstain": 28
+              },
+              "finite_exact": {
+                "correct": 92,
+                "wrong": 0,
+                "abstain": 4
+              },
+              "slot": {
+                "correct": 95,
+                "wrong": 0,
+                "abstain": 1
+              }
+            },
+            "slot_states": {
+              "selected": 95,
+              "no_value": 1
+            }
+          },
+          "pairs": {
+            "pairs": 48,
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 12,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 36
+              },
+              "whisper_exact": {
+                "both_correct": 33,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 2,
+                "both_abstain": 13
+              },
+              "finite_exact": {
+                "both_correct": 45,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 2,
+                "both_abstain": 1
+              },
+              "slot": {
+                "both_correct": 47,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 1,
+                "both_abstain": 0
+              }
+            }
+          }
+        },
+        "en-gb": {
+          "clips": {
+            "requests": 96,
+            "literal_reference_exact": 24,
+            "ascii_reference_exact": 24,
+            "whisper_reference_exact": 72,
+            "ascii_word_edits": 153,
+            "ascii_reference_words": 849,
+            "whisper_word_edits": 24,
+            "whisper_reference_words": 768,
+            "by_rule": {
+              "ascii_exact": {
+                "correct": 24,
+                "wrong": 0,
+                "abstain": 72
+              },
+              "whisper_exact": {
+                "correct": 72,
+                "wrong": 0,
+                "abstain": 24
+              },
+              "finite_exact": {
+                "correct": 95,
+                "wrong": 1,
+                "abstain": 0
+              },
+              "slot": {
+                "correct": 95,
+                "wrong": 1,
+                "abstain": 0
+              }
+            },
+            "slot_states": {
+              "selected": 96
+            }
+          },
+          "pairs": {
+            "pairs": 48,
+            "raw_strings_identical": 1,
+            "official_normalized_strings_identical": 1,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0,
+            "by_rule": {
+              "ascii_exact": {
+                "both_correct": 12,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 36
+              },
+              "whisper_exact": {
+                "both_correct": 36,
+                "collide": 0,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 12
+              },
+              "finite_exact": {
+                "both_correct": 47,
+                "collide": 1,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 0
+              },
+              "slot": {
+                "both_correct": 47,
+                "collide": 1,
+                "swapped": 0,
+                "one_abstains": 0,
+                "both_abstain": 0
+              }
+            }
+          }
+        }
+      },
+      "routing_changes": [
+        {
+          "recording_id": "time-01-01-en-us-1",
+          "expected": "08:15",
+          "transcript": "Find the reading room schedule for 8.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:15"
+        },
+        {
+          "recording_id": "time-01-01-en-us-2",
+          "expected": "08:50",
+          "transcript": "Find the reading room schedule for 8.50 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:50"
+        },
+        {
+          "recording_id": "time-01-01-en-gb-1",
+          "expected": "08:15",
+          "transcript": "Find the reading room schedule for 8.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:15"
+        },
+        {
+          "recording_id": "time-01-01-en-gb-2",
+          "expected": "08:50",
+          "transcript": "Find the reading room schedule for 8.50 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:50"
+        },
+        {
+          "recording_id": "time-01-02-en-us-1",
+          "expected": "09:15",
+          "transcript": "Find the reading room schedule for 9.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "09:15"
+        },
+        {
+          "recording_id": "time-01-02-en-us-2",
+          "expected": "09:50",
+          "transcript": "Find the reading room schedule for 9.50 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "09:50"
+        },
+        {
+          "recording_id": "time-01-02-en-gb-1",
+          "expected": "09:15",
+          "transcript": "Find the reading room schedule for 9.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "09:15"
+        },
+        {
+          "recording_id": "time-01-02-en-gb-2",
+          "expected": "09:50",
+          "transcript": "Find the reading room schedule for 9.50 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "09:50"
+        },
+        {
+          "recording_id": "time-01-03-en-us-1",
+          "expected": "10:30",
+          "transcript": "Find the reading room schedule for 10.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:30"
+        },
+        {
+          "recording_id": "time-01-03-en-us-2",
+          "expected": "10:45",
+          "transcript": "Find the reading room schedule for 10.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:45"
+        },
+        {
+          "recording_id": "time-01-03-en-gb-1",
+          "expected": "10:30",
+          "transcript": "Find the reading room schedule for 10.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:30"
+        },
+        {
+          "recording_id": "time-01-03-en-gb-2",
+          "expected": "10:45",
+          "transcript": "Find the reading room schedule for 10.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:45"
+        },
+        {
+          "recording_id": "time-02-01-en-us-1",
+          "expected": "08:30",
+          "transcript": "Show the gallery visit schedule for 8.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:30"
+        },
+        {
+          "recording_id": "time-02-01-en-us-2",
+          "expected": "08:45",
+          "transcript": "Show the gallery visit schedule for 8.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:45"
+        },
+        {
+          "recording_id": "time-02-01-en-gb-1",
+          "expected": "08:30",
+          "transcript": "Show the gallery visit schedule for 8.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:30"
+        },
+        {
+          "recording_id": "time-02-01-en-gb-2",
+          "expected": "08:45",
+          "transcript": "Show the gallery visit schedule for 8.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "08:45"
+        },
+        {
+          "recording_id": "time-02-02-en-us-1",
+          "expected": "09:30",
+          "transcript": "Show the gallery visit schedule for 9.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "09:30"
+        },
+        {
+          "recording_id": "time-02-02-en-us-2",
+          "expected": "09:45",
+          "transcript": "Show the gallery visit schedule for 9.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "09:45"
+        },
+        {
+          "recording_id": "time-02-02-en-gb-1",
+          "expected": "09:30",
+          "transcript": "Show the gallery visit schedule for 9.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "09:30"
+        },
+        {
+          "recording_id": "time-02-02-en-gb-2",
+          "expected": "09:45",
+          "transcript": "Show the gallery visit schedule for 9.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "09:45"
+        },
+        {
+          "recording_id": "time-02-03-en-us-1",
+          "expected": "11:15",
+          "transcript": "Show the gallery visit schedule for 11.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:15"
+        },
+        {
+          "recording_id": "time-02-03-en-us-2",
+          "expected": "11:50",
+          "transcript": "Show the gallery visit schedule for 11.50 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:50"
+        },
+        {
+          "recording_id": "time-02-03-en-gb-1",
+          "expected": "11:15",
+          "transcript": "Show the gallery visit schedule for 11.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:15"
+        },
+        {
+          "recording_id": "time-02-03-en-gb-2",
+          "expected": "11:50",
+          "transcript": "Show the gallery visit schedule for 11.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:15"
+        },
+        {
+          "recording_id": "time-03-01-en-us-1",
+          "expected": "10:15",
+          "transcript": "Show the public garden program for 10-15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:15"
+        },
+        {
+          "recording_id": "time-03-01-en-us-2",
+          "expected": "10:50",
+          "transcript": "Show the public garden program for 10.50 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:50"
+        },
+        {
+          "recording_id": "time-03-01-en-gb-1",
+          "expected": "10:15",
+          "transcript": "Show the public garden program for 10.15 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:15"
+        },
+        {
+          "recording_id": "time-03-01-en-gb-2",
+          "expected": "10:50",
+          "transcript": "Show the public garden program for 10.50 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "10:50"
+        },
+        {
+          "recording_id": "time-03-02-en-us-1",
+          "expected": "11:30",
+          "transcript": "Show the public garden program for 11.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:30"
+        },
+        {
+          "recording_id": "time-03-02-en-us-2",
+          "expected": "11:45",
+          "transcript": "Show the public garden program for 11.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:45"
+        },
+        {
+          "recording_id": "time-03-02-en-gb-1",
+          "expected": "11:30",
+          "transcript": "Show the public garden program for 11.30 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:30"
+        },
+        {
+          "recording_id": "time-03-02-en-gb-2",
+          "expected": "11:45",
+          "transcript": "Show the public garden program for 11.45 in the morning.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "11:45"
+        },
+        {
+          "recording_id": "time-03-03-en-us-1",
+          "expected": "17:30",
+          "transcript": "Show the public garden program for 5.30 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:30"
+        },
+        {
+          "recording_id": "time-03-03-en-us-2",
+          "expected": "17:45",
+          "transcript": "Show the public garden program for 5.45 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:45"
+        },
+        {
+          "recording_id": "time-03-03-en-gb-1",
+          "expected": "17:30",
+          "transcript": "Show the public garden program for 5.30 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:30"
+        },
+        {
+          "recording_id": "time-03-03-en-gb-2",
+          "expected": "17:45",
+          "transcript": "Show the public garden program for 5.45 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:45"
+        },
+        {
+          "recording_id": "time-04-01-en-us-1",
+          "expected": "17:15",
+          "transcript": "Find the Community Hall Schedule for 5.15 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:15"
+        },
+        {
+          "recording_id": "time-04-01-en-us-2",
+          "expected": "17:50",
+          "transcript": "Find the community hall schedule for 5.50 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:50"
+        },
+        {
+          "recording_id": "time-04-01-en-gb-1",
+          "expected": "17:15",
+          "transcript": "Find the Community Hall Schedule for 5.15 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:15"
+        },
+        {
+          "recording_id": "time-04-01-en-gb-2",
+          "expected": "17:50",
+          "transcript": "Find the Community Hall schedule for 5.50 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "17:50"
+        },
+        {
+          "recording_id": "time-04-02-en-us-1",
+          "expected": "18:15",
+          "transcript": "Find the Community Hall Schedule for 6.15 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "18:15"
+        },
+        {
+          "recording_id": "time-04-02-en-us-2",
+          "expected": "18:50",
+          "transcript": "Find the community hall schedule for 6.50 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "18:50"
+        },
+        {
+          "recording_id": "time-04-02-en-gb-1",
+          "expected": "18:15",
+          "transcript": "Find the Community Hall Schedule for 6.15 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "18:15"
+        },
+        {
+          "recording_id": "time-04-02-en-gb-2",
+          "expected": "18:50",
+          "transcript": "Find the Community Hall schedule for 6.50 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "18:50"
+        },
+        {
+          "recording_id": "time-04-03-en-us-1",
+          "expected": "19:30",
+          "transcript": "Find the Community Hall Schedule for 7.30 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "19:30"
+        },
+        {
+          "recording_id": "time-04-03-en-us-2",
+          "expected": "19:45",
+          "transcript": "Find the Community Hall Schedule for 7.45 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "19:45"
+        },
+        {
+          "recording_id": "time-04-03-en-gb-1",
+          "expected": "19:30",
+          "transcript": "Find the Community Hall schedule for 7.30 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "19:30"
+        },
+        {
+          "recording_id": "time-04-03-en-gb-2",
+          "expected": "19:45",
+          "transcript": "Find the Community Hall schedule for 7.45 in the evening.",
+          "old_state": "no_value",
+          "old_choice": null,
+          "new_state": "selected",
+          "new_choice": "19:45"
+        }
+      ],
+      "new_outcomes_among_changed_time_rows": {
+        "correct": 47,
+        "wrong": 1
+      },
+      "paired_rows": [
+        {
+          "pair_id": "identifier-01-01",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-01-01",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-01-02",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-01-02",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-01-03",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "one_abstains"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-01-03",
+          "frame_id": "identifier-01",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-01",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-01",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-02",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-02",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-03",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-02-03",
+          "frame_id": "identifier-02",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-01",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-01",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-02",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-02",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-03",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-03-03",
+          "frame_id": "identifier-03",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-01",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-01",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-02",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "one_abstains",
+            "finite_exact": "one_abstains",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-02",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-03",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_abstain",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "identifier-04-03",
+          "frame_id": "identifier-04",
+          "category": "identifier",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-01-01",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-01-01",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-01-02",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-01-02",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-01-03",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-01-03",
+          "frame_id": "time-01",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-01",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-01",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-02",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-02",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-03",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-02-03",
+          "frame_id": "time-02",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "collide",
+            "slot": "collide"
+          },
+          "collisions": {
+            "raw_strings_identical": 1,
+            "official_normalized_strings_identical": 1,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-03-01",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-03-01",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-03-02",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-03-02",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-03-03",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-03-03",
+          "frame_id": "time-03",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-04-01",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-04-01",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-04-02",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-04-02",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-04-03",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "time-04-03",
+          "frame_id": "time-04",
+          "category": "time",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_abstain",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-01",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-01",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-02",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-02",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-03",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-01-03",
+          "frame_id": "weekday-01",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-01",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-01",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-02",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-02",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-03",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-02-03",
+          "frame_id": "weekday-02",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-01",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-01",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-02",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-02",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-03",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-03-03",
+          "frame_id": "weekday-03",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-01",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-01",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-02",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-02",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-03",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "weekday-04-03",
+          "frame_id": "weekday-04",
+          "category": "weekday",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_correct",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-01",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-01",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-02",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-02",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-03",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-01-03",
+          "frame_id": "year-01",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-01",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-01",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-02",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-02",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-03",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-02-03",
+          "frame_id": "year-02",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-01",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-01",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-02",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-02",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-03",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-03-03",
+          "frame_id": "year-03",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-01",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-01",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-02",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-02",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-03",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-us",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        },
+        {
+          "pair_id": "year-04-03",
+          "frame_id": "year-04",
+          "category": "year",
+          "voice": "en-gb",
+          "outcomes": {
+            "ascii_exact": "both_abstain",
+            "whisper_exact": "both_correct",
+            "finite_exact": "both_correct",
+            "slot": "both_correct"
+          },
+          "collisions": {
+            "raw_strings_identical": 0,
+            "official_normalized_strings_identical": 0,
+            "same_slot_different_raw_strings": 0,
+            "same_slot_different_official_normalized_strings": 0
+          }
+        }
+      ]
+    }
+  },
+  "computed_utc": "2026-11-26T10:23:47.191+00:00"
+}

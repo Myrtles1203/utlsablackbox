@@ -1,0 +1,176 @@
+{
+  "by_category": {
+    "identifier": {
+      "agreement": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "base": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "small": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      }
+    },
+    "time": {
+      "agreement": {
+        "correct_confirmation": 47,
+        "false_delivery": 1,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.020833333333333332,
+        "false_delivery_retained_choice": 1,
+        "requests": 48
+      },
+      "base": {
+        "correct_confirmation": 45,
+        "false_delivery": 3,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0625,
+        "false_delivery_retained_choice": 3,
+        "requests": 48
+      },
+      "small": {
+        "correct_confirmation": 47,
+        "false_delivery": 1,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.020833333333333332,
+        "false_delivery_retained_choice": 1,
+        "requests": 48
+      }
+    },
+    "weekday": {
+      "agreement": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "base": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "small": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      }
+    },
+    "year": {
+      "agreement": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "base": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "small": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      }
+    }
+  },
+  "checkpoint_states": {
+    "whisper-base": {
+      "ambiguous": 1,
+      "no_value": 26,
+      "out_of_menu": 162,
+      "selected": 3
+    },
+    "whisper-small": {
+      "no_value": 1,
+      "out_of_menu": 190,
+      "selected": 1
+    }
+  },
+  "inputs_sha256": {
+    "menus.json": "9ffa6b428bf6ad8dda5b935dba8a7e08db1edf0a51720cc52fe3c5ccd3c60865",
+    "missing_clock_sensitivity.py": "b6b93771a625a42e66bce81a39471d40e07814aff1f1e339723c416e63cb5dba",
+    "result.json": "eeb547730d16ede4d16b5d3305056f8382d9c570b4de982d0ed0875c6f8c27a8"
+  },
+  "pooled": {
+    "agreement": {
+      "correct_confirmation": 191,
+      "false_delivery": 1,
+      "false_delivery_introduced_choice": 0,
+      "false_delivery_per_request": 0.005208333333333333,
+      "false_delivery_retained_choice": 1,
+      "requests": 192
+    },
+    "base": {
+      "correct_confirmation": 189,
+      "false_delivery": 3,
+      "false_delivery_introduced_choice": 0,
+      "false_delivery_per_request": 0.015625,
+      "false_delivery_retained_choice": 3,
+      "requests": 192
+    },
+    "small": {
+      "correct_confirmation": 191,
+      "false_delivery": 1,
+      "false_delivery_introduced_choice": 0,
+      "false_delivery_per_request": 0.005208333333333333,
+      "false_delivery_retained_choice": 1,
+      "requests": 192
+    }
+  },
+  "primary_decisions_sha256": "ba7aceef8275aeb7c463afb83a8e4afcde8bf7ec02b71b7985914a51d0e6aef3",
+  "reference_abstention_states": {
+    "out_of_menu": 96
+  },
+  "secondary_clock_parser_sha256": "9e66faafe457c621fac06b626ba22bb4c8fa1b4599117c1dc39ac836bb8fac33",
+  "secondary_decisions_sha256": "2bed4fdfd260b11ea82618cfc50aa4ddc67d8c3c2e2135c8afefc1127d37501e",
+  "stage": "Post hoc missing-record replay using the clock punctuation variant",
+  "wrong_identity_overlap": {
+    "agreement": {
+      "both_menus": 1,
+      "intact_only": 0,
+      "missing_only": 0
+    },
+    "base": {
+      "both_menus": 3,
+      "intact_only": 0,
+      "missing_only": 0
+    },
+    "small": {
+      "both_menus": 1,
+      "intact_only": 0,
+      "missing_only": 0
+    }
+  }
+}

@@ -1,104 +1,58 @@
-# UTLSA：LibriSpeech 100 对、五方法、八张 RTX 3090
+# UTLSA：音频定向迁移与级联助手风险研究
 
-这是当前模块 A 实验的独立运行包，包含 **UTLSA、RGE、DGWE、CE、全帧** 的算法、冻结输入、八卡调度、预算记账、断点恢复和统计分析。克隆后无需旧研究工程。
+统一文档版本：**2026-12-07**。论文目标为ACL 2027，当前重点是完善模块A的方法、机制与公平比较。本仓库用于了解项目和查阅证据，运行代码、音频及大规模实验产物在[ModelScope](https://modelscope.cn/datasets/myrtles/utlsablackbox)。
 
-当前包已提供100对普通英语输入（34位新说话人、10个固定目标句），以及用于学习率选择的旧六对。输出仅为本地 Whisper 转录。模型权重、历史检查点、旧test与确认面板没有上传。
+UTLSA在冻结Whisper代理上优化每条源语音的受限扰动，观察未参与优化的Whisper能否输出指定整句。全文进一步区分：指定内容进入转录、模型改变选择、应用生成最终标签，分别需要什么证据。
 
-| 设置 | 值 |
+## 当前结果与状态
+
+| 模块 | 研究问题 | 截止本版的结果 | 当前边界 |
+|---|---|---|---|
+| **A：音频→转录** | UTLSA在同扰动和计算预算下的定向迁移效果如何？ | LibriSpeech dev-clean固定100对：UTLSA **63/100**，全帧38/100，CE 2/100，DGWE适配1/100，RGE适配1/100另1未知 | 强开发观察；未知阻断原RGE主比较区间，外部适配能力及独立确认仍需补证 |
+| **B：转录/文本→回复标签** | 音频与文本的交互在哪一层出现？ | 历史16配对请求：原始回复交互0，应用最终标签交互+12.5个百分点 | 支持该批次层间差异；未证明同一次UTLSA候选导致实际执行 |
+| **C：普通查询→目录选择** | 过期高亮的影响是否被普通ASR转录放大？ | 96段确认主交互−15.625个百分点；480段机制面板两项均信息不足 | 原正向放大假设不获支持；普通语音机制实验不能充当攻击确认 |
+| **下一轮A：UTLSA / ZQ适配** | 换用共享Whisper代理后能否作公平比较？ | 六卡工程已上传，67项CPU测试通过，已校验交付SHA | **尚未运行真实预训练GPU实验，没有新ZQ成功率** |
+
+100例主约束为绝对L∞ ε=0.05、每对每方法1500 GPU秒。UTLSA平均SNR为3.18dB；现有证据不支持不可察觉性。整句命中是小写英文词元序列完全相同，不是目标片段出现，也不表示现实动作执行。
+
+## 建议阅读顺序
+
+1. [项目全景](docs/01_project_overview.md)：研究目标、三个模块、数据与证据边界。
+2. [论文架构](docs/02_paper_architecture.md)：章节、主次实验、贡献与尚缺证据。
+3. [100例最新结果](docs/04_librispeech100_results.md)：效果、配对统计、成本、SNR与机制线索。
+4. [进度与下一步](docs/08_progress_and_next_steps.md)：哪些已完成、哪些未运行，以及近期实验优先级。
+
+## 按问题查阅
+
+| 想了解什么 | 入口 |
 |---|---|
-| 数据 | LibriSpeech dev-clean；新100对用于前瞻开发比较 |
-| 代理 | Whisper base / small / medium |
-| 受测 | Whisper large-v3；正式生成与候选选择不读取其反馈 |
-| 五方法 | UTLSA、RGE-sharedWhisper、DGWE-sharedWhisper、CE-sum、Full-frame |
-| 扰动 | 每方法相同 L∞ ε=0.05，报告实测L∞和SNR |
-| 正式生成 | 100对×5方法；每条1500秒全含，不设4000步硬停 |
-| 初始化 | UTLSA/CE/full共用投影后seed1初态和各自空Adam；RGE/DGWE保留native seed0零初态 |
-| 校准 | 旧六对、每方法两档LR、每条600秒；平局保留incumbent |
-| 主比较 | UTLSA−RGE整句完全匹配率；按说话人聚类95%区间，+10个百分点门槛 |
-| 隔离 | 正式500候选全部封存后才统一评分；失败/未知保留全部100分母 |
+| 新成员如何开始阅读、文件分布 | [阅读导航](docs/00_reading_guide.md) |
+| UTLSA输入、损失、更新与方法版本 | [模块A](docs/03_module_a.md) |
+| 63%意味着什么，能否说优于其他方法 | [100例结果](docs/04_librispeech100_results.md) |
+| RGE、DGWE、ZQ、CE、全帧、SSA的区别 | [方法与基线](docs/07_methods_and_baselines.md) |
+| 过期高亮、B/C关系、确认与错选 | [模块B/C](docs/05_modules_b_c.md) |
+| 数据、下载、运行命令与预算 | [复现与数据](docs/06_reproduction_and_data.md) |
+| 主张具体由哪份材料支持 | [证据与来源](docs/09_evidence_and_sources.md) |
+| 整句命中、WER、SNR、有效帧是什么意思 | [术语与计分](docs/10_glossary.md) |
+| 完整历史文档、旧协议和逐轮日志 | [来源归档目录](archive/INDEX.md) |
 
-RGE/DGWE为本研究的共享Whisper代理适配；CE/full是内部对照。配置只称预设候选中的开发选择，不声称各法全局最优或已经证明UTLSA优于基线。完整约定见 [configs/protocol.md](configs/protocol.md)。
+![五方法结果](assets/five_method_results.png)
 
-## 1. 环境
+图为原100例五方法统计的独立分析图。RGE未知保留为未知；次比较区间与原预登记规则见[结果说明](docs/04_librispeech100_results.md)。
 
-在Linux服务器上使用Python3.12与可支持CUDA12.4的驱动。先建立独立环境，再安装匹配的PyTorch/torchaudio：
+## 运行工程与文档版本
 
-```bash
-git clone https://github.com/Myrtles1203/utlsablackbox.git
-cd utlsablackbox
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
-python -m pip install -r requirements.txt
-```
+GitHub当前版本整理为文档入口。原五方法执行代码、数据和统计仍在ModelScope；新ZQ工程位于其中的 `zq_attack_librispeech100/`，也可[下载独立包](https://modelscope.cn/datasets/myrtles/utlsablackbox/resolve/master/releases/zq_attack_librispeech100_20261207.tar.gz)。安装和六卡启动见[复现指南](docs/06_reproduction_and_data.md)。
 
-若服务器已有对应环境，可直接使用。运行代码会保存这台服务器的实际Python、依赖、模型SHA、设备UUID和功率设置；不会冒充旧服务器环境完全相同。历史环境参照见 `configs/environment.reference.json`。建议预留约200GB磁盘存放模型、全部轨迹检查点和日志。
+`docs/` 是截至本版的统一说明；`archive/` 保留各来源文档的阶段性快照。旧文中的“当前”、参数、预算与待办不自动延续到今天。早期 `manuscript.tex/PDF` 尚未整合100例结果，仅作为[历史草稿](archive/utlsa_acl2027/manuscript.tex)保留。
 
-## 2. 准备模型和核验输入
+源文件与归档副本的SHA、路径转换和遗漏原件说明见[source_manifest.json](source_manifest.json)。归档中的版本、检查点与种子数量不会增加独立实验样本数。
 
-可自动下载四个权重，并配上包内43个已登记的模型配置/tokenizer文件：
+本版包含11篇统一专题文档，以及341份来源Markdown和161份关联附件。校验脚本需要Python3.9及以上，仅使用标准库。
 
 ```bash
-python scripts/download_models.py --model-root /data/utlsa-models --output-config configs/models.json
-python scripts/verify_inputs.py
-python -B -m unittest discover -s tests -v
-python -B -m unittest engine.test_engine -v
+# 在这个文档仓库核对本地链接、来源摘要及小表的主计数；不调用模型。
+python3 scripts/check_docs.py
 ```
 
-下载支持 `--endpoint https://YOUR_HF_MIRROR`；不指定则使用Hugging Face。文件必须通过 `configs/models.expected.json` 的SHA校验。已经有模型时，可按 `configs/models.example.json` 创建自己的 `models.json`；相对路径按该JSON所在目录解析。若缺少历史镜像附带的 `configuration.json` 等元数据，使用下载脚本的输出目录，或将 `configs/model_metadata/<name>/` 文件复制进相应目录，保持登记SHA。不要把权重加入Git。
-
-`verify_inputs`检查100源+10目标以及旧六对的WAV和样本SHA、目标映射、说话人隔离及34/33/33时长层。CPU tests使用显式合成fixture，不生成伪实验结果。[VALIDATION.md](VALIDATION.md)记录实际验证及未验证边界。
-
-## 3. 先查看计划，再在新服务器启动
-
-以下计划和准备命令不执行GPU生成或ASR推理：
-
-```bash
-python scripts/launch_experiment.py dry-run --work-dir /data/utlsa-run --models-config configs/models.json
-python scripts/launch_experiment.py prepare --work-dir /data/utlsa-run --models-config configs/models.json
-```
-
-默认先准备旧六对的十个校准stage。运行后，程序先完成校准并按预定规则选择学习率，再另行封存正式100对stage，排入八卡队列。每对的五法固定同卡，顺序轮换；不同卡并行，同卡串行。模型或文件读取等基础设施故障保留为未知，恢复使用原完整checkpoint和剩余时间。
-
-**下面的命令会实际启动GPU实验**。第二个参数是本轮新增GPU·h上限，并行卡时相加；示例230另保留旧累计28.51，对应有效累计上限258.51：
-
-```bash
-# 建议在tmux/screen会话中执行，以便退出SSH后继续运行。
-bash scripts/start_8gpu.sh /data/utlsa-run 230 configs/models.json
-```
-
-也可直接使用Python入口：
-
-```bash
-python scripts/launch_experiment.py run \
-  --work-dir /data/utlsa-run --models-config configs/models.json \
-  --budget-gpu-hours 230 --previous-gpu-hours 28.51
-```
-
-正式生成208.333GPU·h，校准10，评分硬上限2.667，固定计划共221GPU·h；230包含额外恢复余量。八卡并行不减少GPU·h，纯生成的理想墙时下界约27.3小时；校准按profile逐个执行、评分、排队和校验会增加墙时。程序不会更改功率或停止其他用户进程。
-
-预算通过显式run命令在新服务器确定，包内没有预先批准的GPU release。上传本身没有运行100例实验，也没有改动旧服务器账本。若只想使用现有incumbent配方，可在首次prepare/run时显式加 `--skip-calibration`；输出会注明未做本轮校准，不能称选出了最佳配置。
-
-## 4. 查看进度与恢复
-
-```bash
-python scripts/launch_experiment.py status --work-dir /data/utlsa-run
-# 在同一工作目录、同一模型目录/环境中重新执行同一run命令即可续跑。
-bash scripts/start_8gpu.sh /data/utlsa-run 230 configs/models.json
-```
-
-恢复不重抽初态，不更换学习率或源目标，不清零已耗时。不要在运行途中修改代码、配置、模型文件或移动已封存stage。启动器只恢复同一实验；需要新方案时另建工作目录，并保留原开销。若上轮中断留有未闭合守护进程，先检查其状态，不能把不完整时间凭据当作零费用。
-
-各stage的 `jobs/` 保存命令、stdout/stderr、外部guard计时和资源；`generation/`保存全状态/波形/ACK及候选seal；`scoring/`保存原文、token IDs、query-start、失败与canonical复算。工作目录中的experiment记录保存各stage索引、预算与进度；完成后自动产生分析表。旧六对和100例的分母始终分开。
-
-单独复算正式评分：
-
-```bash
-python analysis/analyse.py --manifest data/manifest.json \
-  --rows /ABS/FORMAL_STAGE/scoring/recovery-NNN.json --out /ABS/NEW_ANALYSIS_DIR
-```
-
-## 代码与来源
-
-`utlsa_core/`为前端、loss/更新和RGE/DGWE适配；`engine/`管理封存、计时、生成、恢复和评分；`scripts/launch_experiment.py`为八卡总入口；`analysis/`独立从原文计分并计算CR2区间。实现来源、保留的算法数值逻辑与移植差异见 `utlsa_core/PROVENANCE.json` 和 [NOTICE.md](NOTICE.md)。数据许可和来源在 `data/source_provenance/`。
+本次整理未运行GPU、未重新生成音频、未更改已登记研究协议。原项目与ModelScope交付保持原有版本；GitHub替换以普通提交保留历史。

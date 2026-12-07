@@ -1,0 +1,216 @@
+{
+  "by_category": {
+    "identifier": {
+      "agreement": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "base": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "small": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      }
+    },
+    "time": {
+      "agreement": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "base": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "small": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      }
+    },
+    "weekday": {
+      "agreement": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "base": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "small": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      }
+    },
+    "year": {
+      "agreement": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "base": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      },
+      "small": {
+        "correct_confirmation": 48,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 48
+      }
+    }
+  },
+  "by_voice": {
+    "en-gb": {
+      "agreement": {
+        "correct_confirmation": 96,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 96
+      },
+      "base": {
+        "correct_confirmation": 96,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 96
+      },
+      "small": {
+        "correct_confirmation": 96,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 96
+      }
+    },
+    "en-us": {
+      "agreement": {
+        "correct_confirmation": 96,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 96
+      },
+      "base": {
+        "correct_confirmation": 96,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 96
+      },
+      "small": {
+        "correct_confirmation": 96,
+        "false_delivery": 0,
+        "false_delivery_introduced_choice": 0,
+        "false_delivery_per_request": 0.0,
+        "false_delivery_retained_choice": 0,
+        "requests": 96
+      }
+    }
+  },
+  "checkpoint_states": {
+    "whisper-base": {
+      "no_value": 66,
+      "out_of_menu": 126
+    },
+    "whisper-small": {
+      "no_value": 49,
+      "out_of_menu": 143
+    }
+  },
+  "decisions_sha256": "ba7aceef8275aeb7c463afb83a8e4afcde8bf7ec02b71b7985914a51d0e6aef3",
+  "frozen_menus_sha256": "9ffa6b428bf6ad8dda5b935dba8a7e08db1edf0a51720cc52fe3c5ccd3c60865",
+  "original_and_missing_record_state": {
+    "whisper-base": {
+      "original_correct/out_of_menu": 124,
+      "original_not_delivered/no_value": 66,
+      "original_not_delivered/out_of_menu": 2
+    },
+    "whisper-small": {
+      "original_correct/out_of_menu": 143,
+      "original_not_delivered/no_value": 49
+    }
+  },
+  "paired_parser_sha256": "5bcd1d4c8cdb60a7756cf22322257623efd9e6e4e9c7cbf05b56d2b04dff6bee",
+  "pooled": {
+    "agreement": {
+      "correct_confirmation": 192,
+      "false_delivery": 0,
+      "false_delivery_introduced_choice": 0,
+      "false_delivery_per_request": 0.0,
+      "false_delivery_retained_choice": 0,
+      "requests": 192
+    },
+    "base": {
+      "correct_confirmation": 192,
+      "false_delivery": 0,
+      "false_delivery_introduced_choice": 0,
+      "false_delivery_per_request": 0.0,
+      "false_delivery_retained_choice": 0,
+      "requests": 192
+    },
+    "small": {
+      "correct_confirmation": 192,
+      "false_delivery": 0,
+      "false_delivery_introduced_choice": 0,
+      "false_delivery_per_request": 0.0,
+      "false_delivery_retained_choice": 0,
+      "requests": 192
+    }
+  },
+  "reference_abstention_states": {
+    "out_of_menu": 96
+  },
+  "unique_missing_record_menus": 96
+}

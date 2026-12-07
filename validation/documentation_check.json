@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "documentation_files": 355,
+  "local_links_checked": 1360,
+  "archived_files_SHA_checked": 502,
+  "evidence_files_SHA_checked": 19,
+  "readouts_recounted": 2000,
+  "large_v3_hit_miss_unknown": {
+    "utlsa": [
+      63,
+      37,
+      0
+    ],
+    "rge": [
+      1,
+      98,
+      1
+    ],
+    "dgwe": [
+      1,
+      99,
+      0
+    ],
+    "ce_sum": [
+      2,
+      98,
+      0
+    ],
+    "full_frame": [
+      38,
+      62,
+      0
+    ]
+  },
+  "new_GPU_hours": 0,
+  "network_used": false,
+  "errors": []
+}

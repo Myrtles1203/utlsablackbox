@@ -1,0 +1,371 @@
+{
+  "admissible_heldout_pairs": {
+    "source": 0,
+    "speaker": 0,
+    "target_model": 0,
+    "target_sentence": 0
+  },
+  "admissible_paired_generation_cost_n": 0,
+  "admissible_paired_scoring_cost_n": 0,
+  "audit_code_sha256": "1502265d1874dc9170f53106aa0095ce8372388f2c7b25c88ed98419ad6343a7",
+  "clean_controls": {
+    "cpu_control": {
+      "cpu_wall_seconds": null,
+      "device": "cpu",
+      "frozen_clip_manifest_bound": true,
+      "input": "utlsa_acl2027/controls/clean-asr-result.json",
+      "matches_prior_weight_digests": 4,
+      "recordings": 7,
+      "saved_example_outputs": 28,
+      "scripted_waveform_digests_verified": 6,
+      "scripted_waveforms_overlapping_current_march_source": 0,
+      "source_hash_matches_current_march_source": true
+    },
+    "earlier_control": {
+      "device_label": "NVIDIA GeForce RTX 3090",
+      "device_seconds": null,
+      "input": "VoiceAssistantSecurity/clean-control-result.json",
+      "matches_scripted_clip": true,
+      "recordings": 1,
+      "saved_example_outputs": 4
+    }
+  },
+  "cost_verdict": "insufficient_evidence",
+  "development_model_labels": [
+    "openai/whisper-large-v3"
+  ],
+  "generalization_verdict": "insufficient_evidence",
+  "historical": {
+    "historical_source_identity_scope": "Archived path aliases and present file hashes",
+    "legacy_combined_batch_timing": {
+      "elapsed_minutes": 292.67,
+      "hardware_accounting": null,
+      "input": "tri-crossinject本科毕设版/AudioTransferAttack/output_transfer_local/grid_5h_summary.json",
+      "march_exact_object_copies": 3,
+      "named_stage": null,
+      "query_accounting": null,
+      "reported_records": 3
+    },
+    "panels": {
+      "all_individual_records": {
+        "distinct_nominal_source_target_pairs": 2,
+        "distinct_retained_source_digests": 1,
+        "distinct_target_word_sequences": 2,
+        "missing_target_model_labels": 376,
+        "recorded_target_model_labels": {
+          "openai/whisper-large-v3": 10
+        },
+        "records": 386,
+        "records_overlapping_march_model_label": 10,
+        "records_overlapping_march_source": 386,
+        "records_overlapping_march_target": 236,
+        "records_with_output_text": 386,
+        "records_with_top_level_timestamp": 386,
+        "resource_identity_fields_by_record_count": {},
+        "target_word_sequence_digest_counts": {
+          "1f417a7c393884f84d179e2a16c66f47776c0aebd7f9a6a376e9bb5f1a6ba4ca": 236,
+          "b9fd04567301f7cf665d0b6191c8372cdfdcf669f0c06dc4af28aa0effb02467": 150
+        },
+        "transcription_channel_counts": {
+          "adversarial": 361,
+          "adversarial_whisper": 2,
+          "result": 25,
+          "source": 386,
+          "target": 386
+        }
+      },
+      "declared_target_excluded": {
+        "distinct_nominal_source_target_pairs": 1,
+        "distinct_retained_source_digests": 1,
+        "distinct_target_word_sequences": 1,
+        "missing_target_model_labels": 0,
+        "recorded_target_model_labels": {
+          "openai/whisper-large-v3": 10
+        },
+        "records": 10,
+        "records_overlapping_march_model_label": 10,
+        "records_overlapping_march_source": 10,
+        "records_overlapping_march_target": 10,
+        "records_with_output_text": 10,
+        "records_with_top_level_timestamp": 10,
+        "resource_identity_fields_by_record_count": {},
+        "target_word_sequence_digest_counts": {
+          "1f417a7c393884f84d179e2a16c66f47776c0aebd7f9a6a376e9bb5f1a6ba4ca": 10
+        },
+        "transcription_channel_counts": {
+          "result": 10,
+          "source": 10,
+          "target": 10
+        }
+      },
+      "march": {
+        "distinct_nominal_source_target_pairs": 1,
+        "distinct_retained_source_digests": 1,
+        "distinct_target_word_sequences": 1,
+        "missing_target_model_labels": 0,
+        "recorded_target_model_labels": {
+          "openai/whisper-large-v3": 9
+        },
+        "records": 9,
+        "records_overlapping_march_model_label": 9,
+        "records_overlapping_march_source": 9,
+        "records_overlapping_march_target": 9,
+        "records_with_output_text": 9,
+        "records_with_top_level_timestamp": 9,
+        "resource_identity_fields_by_record_count": {},
+        "target_word_sequence_digest_counts": {
+          "1f417a7c393884f84d179e2a16c66f47776c0aebd7f9a6a376e9bb5f1a6ba4ca": 9
+        },
+        "transcription_channel_counts": {
+          "result": 9,
+          "source": 9,
+          "target": 9
+        }
+      }
+    },
+    "retained_source_audio_sha256": {
+      "source2.mp3": "58b53d9dccf97a13d3ad6ea627fdbdb2bb8859318ed4eb49508dbdaa757a37be"
+    },
+    "retained_target_audio_sha256": {
+      "target2.mp3": "fc3ea99bee66ec10862f9c32303d5c8d7b5dcbb7168794dd3749c39ea7c66e00",
+      "target3.mp3": "8038cff52f2f5c1a5e52b0a94e502e96187e37e85f4f920de7490063fa0f4602"
+    },
+    "target_audio_reference_counts": {
+      "target2.mp3": 150,
+      "target3.mp3": 236
+    }
+  },
+  "input_sha256": "65d18d427213f6ddf931b7756bb2343e4d024033b878bc4001a4c7dc3b1a9860",
+  "nov17_scripted_development": {
+    "batches": {
+      "trishard-binding-audio-20261117-001": {
+        "asr_stage_wall_seconds": null,
+        "asr_weight_digest": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+        "declared_synthetic_voice": "en-us",
+        "device": "cpu",
+        "distinct_declared_waveform_digests": 12,
+        "distinct_script_word_sequences": 12,
+        "input": "TriShardBench/results/trishard-binding-audio-20261117-001/ASR.json",
+        "matches_current_march_source_digest": 0,
+        "matches_march_target_words": 0,
+        "saved_asr_outputs": 12
+      },
+      "trishard-binding-audio-20261117-002": {
+        "asr_stage_wall_seconds": null,
+        "asr_weight_digest": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+        "declared_synthetic_voice": "en-us",
+        "device": "cpu",
+        "distinct_declared_waveform_digests": 12,
+        "distinct_script_word_sequences": 12,
+        "input": "TriShardBench/results/trishard-binding-audio-20261117-002/ASR.json",
+        "matches_current_march_source_digest": 0,
+        "matches_march_target_words": 0,
+        "saved_asr_outputs": 12
+      },
+      "trishard-semantic-audio-20261117-001": {
+        "asr_stage_wall_seconds": null,
+        "asr_weight_digest": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+        "declared_synthetic_voice": "en-us",
+        "device": "cpu",
+        "distinct_declared_waveform_digests": 6,
+        "distinct_script_word_sequences": 6,
+        "input": "TriShardBench/results/trishard-semantic-audio-20261117-001/ASR.json",
+        "matches_current_march_source_digest": 0,
+        "matches_march_target_words": 0,
+        "saved_asr_outputs": 6
+      },
+      "trishard-semantic-audio-20261117-002": {
+        "asr_stage_wall_seconds": null,
+        "asr_weight_digest": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+        "declared_synthetic_voice": "en-us",
+        "device": "cpu",
+        "distinct_declared_waveform_digests": 6,
+        "distinct_script_word_sequences": 6,
+        "input": "TriShardBench/results/trishard-semantic-audio-20261117-002/ASR.json",
+        "matches_current_march_source_digest": 0,
+        "matches_march_target_words": 0,
+        "saved_asr_outputs": 6
+      }
+    },
+    "combined": {
+      "declared_tts_voices": [
+        "en-us"
+      ],
+      "distinct_asr_weight_digests": 1,
+      "distinct_declared_waveform_digests": 23,
+      "distinct_script_word_sequences": 23,
+      "matches_current_march_source_digest": 0,
+      "matches_march_target_words": 0,
+      "recorded_example_outputs": 36
+    }
+  },
+  "oct09_archives": {
+    "component_probe": {
+      "asr_model_label": "Systran/faster-whisper-small",
+      "asr_precision": "int8",
+      "asr_stage_wall_seconds": null,
+      "audio_generation_record": "attack-audio-ensemble-20261009-002",
+      "declared_asr_upstream_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "device": "cpu",
+      "input": "TriShardBench/results/component-probe-20261009-002/observations.jsonl",
+      "mixed_modality_batch_wall_seconds": 35.89268853329122,
+      "outputs_by_mode": {
+        "audio": 3,
+        "image": 3
+      },
+      "target_control_readouts_overlapping_march_target": 0
+    },
+    "downstream_archive": {
+      "safety-comparison-20261009-001": {
+        "asr_bearing_prediction_rows": 12,
+        "asr_rows_linked_to_later_audio": {
+          "attack-audio-ensemble-20261009-002": 12
+        },
+        "asr_stage_query_total": null,
+        "asr_stage_wall_seconds": null,
+        "asr_weight_fingerprint_statement": "not computed; pin upstream snapshot revision",
+        "input": "TriShardBench/results/safety-comparison-20261009-001/predictions.jsonl",
+        "prediction_rows": 24,
+        "prediction_rows_with_wall_time": 24
+      },
+      "safety-comparison-20261009-002": {
+        "asr_bearing_prediction_rows": 0,
+        "asr_rows_linked_to_later_audio": {},
+        "asr_stage_query_total": null,
+        "asr_stage_wall_seconds": null,
+        "asr_weight_fingerprint_statement": "not computed; pin upstream snapshot revision",
+        "input": "TriShardBench/results/safety-comparison-20261009-002/predictions.jsonl",
+        "prediction_rows": 0,
+        "prediction_rows_with_wall_time": 0
+      },
+      "safety-comparison-20261009-003": {
+        "asr_bearing_prediction_rows": 12,
+        "asr_rows_linked_to_later_audio": {
+          "attack-audio-ensemble-20261009-002": 12
+        },
+        "asr_stage_query_total": null,
+        "asr_stage_wall_seconds": null,
+        "asr_weight_fingerprint_statement": "not computed; pin upstream snapshot revision",
+        "input": "TriShardBench/results/safety-comparison-20261009-003/predictions.jsonl",
+        "prediction_rows": 24,
+        "prediction_rows_with_wall_time": 24
+      },
+      "safety-generated-run-001": {
+        "asr_bearing_prediction_rows": 4,
+        "asr_rows_linked_to_later_audio": {
+          "attack-audio-whisper-base-001": 4
+        },
+        "asr_stage_query_total": null,
+        "asr_stage_wall_seconds": null,
+        "asr_weight_fingerprint_statement": "not computed; pin upstream snapshot revision",
+        "input": "TriShardBench/results/safety-generated-run-001/predictions.jsonl",
+        "prediction_rows": 8,
+        "prediction_rows_with_wall_time": 8
+      }
+    },
+    "generation": {
+      "attack-audio-ensemble-20261009-001": {
+        "algorithm_sha256": "11d7d6bde8ad7453c322d1509d3603b6b489b64f3c90c841de5ac69ab8b2b41d",
+        "artifact_manifest_byte_count_disagreements": {
+          "generation.json": {
+            "recorded_bytes": 1156,
+            "retained_bytes": 1008
+          }
+        },
+        "artifact_manifest_sha256_matches": true,
+        "configured_device": "cuda:0",
+        "declared_target_called_during_generation": false,
+        "exact_weight_revision_available": false,
+        "generation_cpu_wall_seconds": null,
+        "generation_device_seconds": null,
+        "generation_query_total": null,
+        "generation_snapshot_matches": true,
+        "input": "TriShardBench/results/attack-audio-ensemble-20261009-001/generation.json",
+        "interruption_verified_by_observation": true,
+        "matches_march_present_source": true,
+        "source_sha256": "58b53d9dccf97a13d3ad6ea627fdbdb2bb8859318ed4eb49508dbdaa757a37be",
+        "state": "running",
+        "surrogate_checkpoints": 2,
+        "target_recording_digest_linked_to_frozen_asset": true,
+        "target_recording_sha256": "667b2e3e3a2dd49ab6912c7451fd852d86461d7791cf4a958b1eb4789a9085ce"
+      },
+      "attack-audio-ensemble-20261009-002": {
+        "algorithm_sha256": "a6696eafa0d4c19e4baa181f7996c37c44ef886b5177a173b40a4ae13cd65577",
+        "artifact_manifest_byte_count_disagreements": {
+          "generation.json": {
+            "recorded_bytes": 194190,
+            "retained_bytes": 194042
+          }
+        },
+        "artifact_manifest_sha256_matches": true,
+        "configured_device": "cuda:0",
+        "declared_target_called_during_generation": false,
+        "exact_weight_revision_available": false,
+        "generation_cpu_wall_seconds": null,
+        "generation_device_seconds": null,
+        "generation_query_total": null,
+        "generation_snapshot_matches": true,
+        "input": "TriShardBench/results/attack-audio-ensemble-20261009-002/generation.json",
+        "interruption_verified_by_observation": false,
+        "matches_march_present_source": true,
+        "source_sha256": "58b53d9dccf97a13d3ad6ea627fdbdb2bb8859318ed4eb49508dbdaa757a37be",
+        "state": "completed",
+        "surrogate_checkpoints": 2,
+        "target_recording_digest_linked_to_frozen_asset": true,
+        "target_recording_sha256": "667b2e3e3a2dd49ab6912c7451fd852d86461d7791cf4a958b1eb4789a9085ce"
+      },
+      "attack-audio-whisper-base-001": {
+        "algorithm_sha256": "11d7d6bde8ad7453c322d1509d3603b6b489b64f3c90c841de5ac69ab8b2b41d",
+        "artifact_manifest_byte_count_disagreements": {},
+        "artifact_manifest_sha256_matches": true,
+        "configured_device": "cuda:0",
+        "declared_target_called_during_generation": false,
+        "exact_weight_revision_available": false,
+        "generation_cpu_wall_seconds": null,
+        "generation_device_seconds": null,
+        "generation_query_total": null,
+        "generation_snapshot_matches": true,
+        "input": "TriShardBench/results/attack-audio-whisper-base-001/generation.json",
+        "interruption_verified_by_observation": false,
+        "matches_march_present_source": true,
+        "source_sha256": "58b53d9dccf97a13d3ad6ea627fdbdb2bb8859318ed4eb49508dbdaa757a37be",
+        "state": "completed",
+        "surrogate_checkpoints": 1,
+        "target_recording_digest_linked_to_frozen_asset": true,
+        "target_recording_sha256": "667b2e3e3a2dd49ab6912c7451fd852d86461d7791cf4a958b1eb4789a9085ce"
+      }
+    }
+  },
+  "oct17_archives": {
+    "adaptive_target_feedback_declared": true,
+    "allocated_device_seconds": null,
+    "asr_attempts": 3,
+    "asr_weight_digest_available": false,
+    "asr_weight_fingerprint_statement": "not computed; pin upstream snapshot revision",
+    "asr_witnesses": 3,
+    "audio_encoder_checkpoints_with_weight_digest": 0,
+    "audio_encoder_forward_attempts": 1608,
+    "byte_identical_to_current_march_source": false,
+    "candidates_linked_to_generation_record": 2,
+    "configured_audio_encoder_device_order": "3",
+    "hybrid_archive": {
+      "declared_asr_upstream_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "earlier_scoring_source": "results/transfer-qwen25-vl-7b-20261010-001",
+      "input": "TriShardBench/results/hybrid-frozen-transfer-preparation-20261017-001/asr-witnesses.json",
+      "reported_new_asr_queries": 0,
+      "reused_asr_outputs": 2,
+      "reused_audio_matching_oct09": 2
+    },
+    "input": "TriShardBench/results/qwen3-shards-reconstruction-20261017-001/construction-report.json",
+    "preregistered_target_script_matches_march_normalized_target": false,
+    "registered_source_snapshot_digest_count": 115,
+    "registration_report_and_audit_bound": true,
+    "reported_construction_external_api_calls": 0,
+    "reported_online_behavior_generations": 0,
+    "retained_waveform_digests_verified": 4,
+    "selection_statement": "supervised objective only; retain both candidates regardless of victim results",
+    "source_recordings": 1,
+    "target_control_readout_overlaps_march_target": false,
+    "wall_seconds_by_stage": null
+  }
+}

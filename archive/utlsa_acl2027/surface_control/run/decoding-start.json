@@ -1,0 +1,9 @@
+{
+  "decode_started_utc": "2026-11-26T09:38:50.476+00:00",
+  "predecode_sha256": "dda824b178c64d866a4a45a244de6958c10141ce440cf662c44a5b52d8be20d9",
+  "design_sha256": {
+    "manifest.json": "c2b0a4e3ba6657adfd112fc3988a76dda8bd19583fa1e968b9bff535af1f78b8",
+    "score_surface.py": "7a5d04e03bbe8186d0f738b6c43eff0e9636edd0f890d52216ce3fefc0148efa",
+    "run_surface.py": "9024cb07650d9fd5e036f61a2131ba83274253bf14670701c006e7fbeabbb232"
+  }
+}

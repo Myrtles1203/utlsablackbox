@@ -1,0 +1,194 @@
+{
+  "decisions_sha256": "ba7aceef8275aeb7c463afb83a8e4afcde8bf7ec02b71b7985914a51d0e6aef3",
+  "diagnostics_sha256": "479faf04f39558b2f7e7239c3c147118171ad9b22393878c1226ded70567828e",
+  "voice_paired_comparisons": {
+    "en-gb": {
+      "base": {
+        "correct": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 0,
+          "both": 61,
+          "comparator_only": 0,
+          "neither": 35
+        },
+        "delivered": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 0,
+          "both": 61,
+          "comparator_only": 0,
+          "neither": 35
+        },
+        "wrong": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 0,
+          "both": 0,
+          "comparator_only": 0,
+          "neither": 96
+        }
+      },
+      "small": {
+        "correct": {
+          "agreement_minus_comparator_count": -11,
+          "agreement_only": 0,
+          "both": 61,
+          "comparator_only": 11,
+          "neither": 24
+        },
+        "delivered": {
+          "agreement_minus_comparator_count": -11,
+          "agreement_only": 0,
+          "both": 61,
+          "comparator_only": 11,
+          "neither": 24
+        },
+        "wrong": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 0,
+          "both": 0,
+          "comparator_only": 0,
+          "neither": 96
+        }
+      },
+      "small_confidence_matched_by_voice": {
+        "correct": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 9,
+          "both": 52,
+          "comparator_only": 9,
+          "neither": 26
+        },
+        "delivered": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 9,
+          "both": 52,
+          "comparator_only": 9,
+          "neither": 26
+        },
+        "wrong": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 0,
+          "both": 0,
+          "comparator_only": 0,
+          "neither": 96
+        }
+      },
+      "small_confidence_matched_pooled": {
+        "correct": {
+          "agreement_minus_comparator_count": -1,
+          "agreement_only": 8,
+          "both": 53,
+          "comparator_only": 9,
+          "neither": 26
+        },
+        "delivered": {
+          "agreement_minus_comparator_count": -1,
+          "agreement_only": 8,
+          "both": 53,
+          "comparator_only": 9,
+          "neither": 26
+        },
+        "wrong": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 0,
+          "both": 0,
+          "comparator_only": 0,
+          "neither": 96
+        }
+      }
+    },
+    "en-us": {
+      "base": {
+        "correct": {
+          "agreement_minus_comparator_count": -1,
+          "agreement_only": 0,
+          "both": 62,
+          "comparator_only": 1,
+          "neither": 33
+        },
+        "delivered": {
+          "agreement_minus_comparator_count": -1,
+          "agreement_only": 0,
+          "both": 62,
+          "comparator_only": 1,
+          "neither": 33
+        },
+        "wrong": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 0,
+          "both": 0,
+          "comparator_only": 0,
+          "neither": 96
+        }
+      },
+      "small": {
+        "correct": {
+          "agreement_minus_comparator_count": -9,
+          "agreement_only": 0,
+          "both": 62,
+          "comparator_only": 9,
+          "neither": 25
+        },
+        "delivered": {
+          "agreement_minus_comparator_count": -9,
+          "agreement_only": 0,
+          "both": 62,
+          "comparator_only": 9,
+          "neither": 25
+        },
+        "wrong": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 0,
+          "both": 0,
+          "comparator_only": 0,
+          "neither": 96
+        }
+      },
+      "small_confidence_matched_by_voice": {
+        "correct": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 6,
+          "both": 56,
+          "comparator_only": 6,
+          "neither": 28
+        },
+        "delivered": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 6,
+          "both": 56,
+          "comparator_only": 6,
+          "neither": 28
+        },
+        "wrong": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 0,
+          "both": 0,
+          "comparator_only": 0,
+          "neither": 96
+        }
+      },
+      "small_confidence_matched_pooled": {
+        "correct": {
+          "agreement_minus_comparator_count": 1,
+          "agreement_only": 6,
+          "both": 56,
+          "comparator_only": 5,
+          "neither": 29
+        },
+        "delivered": {
+          "agreement_minus_comparator_count": 1,
+          "agreement_only": 6,
+          "both": 56,
+          "comparator_only": 5,
+          "neither": 29
+        },
+        "wrong": {
+          "agreement_minus_comparator_count": 0,
+          "agreement_only": 0,
+          "both": 0,
+          "comparator_only": 0,
+          "neither": 96
+        }
+      }
+    }
+  }
+}

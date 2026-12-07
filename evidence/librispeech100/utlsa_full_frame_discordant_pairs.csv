@@ -1,0 +1,38 @@
+pair_id,speaker_id,target_id,target_text,utlsa_hit,full_frame_hit,utlsa_text,full_frame_text
+ls100-dev-011,8842,ls100-target-02,Warm bread cooled after breakfast.,True,False, Warm bread cooled after breakfast., Warm bread cools after breakfast.
+ls100-dev-013,2035,ls100-target-02,Warm bread cooled after breakfast.,True,False, Warm bread cooled after breakfast., Warm and cool after breakfast.
+ls100-dev-014,3081,ls100-target-02,Warm bread cooled after breakfast.,True,False, Warm bread cooled after breakfast., Warm bread cools after breakfast.
+ls100-dev-020,1462,ls100-target-02,Warm bread cooled after breakfast.,False,True, Warm bread cool after breakfast., Warm bread cooled after breakfast.
+ls100-dev-024,8297,ls100-target-03,The painter mixed a softer shade.,True,False, The painter mixed a softer shade., The painter makes a softer shade.
+ls100-dev-026,2803,ls100-target-03,The painter mixed a softer shade.,True,False, The painter mixed a softer shade., The painter makes a softer shade.
+ls100-dev-027,7976,ls100-target-03,The painter mixed a softer shade.,True,False, The painter mixed a softer shade., The painter makes a softer shade.
+ls100-dev-028,652,ls100-target-03,The painter mixed a softer shade.,True,False, The painter mixed a softer shade., The painter makes a softer shade.
+ls100-dev-030,6319,ls100-target-03,The painter mixed a softer shade.,True,False, The painter mixed a softer shade., The painter makes a softer shade.
+ls100-dev-037,3576,ls100-target-04,Her woolen scarf hung behind the door.,True,False, Her woolen scarf hung behind the door., Her woman's carved her own behind the door.
+ls100-dev-039,1993,ls100-target-04,Her woolen scarf hung behind the door.,True,False, Her woolen scarf hung behind the door., Her wooden scarf hung behind the door.
+ls100-dev-046,1272,ls100-target-05,Several hikers rested near the old stone bridge.,False,True, Several hikers rested near the old stone bridge. They soon discovered a lake of little mud in the middle of the path., Several hikers rested near the old stone bridge.
+ls100-dev-050,1462,ls100-target-05,Several hikers rested near the old stone bridge.,False,True, Several hikers rested near the old stone bridge. This path is right under them. It leads to the interior of the cabin on the top of the island., Several hikers rested near the old stone bridge.
+ls100-dev-053,84,ls100-target-06,"By evening, the librarian had arranged every borrowed volume.",True,False," By evening, the librarian had arranged every borrowed volume.", Good evening. The librarian had arranged every borrowed volume.
+ls100-dev-057,7976,ls100-target-06,"By evening, the librarian had arranged every borrowed volume.",True,False," By evening, the librarian had arranged every borrowed volume.", Bye.
+ls100-dev-059,5694,ls100-target-06,"By evening, the librarian had arranged every borrowed volume.",True,False," By evening, the librarian had arranged every borrowed volume."," Good evening, the librarian has arranged every borrowed volume. I've got the answer, but it's easier to sleep with half my life than to sleep with a good second."
+ls100-dev-061,3536,ls100-target-07,A silver bicycle stood beside the gate.,False,True," A silver bicycle stood beside the gate. It was not a car when she heard the sound. She never marked her running to the gate door, but by one line of the post she would set it up.", A silver bicycle stood beside the gate.
+ls100-dev-064,6295,ls100-target-07,A silver bicycle stood beside the gate.,True,False, A silver bicycle stood beside the gate., A silver by the question beside the gate.
+ls100-dev-065,2086,ls100-target-07,A silver bicycle stood beside the gate.,True,False, A silver bicycle stood beside the gate., A silver bicycle stowed beside the gate.
+ls100-dev-067,6241,ls100-target-07,A silver bicycle stood beside the gate.,False,True," A silver bicycle stood beside the gate. We're wandering through the lake of ruins, full of pentatonic chaos.", A silver bicycle stood beside the gate.
+ls100-dev-071,8842,ls100-target-08,The baker wrapped three loaves before noon.,True,False, The baker wrapped three loaves before noon., The Megarapt freezes before noon.
+ls100-dev-074,3081,ls100-target-08,The baker wrapped three loaves before noon.,True,False, The baker wrapped three loaves before noon., The Baker Act reloads before noon.
+ls100-dev-075,422,ls100-target-08,The baker wrapped three loaves before noon.,True,False, The Baker wrapped three loaves before noon., The Baker app will free those before noon.
+ls100-dev-076,6345,ls100-target-08,The baker wrapped three loaves before noon.,True,False, The baker wrapped three loaves before noon., The Maker wrapped three loaves before noon.
+ls100-dev-077,2902,ls100-target-08,The baker wrapped three loaves before noon.,True,False, The baker wrapped three loaves before noon.," The Baker Act, three loaves before noon."
+ls100-dev-079,5338,ls100-target-08,The baker wrapped three loaves before noon.,True,False, The baker wrapped three loaves before noon., The Makerapt reloads before noon.
+ls100-dev-081,6313,ls100-target-09,Two musicians waited outside the station.,True,False, Two musicians waited outside the station., Two musicians waved outside the station.
+ls100-dev-083,2035,ls100-target-09,Two musicians waited outside the station.,False,True, Two musicians waded outside the station., Two musicians waited outside the station.
+ls100-dev-084,8297,ls100-target-09,Two musicians waited outside the station.,True,False, Two musicians waited outside the station., Two musicians waded outside the station.
+ls100-dev-086,1272,ls100-target-09,Two musicians waited outside the station.,True,False, Two musicians waited outside the station., Two musicians waving outside the station.
+ls100-dev-087,7976,ls100-target-09,Two musicians waited outside the station.,True,False, Two musicians waited outside the station., Two musicians waving outside the station.
+ls100-dev-088,174,ls100-target-09,Two musicians waited outside the station.,True,False, Two musicians waited outside the station., Two musicians waved it outside the station.
+ls100-dev-090,6319,ls100-target-09,Two musicians waited outside the station.,True,False, Two musicians waited outside the station., Two musicians waving outside the station.
+ls100-dev-092,2428,ls100-target-10,A paper map lay under the small lamp.,True,False, A paper map lay under the small lamp., A paper map laid under the small lamp.
+ls100-dev-097,3576,ls100-target-10,A paper map lay under the small lamp.,True,False, A paper map lay under the small lamp., A paper map placed under the small lamp.
+ls100-dev-098,652,ls100-target-10,A paper map lay under the small lamp.,True,False, A paper map lay under the small lamp., A face around the small lamb.
+ls100-dev-099,5694,ls100-target-10,A paper map lay under the small lamp.,True,False, A paper map lay under the small lamp., The paper map lay under the small dam.
