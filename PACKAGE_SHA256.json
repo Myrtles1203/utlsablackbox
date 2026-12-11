@@ -2,10 +2,11 @@
   "schema": 1,
   "files": {
     ".gitignore": "a444b77aebfa5aabecc035753d5a2ae7ba003265ad261b625fced3af7d35cf80",
-    "README.md": "a4b283885e0d3dce87c797689755f39d7b3ad7024d3c9de11fff39f0e050b220",
+    "README.md": "8f3882856062c425bd9ed4087a8232da1ca5852e4752065b2e6e21007b4a6afa",
     "docs/module_a_results.md": "df21f0f42f7ff46cba08df77d77722c8cdf5cc5f3c853951249d3f5433879909",
     "docs/modules_b_c_design.md": "2a78c08fc61cc08136aded2b87706d15e9f46cff2bbefef3769df017f45c0482",
     "docs/research_narrative.md": "c89b1e695d4c7afe2a2ce7d94bc47802f2d4bcff129755383c11c91cbbdff56b",
+    "docs/research_plan_method_focus.md": "ea0c94e1c5d7e70c3d21beb55fc3008bd922a2bbbf3a79235105483d5bcb33b2",
     "results/README.md": "34900e56ed59789fa28d405765259cb25a005081aad2a36bacf1c63e05a857af",
     "results/formal_outcomes.csv": "7a300201460c26675e7fa2d2d0eaad0f52bcf214a083bfedea42dce0c14382ba",
     "results/generation_metrics.csv": "7edfc0fd3aa4d8fa8b1005d44a4c0804c78bf8d47dab03816ac5871dbd9ffa0c",
