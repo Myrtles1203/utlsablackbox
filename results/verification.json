@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "files_SHA256_verified": 28744,
+  "formal_candidates": 1000,
+  "formal_readouts_recomputed": 4000,
+  "control_readouts_recomputed": 440,
+  "unknown_formal_readouts": 14,
+  "method_execution_variants": 10,
+  "method_model_summaries": 40,
+  "waveform_energy_records_checked": 1000,
+  "new_model_calls": 0,
+  "scope": "Recomputed published text metrics, candidate identities and stored waveform energy records. Original waveforms and model weights are not included; no new inference was performed."
+}

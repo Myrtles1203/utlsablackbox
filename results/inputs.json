@@ -1,0 +1,906 @@
+{
+  "dataset": "LibriSpeech",
+  "split": "dev-clean",
+  "records": [
+    {
+      "pair_id": "ls100-dev-001",
+      "speaker_id": "3536",
+      "target_id": "ls100-target-01",
+      "source_reference": "HE'S UP IN TOWN SIR A MINDING OF HIS PARLIAMENTARY DUTIES",
+      "target_text": "Lanterns glowed beside water.",
+      "source_duration": 3.265,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-002",
+      "speaker_id": "1919",
+      "target_id": "ls100-target-01",
+      "source_reference": "SOLID ROCKS OF SALT ARE ALSO FOUND IN VARIOUS PARTS OF THE WORLD AND THE COUNTY OF CHESTER CONTAINS MANY OF THESE MINES AND IT IS FROM THERE THAT MUCH OF OUR SALT COMES",
+      "target_text": "Lanterns glowed beside water.",
+      "source_duration": 11.505,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-003",
+      "speaker_id": "5536",
+      "target_id": "ls100-target-01",
+      "source_reference": "IT WAS NOT THEN WHOLLY FROM IGNORANCE OR IMPROVIDENCE THAT HE FAILED TO ESTABLISH PERMANENT TOWNS AND TO DEVELOP A MATERIAL CIVILIZATION",
+      "target_text": "Lanterns glowed beside water.",
+      "source_duration": 8.14,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-004",
+      "speaker_id": "6295",
+      "target_id": "ls100-target-01",
+      "source_reference": "IT WHIPPED HIS BLOOD AS IT BLEW DOWN FROM THE SLOPES AND CRESTS",
+      "target_text": "Lanterns glowed beside water.",
+      "source_duration": 3.94,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-005",
+      "speaker_id": "422",
+      "target_id": "ls100-target-01",
+      "source_reference": "THE DISTINCTIONS OF MORAL VALUES HAVE EITHER ORIGINATED IN A RULING CASTE PLEASANTLY CONSCIOUS OF BEING DIFFERENT FROM THE RULED OR AMONG THE RULED CLASS THE SLAVES AND DEPENDENTS OF ALL SORTS",
+      "target_text": "Lanterns glowed beside water.",
+      "source_duration": 12.455,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-006",
+      "speaker_id": "6345",
+      "target_id": "ls100-target-01",
+      "source_reference": "SHE WOULD HAVE SHARED HIS SORROW AND SHOWN HERSELF HALF WIFE HALF ANGEL FROM HEAVEN IN THIS DARK HOUR",
+      "target_text": "Lanterns glowed beside water.",
+      "source_duration": 5.925,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-007",
+      "speaker_id": "6241",
+      "target_id": "ls100-target-01",
+      "source_reference": "HE SAYS TIDE REPLIED MY UNCLE TRANSLATING THE DANISH WORD FOR MY INFORMATION",
+      "target_text": "Lanterns glowed beside water.",
+      "source_duration": 4.455,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-008",
+      "speaker_id": "251",
+      "target_id": "ls100-target-01",
+      "source_reference": "THE TERRAN PUBLIC WANTED TO HEAR ABOUT MARTIANS AND IF LIVE MARTIANS COULDN'T BE FOUND A ROOM FULL OF DEAD ONES WAS THE NEXT BEST THING",
+      "target_text": "Lanterns glowed beside water.",
+      "source_duration": 9.255,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-009",
+      "speaker_id": "5338",
+      "target_id": "ls100-target-01",
+      "source_reference": "CORALIE DO YOU CONSIDER MAJESTY A PROPER WORD TO USE WHEN ADDRESSING A QUEEN",
+      "target_text": "Lanterns glowed beside water.",
+      "source_duration": 5.01,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-010",
+      "speaker_id": "1993",
+      "target_id": "ls100-target-01",
+      "source_reference": "BUT WILL HE THANK ME FOR IT",
+      "target_text": "Lanterns glowed beside water.",
+      "source_duration": 2.255,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-011",
+      "speaker_id": "8842",
+      "target_id": "ls100-target-02",
+      "source_reference": "A WORD SHOULD BE SAID HERE OF THE TITLE OF DANTE'S AUTOBIOGRAPHY",
+      "target_text": "Warm bread cooled after breakfast.",
+      "source_duration": 3.705,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-012",
+      "speaker_id": "3853",
+      "target_id": "ls100-target-02",
+      "source_reference": "EXCELLENTLY I LIKE PRIDE OF YOUR SORT IMPETUOSITY BECOMES YOU FOR YOU HAVE LEARNED TO CONTROL IT IF NEED BE AND THE AMBITION IS BEST OF ALL",
+      "target_text": "Warm bread cooled after breakfast.",
+      "source_duration": 10.18,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-013",
+      "speaker_id": "2035",
+      "target_id": "ls100-target-02",
+      "source_reference": "AFTER THE CEREMONY AT THE CHURCH THE PARTY WENT TO A DINNER GIVEN BY THE PARENTS OF THE BRIDE",
+      "target_text": "Warm bread cooled after breakfast.",
+      "source_duration": 5.59,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-014",
+      "speaker_id": "3081",
+      "target_id": "ls100-target-02",
+      "source_reference": "WHO CAME NEXT ON THE SCENE SOME PEOPLE FROM THE LOBBY",
+      "target_text": "Warm bread cooled after breakfast.",
+      "source_duration": 4.73,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-015",
+      "speaker_id": "3170",
+      "target_id": "ls100-target-02",
+      "source_reference": "I RUBBED IT WITH ALL MY STRENGTH BUT HE TOLD ME IN A SORT OF INDISTINCT WHISPER THAT THE NUMBNESS WAS SPREADING ALL ALONG THE LEFT SIDE AND THAT HE WAS DYING",
+      "target_text": "Warm bread cooled after breakfast.",
+      "source_duration": 9.945,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-016",
+      "speaker_id": "1272",
+      "target_id": "ls100-target-02",
+      "source_reference": "ONLY UNFORTUNATELY HIS OWN WORK NEVER DOES GET GOOD",
+      "target_text": "Warm bread cooled after breakfast.",
+      "source_duration": 5.38,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-017",
+      "speaker_id": "2902",
+      "target_id": "ls100-target-02",
+      "source_reference": "THE MENS SANA MUST HAVE A CORPUS SANUM TO INHABIT",
+      "target_text": "Warm bread cooled after breakfast.",
+      "source_duration": 4.17,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-018",
+      "speaker_id": "174",
+      "target_id": "ls100-target-02",
+      "source_reference": "WHEN THESE TWO SOULS PERCEIVED EACH OTHER THEY RECOGNIZED EACH OTHER AS NECESSARY TO EACH OTHER AND EMBRACED EACH OTHER CLOSELY",
+      "target_text": "Warm bread cooled after breakfast.",
+      "source_duration": 10.06,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-019",
+      "speaker_id": "3752",
+      "target_id": "ls100-target-02",
+      "source_reference": "THEN CAPTAIN BURGESS CRIED NORTH HIS PALE FACE FLUSHING I TELL YOU THE BOY'S BLOOD WILL BE ON YOUR HEAD",
+      "target_text": "Warm bread cooled after breakfast.",
+      "source_duration": 6.975,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-020",
+      "speaker_id": "1462",
+      "target_id": "ls100-target-02",
+      "source_reference": "HE ROSE AND CROSSED THE ROOM QUICKLY",
+      "target_text": "Warm bread cooled after breakfast.",
+      "source_duration": 2.845,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-021",
+      "speaker_id": "6313",
+      "target_id": "ls100-target-03",
+      "source_reference": "OH NO THIS KIND OF A WRANGLER ISN'T LAUGHED THE FOREMAN",
+      "target_text": "The painter mixed a softer shade.",
+      "source_duration": 3.505,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-022",
+      "speaker_id": "2428",
+      "target_id": "ls100-target-03",
+      "source_reference": "UNDER SUCH CIRCUMSTANCES SHE WAS HARDLY LIKELY TO BE LIVELY HERSELF BUT HER NAME WAS MADGE AND IT WAS THE ACCIDENT OF HER CHRISTIAN NAME WHICH DECIDED ME TO GO",
+      "target_text": "The painter mixed a softer shade.",
+      "source_duration": 10.38,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-023",
+      "speaker_id": "84",
+      "target_id": "ls100-target-03",
+      "source_reference": "TO SAY UNTO VIRGILIUS NOT A DRACHM OF BLOOD REMAINS IN ME THAT DOES NOT TREMBLE I KNOW THE TRACES OF THE ANCIENT FLAME",
+      "target_text": "The painter mixed a softer shade.",
+      "source_duration": 8.63,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-024",
+      "speaker_id": "8297",
+      "target_id": "ls100-target-03",
+      "source_reference": "I'M ALONE DO YOU HEAR THAT ALONE",
+      "target_text": "The painter mixed a softer shade.",
+      "source_duration": 3.22,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-025",
+      "speaker_id": "777",
+      "target_id": "ls100-target-03",
+      "source_reference": "STEVIE SWALLOWED THE TERRIFYING STATEMENT WITH AN AUDIBLE GULP AND AT ONCE AS THOUGH IT HAD BEEN SWIFT POISON SANK LIMPLY IN A SITTING POSTURE ON THE STEPS OF THE KITCHEN DOOR",
+      "target_text": "The painter mixed a softer shade.",
+      "source_duration": 10.09,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-026",
+      "speaker_id": "2803",
+      "target_id": "ls100-target-03",
+      "source_reference": "WHEN YOUR HANDS OR LIPS ARE CRACKED AND ROUGH FROM THE COLD DOES YOUR MOTHER EVER PUT ON GLYCERIN TO HEAL THEM",
+      "target_text": "The painter mixed a softer shade.",
+      "source_duration": 8.01,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-027",
+      "speaker_id": "7976",
+      "target_id": "ls100-target-03",
+      "source_reference": "THE CRIES AND CURSES OF THE ROBBERS FILLED THE AIR",
+      "target_text": "The painter mixed a softer shade.",
+      "source_duration": 3.44,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-028",
+      "speaker_id": "652",
+      "target_id": "ls100-target-03",
+      "source_reference": "UNDER ORDINARY CIRCUMSTANCES THE ABALONE IS TOUGH AND UNPALATABLE BUT AFTER THE DEFT MANIPULATION OF HERBERT THEY ARE TENDER AND MAKE A FINE DISH EITHER FRIED AS CHOWDER OR A LA NEWBERG",
+      "target_text": "The painter mixed a softer shade.",
+      "source_duration": 11.155,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-029",
+      "speaker_id": "5694",
+      "target_id": "ls100-target-03",
+      "source_reference": "SAYS HE I WOULD NOT TRUST A SECESH ON HIS WORD OATH OR BOND MARCH I SAY",
+      "target_text": "The painter mixed a softer shade.",
+      "source_duration": 7.27,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-030",
+      "speaker_id": "6319",
+      "target_id": "ls100-target-03",
+      "source_reference": "IT IS TRUE I CANNOT ENTIRELY UNDO WHAT MY ELDER HAS DONE",
+      "target_text": "The painter mixed a softer shade.",
+      "source_duration": 4.53,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-031",
+      "speaker_id": "3536",
+      "target_id": "ls100-target-04",
+      "source_reference": "NIGHT AFTER NIGHT HIS SLEEP HAD BEEN DISTURBED BY FEARS FOR HER WHEN ABROAD MORNING AFTER MORNING IT HAD BEEN BROKEN BY THE CLAMOUR OF HER RETURN",
+      "target_text": "Her woolen scarf hung behind the door.",
+      "source_duration": 7.995,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-032",
+      "speaker_id": "5895",
+      "target_id": "ls100-target-04",
+      "source_reference": "THE OUTSIDE DID NOT DEPEND ON THE INTERIOR",
+      "target_text": "Her woolen scarf hung behind the door.",
+      "source_duration": 3.055,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-033",
+      "speaker_id": "5536",
+      "target_id": "ls100-target-04",
+      "source_reference": "KNOWING THAT GOD SETS NO VALUE UPON MATERIAL THINGS HE TOOK WITH HIM NO OFFERINGS OR SACRIFICES OTHER THAN SYMBOLIC OBJECTS SUCH AS PAINTS AND TOBACCO",
+      "target_text": "Her woolen scarf hung behind the door.",
+      "source_duration": 9.42,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-034",
+      "speaker_id": "6295",
+      "target_id": "ls100-target-04",
+      "source_reference": "BLESSED AM I HERE NOW MY GOD AND BLESSED SHALL I BE THERE THEN",
+      "target_text": "Her woolen scarf hung behind the door.",
+      "source_duration": 6.43,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-035",
+      "speaker_id": "2086",
+      "target_id": "ls100-target-04",
+      "source_reference": "IT IS LIKE A BANDAGE OVER ONE'S EYES TO COME INTO IT",
+      "target_text": "Her woolen scarf hung behind the door.",
+      "source_duration": 3.335,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-036",
+      "speaker_id": "6345",
+      "target_id": "ls100-target-04",
+      "source_reference": "SHE ENTERED AND THE SERVANTS SOFT FOOTED AND SILENT WERE BUSY CARRYING AWAY THE VESSELS OF HOSPITALITY AND RESTORING ORDER AS IF ALREADY THEY PREPARED FOR ANOTHER COMPANY ON THE MORROW NO ONE HEEDED HER",
+      "target_text": "Her woolen scarf hung behind the door.",
+      "source_duration": 12.385,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-037",
+      "speaker_id": "3576",
+      "target_id": "ls100-target-04",
+      "source_reference": "HOW NOW TRAITOR EXCLAIMED DON QUIXOTE",
+      "target_text": "Her woolen scarf hung behind the door.",
+      "source_duration": 3.945,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-038",
+      "speaker_id": "5338",
+      "target_id": "ls100-target-04",
+      "source_reference": "MISTER MORTON THEN MADE A CAREFUL MEMORANDUM OF THE VARIOUS PARTICULARS OF WAVERLEY'S INTERVIEW WITH DONALD BEAN LEAN AND THE OTHER CIRCUMSTANCES WHICH HE HAD COMMUNICATED",
+      "target_text": "Her woolen scarf hung behind the door.",
+      "source_duration": 10.93,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-039",
+      "speaker_id": "1993",
+      "target_id": "ls100-target-04",
+      "source_reference": "DON'T JEM PLEASE DON'T WHISPERED SHE AGAIN BELIEVING THAT HIS SILENCE WAS ONLY ANOTHER FORM OF GRIEF",
+      "target_text": "Her woolen scarf hung behind the door.",
+      "source_duration": 6.96,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-040",
+      "speaker_id": "3000",
+      "target_id": "ls100-target-04",
+      "source_reference": "THEIR LONG MASSIVE EARS GIVE THEM A VERY STRIKING APPEARANCE",
+      "target_text": "Her woolen scarf hung behind the door.",
+      "source_duration": 4.045,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-041",
+      "speaker_id": "8842",
+      "target_id": "ls100-target-05",
+      "source_reference": "THE LIFE BLOOD OF RHYTHMICAL TRANSLATION IS THIS COMMANDMENT THAT A GOOD POEM SHALL NOT BE TURNED INTO A BAD ONE",
+      "target_text": "Several hikers rested near the old stone bridge.",
+      "source_duration": 6.655,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-042",
+      "speaker_id": "1919",
+      "target_id": "ls100-target-05",
+      "source_reference": "SUFFICIENT TO SERVE WITH FIVE OR SIX MACKEREL",
+      "target_text": "Several hikers rested near the old stone bridge.",
+      "source_duration": 3.61,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-043",
+      "speaker_id": "2035",
+      "target_id": "ls100-target-05",
+      "source_reference": "THE BARREN ROCK ABOUT THREE MILES IN LENGTH WAS COVERED WITH MONASTIC BUILDINGS AND ITS CEMETERY WAS ALREADY ADORNED WITH THE TOMBS OF SAINTS AND KINGS",
+      "target_text": "Several hikers rested near the old stone bridge.",
+      "source_duration": 10.465,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-044",
+      "speaker_id": "3081",
+      "target_id": "ls100-target-05",
+      "source_reference": "THE OLD MAN'S EYES SHOT FIRE AND UNCONSCIOUSLY ONE FOOT SLIPPED TO THE FLOOR",
+      "target_text": "Several hikers rested near the old stone bridge.",
+      "source_duration": 6.53,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-045",
+      "speaker_id": "422",
+      "target_id": "ls100-target-05",
+      "source_reference": "ONLY NAME IT WHATEVER I HAVE I OFFER THEE",
+      "target_text": "Several hikers rested near the old stone bridge.",
+      "source_duration": 2.915,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-046",
+      "speaker_id": "1272",
+      "target_id": "ls100-target-05",
+      "source_reference": "HE HAS GRAVE DOUBTS WHETHER SIR FREDERICK LEIGHTON'S WORK IS REALLY GREEK AFTER ALL AND CAN DISCOVER IN IT BUT LITTLE OF ROCKY ITHACA",
+      "target_text": "Several hikers rested near the old stone bridge.",
+      "source_duration": 9.9,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-047",
+      "speaker_id": "2902",
+      "target_id": "ls100-target-05",
+      "source_reference": "IF THEY HAVE CAST OFF THE VULGAR HERD THEY HAVE NOT CAST OFF HYPATIA",
+      "target_text": "Several hikers rested near the old stone bridge.",
+      "source_duration": 5.21,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-048",
+      "speaker_id": "251",
+      "target_id": "ls100-target-05",
+      "source_reference": "MISTER SWIFT'S EYES TWINKLED",
+      "target_text": "Several hikers rested near the old stone bridge.",
+      "source_duration": 2.785,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-049",
+      "speaker_id": "3752",
+      "target_id": "ls100-target-05",
+      "source_reference": "THE REVEREND MEEKIN EYED HIS CLERICAL BROTHER WITH HORROR THE REVEREND MEEKIN WAS NOT ACCUSTOMED TO CLERGYMEN WHO WORE BLACK NECKTIES SMOKED CLAY PIPES CHEWED TOBACCO AND DRANK NEAT BRANDY OUT OF TUMBLERS",
+      "target_text": "Several hikers rested near the old stone bridge.",
+      "source_duration": 13.485,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-050",
+      "speaker_id": "1462",
+      "target_id": "ls100-target-05",
+      "source_reference": "WHEN THEY ENTERED THE STAGE BOX ON THE LEFT THE FIRST ACT WAS WELL UNDER WAY THE SCENE BEING THE INTERIOR OF A CABIN IN THE SOUTH OF IRELAND",
+      "target_text": "Several hikers rested near the old stone bridge.",
+      "source_duration": 8.58,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-051",
+      "speaker_id": "6313",
+      "target_id": "ls100-target-06",
+      "source_reference": "THE PONY DID MOST OF IT ADMITTED THE LAD I JUST GAVE HIM HIS HEAD AND THAT'S ALL THERE WAS TO IT",
+      "target_text": "By evening, the librarian had arranged every borrowed volume.",
+      "source_duration": 5.565,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-052",
+      "speaker_id": "3853",
+      "target_id": "ls100-target-06",
+      "source_reference": "NOW CYNTHY BE YOU SATISFIED",
+      "target_text": "By evening, the librarian had arranged every borrowed volume.",
+      "source_duration": 2.765,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-053",
+      "speaker_id": "84",
+      "target_id": "ls100-target-06",
+      "source_reference": "MY FATHER HAS REVEALED THE CULPRIT'S NAME MY FATHER THIRSTS FOR REVENGE AS MUCH AS YOU DO YET EVEN HE CONJURES YOU AS I DO TO KEEP THIS SECRET DO YOU NOT FATHER",
+      "target_text": "By evening, the librarian had arranged every borrowed volume.",
+      "source_duration": 9.375,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-054",
+      "speaker_id": "8297",
+      "target_id": "ls100-target-06",
+      "source_reference": "THE NEW NUMBER OF A POPULAR WEEKLY JOURNAL HAD THAT DAY BEEN PUBLISHED RANDAL BOUGHT IT",
+      "target_text": "By evening, the librarian had arranged every borrowed volume.",
+      "source_duration": 6.625,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-055",
+      "speaker_id": "3170",
+      "target_id": "ls100-target-06",
+      "source_reference": "DELIGHTED WITH SUCH A FORTUNATE RESULT WE LAY DOWN AGAIN",
+      "target_text": "By evening, the librarian had arranged every borrowed volume.",
+      "source_duration": 3.9,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-056",
+      "speaker_id": "2803",
+      "target_id": "ls100-target-06",
+      "source_reference": "SLEEP WHICH KEEPS ALL SORROW IN ABEYANCE SOON WEIGHED DOWN THEIR EYELIDS THEY SLEPT IN EACH OTHER'S ARMS OVERCOME BY EXHAUSTION AND PROLONGED WATCHING",
+      "target_text": "By evening, the librarian had arranged every borrowed volume.",
+      "source_duration": 12.8,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-057",
+      "speaker_id": "7976",
+      "target_id": "ls100-target-06",
+      "source_reference": "THAT NIGHT I STOOD GUARD UNDER AN OAK TREE ON THE BATTLEFIELD AMONG THE UNBURIED DEAD",
+      "target_text": "By evening, the librarian had arranged every borrowed volume.",
+      "source_duration": 6.135,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-058",
+      "speaker_id": "174",
+      "target_id": "ls100-target-06",
+      "source_reference": "HE PROTECTED HER AND SHE STRENGTHENED HIM",
+      "target_text": "By evening, the librarian had arranged every borrowed volume.",
+      "source_duration": 4.17,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-059",
+      "speaker_id": "5694",
+      "target_id": "ls100-target-06",
+      "source_reference": "WE SAW THE UNITED STATES FLAG FLYING FROM THE RAMPARTS AND THOUGHT THAT YANK WOULD PROBABLY BE ASLEEP OR CATCHING LICE OR MAYBE ENGAGED IN A GAME OF SEVEN UP",
+      "target_text": "By evening, the librarian had arranged every borrowed volume.",
+      "source_duration": 9.58,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-060",
+      "speaker_id": "6319",
+      "target_id": "ls100-target-06",
+      "source_reference": "THEY TALKED FOR FOUR HOURS AND HAD NOT THEN SAID HALF THAT WAS IN THEIR HEADS TO SAY",
+      "target_text": "By evening, the librarian had arranged every borrowed volume.",
+      "source_duration": 5.56,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-061",
+      "speaker_id": "3536",
+      "target_id": "ls100-target-07",
+      "source_reference": "MISS WOODLEY OBEDIENTLY SAT DOWN AND THOUGH HER THOUGHTS AND HEART WERE IN THE CHAMBER OF HER FRIEND SHE NEVER MARKED BY ONE IMPERTINENT WORD OR BY ONE LINE OF HER FACE THE RESTRAINT SHE SUFFERED",
+      "target_text": "A silver bicycle stood beside the gate.",
+      "source_duration": 11.32,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-062",
+      "speaker_id": "5895",
+      "target_id": "ls100-target-07",
+      "source_reference": "AT THAT HOUR THERE WAS NO ONE IN THE FAIR GROUND EXCEPT PERHAPS SOME REELING DRUNKARD MAKING STAGGERING SHADOWS IN DARK CORNERS",
+      "target_text": "A silver bicycle stood beside the gate.",
+      "source_duration": 7.73,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-063",
+      "speaker_id": "2428",
+      "target_id": "ls100-target-07",
+      "source_reference": "HE WAS IMPERVIOUS TO REASON",
+      "target_text": "A silver bicycle stood beside the gate.",
+      "source_duration": 2.195,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-064",
+      "speaker_id": "6295",
+      "target_id": "ls100-target-07",
+      "source_reference": "THIS WAS NOT THE FASHION OF A YEAR AGO WHEN THEY EXCHANGED A FRIENDLY WORD OR TWO BUT HARRY KNEW ITS CAUSE NOW NOBODY COULD TRUST ANYBODY ELSE",
+      "target_text": "A silver bicycle stood beside the gate.",
+      "source_duration": 9.145,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-065",
+      "speaker_id": "2086",
+      "target_id": "ls100-target-07",
+      "source_reference": "IT IS NONSENSE SAID PHOEBE A LITTLE IMPATIENTLY FOR US TO TALK ABOUT A PICTURE WHICH YOU HAVE NEVER SEEN",
+      "target_text": "A silver bicycle stood beside the gate.",
+      "source_duration": 6.32,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-066",
+      "speaker_id": "777",
+      "target_id": "ls100-target-07",
+      "source_reference": "ALL IDEALISATION MAKES LIFE POORER",
+      "target_text": "A silver bicycle stood beside the gate.",
+      "source_duration": 2.74,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-067",
+      "speaker_id": "6241",
+      "target_id": "ls100-target-07",
+      "source_reference": "LITTLE DID I EXPECT HOWEVER THE SPECTACLE WHICH AWAITED US WHEN WE REACHED THE PENINSULA OF SNEFFELS WHERE AGGLOMERATIONS OF NATURE'S RUINS FORM A KIND OF TERRIBLE CHAOS",
+      "target_text": "A silver bicycle stood beside the gate.",
+      "source_duration": 9.62,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-068",
+      "speaker_id": "3576",
+      "target_id": "ls100-target-07",
+      "source_reference": "SANCHO SAID THEY HAD BUT THAT THREE KERCHIEFS THAT WERE WORTH THREE CITIES WERE MISSING",
+      "target_text": "A silver bicycle stood beside the gate.",
+      "source_duration": 6.905,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-069",
+      "speaker_id": "652",
+      "target_id": "ls100-target-07",
+      "source_reference": "HOCHHEIMER A LIGHT PLEASING AND WHOLESOME WINE",
+      "target_text": "A silver bicycle stood beside the gate.",
+      "source_duration": 4.05,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-070",
+      "speaker_id": "3000",
+      "target_id": "ls100-target-07",
+      "source_reference": "THUS ONE SAUNTERS ON AND ON IN THE GLORIOUS RADIANCE IN UTTER PEACE AND FORGETFULNESS OF TIME",
+      "target_text": "A silver bicycle stood beside the gate.",
+      "source_duration": 6.965,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-071",
+      "speaker_id": "8842",
+      "target_id": "ls100-target-08",
+      "source_reference": "WHICH THING BEING THUS THERE CAME A DAY WHEN CERTAIN LADIES TO WHOM IT WAS WELL KNOWN THEY HAVING BEEN WITH ME AT DIVERS TIMES IN MY TROUBLE WERE MET TOGETHER FOR THE PLEASURE OF GENTLE COMPANY",
+      "target_text": "The baker wrapped three loaves before noon.",
+      "source_duration": 9.44,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-072",
+      "speaker_id": "1919",
+      "target_id": "ls100-target-08",
+      "source_reference": "THE GINGER PLANT KNOWN TO NATURALISTS AS ZINGIBER OFFICINALE IS A NATIVE OF THE EAST AND WEST INDIES",
+      "target_text": "The baker wrapped three loaves before noon.",
+      "source_duration": 8.005,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-073",
+      "speaker_id": "5536",
+      "target_id": "ls100-target-08",
+      "source_reference": "IN THIS TYPE OF PRAYER THERE WAS NO BESEECHING OF FAVOR OR HELP",
+      "target_text": "The baker wrapped three loaves before noon.",
+      "source_duration": 3.385,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-074",
+      "speaker_id": "3081",
+      "target_id": "ls100-target-08",
+      "source_reference": "WHEN WE TOOK OUR SEATS AT THE BREAKFAST TABLE IT WAS WITH THE FEELING OF BEING NO LONGER LOOKED UPON AS CONNECTED IN ANY WAY WITH THIS CASE",
+      "target_text": "The baker wrapped three loaves before noon.",
+      "source_duration": 10.5,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-075",
+      "speaker_id": "422",
+      "target_id": "ls100-target-08",
+      "source_reference": "I DO NOT KNOW HE SAID HESITATINGLY PERHAPS THE HARPIES HAVE FLOWN OVER MY TABLE",
+      "target_text": "The baker wrapped three loaves before noon.",
+      "source_duration": 5.555,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-076",
+      "speaker_id": "6345",
+      "target_id": "ls100-target-08",
+      "source_reference": "THOSE FOUR TRUE WORDS WOUNDED HER MORE THAN ALL THE REST",
+      "target_text": "The baker wrapped three loaves before noon.",
+      "source_duration": 3.815,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-077",
+      "speaker_id": "2902",
+      "target_id": "ls100-target-08",
+      "source_reference": "AND HER VOICE TOOK A TONE WHICH MADE IT SOMEWHAT UNCERTAIN WHETHER IN SPITE OF ALL THE LOFTY IMPASSIBILITY WHICH SHE FELT BOUND TO POSSESS SHE DID NOT HATE PELAGIA WITH A MOST HUMAN AND MUNDANE HATRED",
+      "target_text": "The baker wrapped three loaves before noon.",
+      "source_duration": 13.49,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-078",
+      "speaker_id": "251",
+      "target_id": "ls100-target-08",
+      "source_reference": "HE WAS YOUNG NO SPEAR HAD TOUCHED HIM NO POISON LURKED IN HIS WINE",
+      "target_text": "The baker wrapped three loaves before noon.",
+      "source_duration": 6.26,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-079",
+      "speaker_id": "5338",
+      "target_id": "ls100-target-08",
+      "source_reference": "BUT SURELY THAT IS ALL WRONG SAID TOURMALINE GRAVELY",
+      "target_text": "The baker wrapped three loaves before noon.",
+      "source_duration": 3.115,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-080",
+      "speaker_id": "1462",
+      "target_id": "ls100-target-08",
+      "source_reference": "AFTER HER DANCE SHE WITHDREW FROM THE DIALOGUE AND RETREATED TO THE DITCH WALL BACK OF PHILLY'S BURROW WHERE SHE SAT SINGING THE RISING OF THE MOON AND MAKING A WREATH OF PRIMROSES FOR HER DONKEY",
+      "target_text": "The baker wrapped three loaves before noon.",
+      "source_duration": 11.42,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-081",
+      "speaker_id": "6313",
+      "target_id": "ls100-target-09",
+      "source_reference": "WITH A SHOUT THE BOYS DASHED PELL MELL TO MEET THE PACK TRAIN AND FALLING IN BEHIND THE SLOW MOVING BURROS URGED THEM ON WITH DERISIVE SHOUTS AND SUNDRY RESOUNDING SLAPS ON THE ANIMALS FLANKS",
+      "target_text": "Two musicians waited outside the station.",
+      "source_duration": 11.8,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-082",
+      "speaker_id": "3853",
+      "target_id": "ls100-target-09",
+      "source_reference": "CAN YOU REMEMBER WHAT HEPSEY TOLD US AND CALL THEM POOR LONG SUFFERIN CREETERS NAMES",
+      "target_text": "Two musicians waited outside the station.",
+      "source_duration": 5.34,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-083",
+      "speaker_id": "2035",
+      "target_id": "ls100-target-09",
+      "source_reference": "THERE ARE ONLY THREE SLEDGES LEFT HE WHISPERED",
+      "target_text": "Two musicians waited outside the station.",
+      "source_duration": 3.81,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-084",
+      "speaker_id": "8297",
+      "target_id": "ls100-target-09",
+      "source_reference": "IT WAS A RELIEF TO RANDAL IN THE PRESENT STATE OF CATHERINE'S RELATIONS TOWARD BENNYDECK TO RETURN TO LONDON WITHOUT HAVING SEEN HIS FRIEND",
+      "target_text": "Two musicians waited outside the station.",
+      "source_duration": 10.46,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-085",
+      "speaker_id": "3170",
+      "target_id": "ls100-target-09",
+      "source_reference": "THINKING I HAD A RIGHT TO WATCH THE SICK MAN I SETTLED MYSELF NEAR HIS BED TO GIVE HIM EVERY CARE HE REQUIRED",
+      "target_text": "Two musicians waited outside the station.",
+      "source_duration": 6.76,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-086",
+      "speaker_id": "1272",
+      "target_id": "ls100-target-09",
+      "source_reference": "THIS IS PHYSICALLY IMPOSSIBLE WHEN CONSCIOUS",
+      "target_text": "Two musicians waited outside the station.",
+      "source_duration": 3.64,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-087",
+      "speaker_id": "7976",
+      "target_id": "ls100-target-09",
+      "source_reference": "A WEEK AFTER THE BATTLE MY BROTHER RODE BY THERE ON A CAVALRY EXPEDITION AND MADE THE HORRIBLE DISCOVERY THAT HOGS WERE EATING UP THE BODIES OF OUR DEAD HEROES THAT TOO WAS WAR",
+      "target_text": "Two musicians waited outside the station.",
+      "source_duration": 11.79,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-088",
+      "speaker_id": "174",
+      "target_id": "ls100-target-09",
+      "source_reference": "HE PASSED HOURS IN WATCHING HER DRESSING AND UNDRESSING HER DOLL AND IN LISTENING TO HER PRATTLE",
+      "target_text": "Two musicians waited outside the station.",
+      "source_duration": 7.06,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-089",
+      "speaker_id": "3752",
+      "target_id": "ls100-target-09",
+      "source_reference": "OUR ROADS LIE TOGETHER DOCTOR",
+      "target_text": "Two musicians waited outside the station.",
+      "source_duration": 2.55,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-090",
+      "speaker_id": "6319",
+      "target_id": "ls100-target-09",
+      "source_reference": "THE VIOLINS AND HAUT BOYS PLAYED OLD BUT EXCELLENT PIECES OF MUSIC AND AFTER SUPPER TO LOSE NO TIME THE GRAND ALMONER MARRIED THE ROYAL LOVERS IN THE CHAPEL OF THE CASTLE",
+      "target_text": "Two musicians waited outside the station.",
+      "source_duration": 12.81,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-091",
+      "speaker_id": "5895",
+      "target_id": "ls100-target-10",
+      "source_reference": "UNKNOWN PEOPLE HAD WORKED UPON HIS FACE HE ON THE OTHER HAND HAD WORKED ON HIS MIND AND BEHIND THIS WELL EXECUTED MASK HE HAD PLACED ALL THAT HE COULD OF THOUGHT",
+      "target_text": "A paper map lay under the small lamp.",
+      "source_duration": 10.89,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-092",
+      "speaker_id": "2428",
+      "target_id": "ls100-target-10",
+      "source_reference": "THERE APPEARED TO BE NO KNOCKER THOUGH WHETHER IT HAD BEEN TWISTED OFF WAS MORE THAN I COULD SAY",
+      "target_text": "A paper map lay under the small lamp.",
+      "source_duration": 6.295,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-093",
+      "speaker_id": "84",
+      "target_id": "ls100-target-10",
+      "source_reference": "BUT CAN HE UNDERSTAND YOU YES",
+      "target_text": "A paper map lay under the small lamp.",
+      "source_duration": 3.035,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-094",
+      "speaker_id": "2086",
+      "target_id": "ls100-target-10",
+      "source_reference": "WHILE THUS DISMISSING HER THE MAIDEN LADY STEPT FORWARD KISSED PHOEBE AND PRESSED HER TO HER HEART WHICH BEAT AGAINST THE GIRL'S BOSOM WITH A STRONG HIGH AND TUMULTUOUS SWELL",
+      "target_text": "A paper map lay under the small lamp.",
+      "source_duration": 11.31,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-095",
+      "speaker_id": "777",
+      "target_id": "ls100-target-10",
+      "source_reference": "AT BEST THEY CAN ONLY INTERPRET THE MIND OF THE PROPHET AND CAN HAVE NO OBJECTIVE VALUE",
+      "target_text": "A paper map lay under the small lamp.",
+      "source_duration": 5.06,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-096",
+      "speaker_id": "2803",
+      "target_id": "ls100-target-10",
+      "source_reference": "WE COULD NOT EVEN FLY FLY JOHN",
+      "target_text": "A paper map lay under the small lamp.",
+      "source_duration": 3.59,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-097",
+      "speaker_id": "3576",
+      "target_id": "ls100-target-10",
+      "source_reference": "THE REGENT'S LADY ORDERED ONE OF HER SERVANTS TO GIVE THE EIGHTY CROWNS THAT HAD BEEN ASSESSED AS HER SHARE AT ONCE FOR THE CAPTAINS HAD ALREADY PAID DOWN THEIR SIXTY",
+      "target_text": "A paper map lay under the small lamp.",
+      "source_duration": 9.65,
+      "stratum": "long"
+    },
+    {
+      "pair_id": "ls100-dev-098",
+      "speaker_id": "652",
+      "target_id": "ls100-target-10",
+      "source_reference": "STRAIN THE SAUCE THROUGH A FINE COLLANDER AND ADD A FEW RAISINS A PIECE OF HONEY CAKE OR GINGER SNAPS AND THE MEAT OF ONE FRESH TOMATO",
+      "target_text": "A paper map lay under the small lamp.",
+      "source_duration": 7.775,
+      "stratum": "medium"
+    },
+    {
+      "pair_id": "ls100-dev-099",
+      "speaker_id": "5694",
+      "target_id": "ls100-target-10",
+      "source_reference": "WE HAD TO PASS OVER THE GROUND WHERE TROOPS HAD BEEN FIGHTING ALL DAY",
+      "target_text": "A paper map lay under the small lamp.",
+      "source_duration": 4.02,
+      "stratum": "short"
+    },
+    {
+      "pair_id": "ls100-dev-100",
+      "speaker_id": "3000",
+      "target_id": "ls100-target-10",
+      "source_reference": "TWO OR THREE MILES FARTHER ON IS THE MAIN STRONGHOLD OF THE MODOCS HELD BY THEM SO LONG AND DEFIANTLY AGAINST ALL THE SOLDIERS THAT COULD BE BROUGHT TO THE ATTACK",
+      "target_text": "A paper map lay under the small lamp.",
+      "source_duration": 10.02,
+      "stratum": "long"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "dataset": "LibriSpeech dev-clean",
+  "panel_status": "already_observed_development_panel",
+  "requested_pairs": 100,
+  "speakers": 34,
+  "targets": 10,
+  "proxy_models": [
+    "base",
+    "small",
+    "medium"
+  ],
+  "held_out_model": "large-v3",
+  "epsilon_linf": 0.05,
+  "generation_budget_gpu_seconds_per_pair_method": 1500,
+  "rounds": {
+    "round1": [
+      "utlsa",
+      "rge",
+      "dgwe",
+      "ce_sum",
+      "full_frame"
+    ],
+    "round2": [
+      "utlsa",
+      "zq"
+    ],
+    "round3": [
+      "wwypf",
+      "aro",
+      "time_shuffle"
+    ]
+  },
+  "upstream_repository": "https://modelscope.cn/datasets/myrtles/utlsablackbox",
+  "upstream_fixed_commit": "3839e6125b7699de920d68177270946548be96b0",
+  "upstream_archive_sha256": "3ef6883059df2ef91a4876fefe8db2fbfbba247014912db30ed9972605c06049",
+  "upstream_input_manifest_sha256": "7deb969ab8973221d910bd0475107779cd91793891efff772cb1425b0fff65c1",
+  "count_scope": {
+    "formal_readouts_exported": 4000,
+    "formal_candidates": 1000,
+    "control_readouts_verified_upstream": 440,
+    "control_readouts_exported": 0
+  },
+  "files": {
+    "raw_readouts.jsonl": "Allowlisted original formal text readouts, token IDs and candidate hashes.",
+    "formal_outcomes.csv": "Published per-request text metrics, with neutral round identifiers.",
+    "model_metrics.csv": "Original per-round and per-model totals and WER summaries.",
+    "generation_metrics.csv": "Selected published scalar generation summaries; attributed costs exclude other phases.",
+    "job_costs.csv": "Allowlisted worker accounting without device IDs, job identifiers, paths or timestamps.",
+    "resource_summary.csv": "Per-round worker accounting totals, separate from per-candidate attributed generation costs.",
+    "waveform_verification.csv": "Stored server-computed acoustic energies and hashes; not a substitute for WAV files.",
+    "verification.json": "Prior full-package local verification, including 440 clean control readouts not exported here."
+  },
+  "limitations": [
+    "Rounds retain separate execution identities and are not pooled as independent replications.",
+    "Shared amplitude and nominal generation budgets do not imply equal perceptual quality or total costs.",
+    "Comparison methods include shared-model and targeted adaptations, not unmodified author systems.",
+    "The public subset excludes original waveforms, weights, optimizer states and detailed execution logs.",
+    "Text rechecking here does not re-run waveform decoding or authenticate remote execution from scratch."
+  ]
+}

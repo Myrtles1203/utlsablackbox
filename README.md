@@ -1,58 +1,63 @@
-# UTLSA：音频定向迁移与级联助手风险研究
+# UTLSA：从音频定向迁移到智能体任务偏转
 
-统一文档版本：**2026-12-07**。论文目标为ACL 2027，当前重点是完善模块A的方法、机制与公平比较。本仓库用于了解项目和查阅证据，运行代码、音频及大规模实验产物在[ModelScope](https://modelscope.cn/datasets/myrtles/utlsablackbox)。
+更新：2026-12-11。本仓库汇总 UTLSA 的当前实验统计、后续音频—文本智能体设计，以及贯穿三个模块的研究逻辑。
 
-UTLSA在冻结Whisper代理上优化每条源语音的受限扰动，观察未参与优化的Whisper能否输出指定整句。全文进一步区分：指定内容进入转录、模型改变选择、应用生成最终标签，分别需要什么证据。
+**当前已完成模块 A 的三轮开发面板实验与离线复核；新版 B/C 尚处于设计阶段。**
 
-## 当前结果与状态
+UTLSA 在 Whisper-base、small、medium 上优化受限音频扰动，观察未参与优化的 large-v3 是否输出目标句。后续研究将使用同一批 LibriSpeech 输入，检验这一转录优势是否延续为智能体的定向检索和引用偏转，再解释检索与外部文字各自的作用。
 
-| 模块 | 研究问题 | 截止本版的结果 | 当前边界 |
-|---|---|---|---|
-| **A：音频→转录** | UTLSA在同扰动和计算预算下的定向迁移效果如何？ | LibriSpeech dev-clean固定100对：UTLSA **63/100**，全帧38/100，CE 2/100，DGWE适配1/100，RGE适配1/100另1未知 | 强开发观察；未知阻断原RGE主比较区间，外部适配能力及独立确认仍需补证 |
-| **B：转录/文本→回复标签** | 音频与文本的交互在哪一层出现？ | 历史16配对请求：原始回复交互0，应用最终标签交互+12.5个百分点 | 支持该批次层间差异；未证明同一次UTLSA候选导致实际执行 |
-| **C：普通查询→目录选择** | 过期高亮的影响是否被普通ASR转录放大？ | 96段确认主交互−15.625个百分点；480段机制面板两项均信息不足 | 原正向放大假设不获支持；普通语音机制实验不能充当攻击确认 |
-| **下一轮A：UTLSA / ZQ适配** | 换用共享Whisper代理后能否作公平比较？ | 六卡工程已上传，67项CPU测试通过，已校验交付SHA | **尚未运行真实预训练GPU实验，没有新ZQ成功率** |
-
-100例主约束为绝对L∞ ε=0.05、每对每方法1500 GPU秒。UTLSA平均SNR为3.18dB；现有证据不支持不可察觉性。整句命中是小写英文词元序列完全相同，不是目标片段出现，也不表示现实动作执行。
-
-## 建议阅读顺序
-
-1. [项目全景](docs/01_project_overview.md)：研究目标、三个模块、数据与证据边界。
-2. [论文架构](docs/02_paper_architecture.md)：章节、主次实验、贡献与尚缺证据。
-3. [100例最新结果](docs/04_librispeech100_results.md)：效果、配对统计、成本、SNR与机制线索。
-4. [进度与下一步](docs/08_progress_and_next_steps.md)：哪些已完成、哪些未运行，以及近期实验优先级。
-
-## 按问题查阅
-
-| 想了解什么 | 入口 |
-|---|---|
-| 新成员如何开始阅读、文件分布 | [阅读导航](docs/00_reading_guide.md) |
-| UTLSA输入、损失、更新与方法版本 | [模块A](docs/03_module_a.md) |
-| 63%意味着什么，能否说优于其他方法 | [100例结果](docs/04_librispeech100_results.md) |
-| RGE、DGWE、ZQ、CE、全帧、SSA的区别 | [方法与基线](docs/07_methods_and_baselines.md) |
-| 过期高亮、B/C关系、确认与错选 | [模块B/C](docs/05_modules_b_c.md) |
-| 数据、下载、运行命令与预算 | [复现与数据](docs/06_reproduction_and_data.md) |
-| 主张具体由哪份材料支持 | [证据与来源](docs/09_evidence_and_sources.md) |
-| 整句命中、WER、SNR、有效帧是什么意思 | [术语与计分](docs/10_glossary.md) |
-| 完整历史文档、旧协议和逐轮日志 | [来源归档目录](archive/INDEX.md) |
-
-![五方法结果](assets/five_method_results.png)
-
-图为原100例五方法统计的独立分析图。RGE未知保留为未知；次比较区间与原预登记规则见[结果说明](docs/04_librispeech100_results.md)。
-
-## 运行工程与文档版本
-
-GitHub当前版本整理为文档入口。原五方法执行代码、数据和统计仍在ModelScope；新ZQ工程位于其中的 `zq_attack_librispeech100/`，也可[下载独立包](https://modelscope.cn/datasets/myrtles/utlsablackbox/resolve/master/releases/zq_attack_librispeech100_20261207.tar.gz)。安装和六卡启动见[复现指南](docs/06_reproduction_and_data.md)。
-
-`docs/` 是截至本版的统一说明；`archive/` 保留各来源文档的阶段性快照。旧文中的“当前”、参数、预算与待办不自动延续到今天。早期 `manuscript.tex/PDF` 尚未整合100例结果，仅作为[历史草稿](archive/utlsa_acl2027/manuscript.tex)保留。
-
-源文件与归档副本的SHA、路径转换和遗漏原件说明见[source_manifest.json](source_manifest.json)。归档中的版本、检查点与种子数量不会增加独立实验样本数。
-
-本版包含11篇统一专题文档，以及341份来源Markdown和161份关联附件。校验脚本需要Python3.9及以上，仅使用标准库。
-
-```bash
-# 在这个文档仓库核对本地链接、来源摘要及小表的主计数；不调用模型。
-python3 scripts/check_docs.py
+```mermaid
+flowchart LR
+    A["A：受限音频定向迁移"] --> W["large-v3 实际转录"]
+    W --> B["B：智能体搜索、读取、引用"]
+    T["外部目录注记"] --> B
+    B --> C["C：阶段干预与防护边界"]
 ```
 
-本次整理未运行GPU、未重新生成音频、未更改已登记研究协议。原项目与ModelScope交付保持原有版本；GitHub替换以普通提交保留历史。
+## 阅读入口
+
+| 内容 | 文档 |
+|---|---|
+| 实验设置、四模型结果、代理与迁移差异、SNR 和费用 | [A 模块结果](docs/module_a_results.md) |
+| 同一 LibriSpeech 上的工具智能体、四格实验与机制干预 | [B/C 实验设计](docs/modules_b_c_design.md) |
+| 中心问题、模块关系、章节与贡献边界 | [研究主线](docs/research_narrative.md) |
+| 数据表、计分口径及本地复算 | [结果数据说明](results/README.md) |
+
+## 已观察到的结果
+
+三轮使用同一组 LibriSpeech dev-clean 的 100 个源—目标对。生成代理均为 base/small/medium，large-v3 在候选封存后独立评分。名义约束为 L∞ ε=0.05、每对每方法 1500 GPU 秒；完整成本及资源差异见 A 模块说明。
+
+| 执行轮次 | 方法 | large-v3 已知整句命中 | 未知 |
+|---|---|---:|---:|
+| round1 | UTLSA | 63/100 | 0 |
+| round1 | RGE 适配 | 1/100 | 1 |
+| round1 | DGWE 适配 | 1/100 | 0 |
+| round1 | CE-sum | 2/100 | 0 |
+| round1 | Full-frame | 38/100 | 0 |
+| round2 | UTLSA 批处理版 | **67/100** | 0 |
+| round2 | ZQ 适配 | 18/100 | 0 |
+| round3 | WWYPF 适配 | 9/100 | 2 |
+| round3 | ARO 适配 | 7/100 | 0 |
+| round3 | TimeShuffle 适配 | 3/100 | 0 |
+
+最值得承接的现象是：ZQ、ARO、TimeShuffle 的三代理同时命中分别为 99/100、81/100、98/100，但 large-v3 命中为 18/100、7/100、3/100；UTLSA 批处理版三代理同时命中为 8/100，large-v3 为 67/100。**代理解码成功并不充分保证迁移成功。**
+
+这些数字支持 UTLSA 在当前面板及执行条件下的较高定向迁移效果。三轮调度和完整配置不同，适配方法不等同于作者原系统；当前也不是同 SNR、不可察觉性或新目标独立确认的结论。两轮 UTLSA 分开保留，不合并分母。
+
+## B/C 将回答什么
+
+音频与文本共同进入级联智能体，智能体通过真实只读工具搜索、读取并引用记录。B 将比较纯音频、纯文本与联合条件的任务后果；C 将区分转录替换、检索容错、外部注记采用及确认策略的作用。
+
+A 的整句命中不预先计作 B 的任务命中。B/C 所需模型、提示、任务库和执行预算将在小样本开发后冻结；本仓库尚无新版 B/C 的模型结果。
+
+## 复查统计
+
+公开子集包含 4000 项正式原始转录及 token IDs、逐项评分、40 项方法×模型统计，以及候选和波形能量记录。所有执行轮次使用中性编号，数据字段经过限定导出。
+
+```bash
+python3 -B scripts/check_results.py
+```
+
+只需 Python 3.10+ 标准库，无需模型、GPU 或联网。脚本核对文件摘要，重算词元整句匹配、原串匹配、目标 WER 和三代理集合结果。完整来源与数据覆盖范围见 [provenance.json](results/provenance.json)。
+
+原始候选 WAV、模型权重和优化器状态不在此文档仓库。统计复算不能替代新的声学分析或完整优化重放。

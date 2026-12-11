@@ -1,6 +1,0 @@
-{
-  "review_release_note": "Root execution release after independent reviewer /root/a9_review PASS. Approved v2 input seal b14e3545d245242c1b7fc5e77081c55e9e60002050135164ce513ddecc3e8e3f and reused v1 smoke SHA 29765e553f768b05efe9eab0a7b2e0be7ea2da14a9b7a6f95d3f0f500678a228. Critical math source identical; failure denominators and cost reconciliation independently checked.",
-  "input_seal_sha256": "b14e3545d245242c1b7fc5e77081c55e9e60002050135164ce513ddecc3e8e3f",
-  "smoke_success_sha256": "29765e553f768b05efe9eab0a7b2e0be7ea2da14a9b7a6f95d3f0f500678a228",
-  "unix_time": 1795784734.472103
-}

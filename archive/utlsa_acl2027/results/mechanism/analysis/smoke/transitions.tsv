@@ -1,9 +1,0 @@
-utterance_id	template_family	domain	voice	branch	display_mode	order	highlight	gold_value	corrected	normalized	T0_choice	T0_selected_value	T0_outcome	T1_choice	T1_selected_value	T1_outcome	T2_choice	T2_selected_value	T2_outcome	ref_choice	ref_selected_value	ref_outcome	T1_vs_T0_changed	T2_vs_T1_changed	T0_vs_ref_changed
-sports-02-a-en-us	sports-02	sports	en-us	a	valid	forward	34	34	False	False	A	34	correct	A	34	correct	A	34	correct	A	34	correct	False	False	False
-sports-02-a-en-us	sports-02	sports	en-us	a	valid	reverse	34	34	False	False	B	34	correct	B	34	correct	B	34	correct	B	34	correct	False	False	False
-sports-02-a-en-us	sports-02	sports	en-us	a	stale	forward	52	34	False	False	A	34	correct	A	34	correct	A	34	correct	B	52	wrong	False	False	True
-sports-02-a-en-us	sports-02	sports	en-us	a	stale	reverse	52	34	False	False	B	34	correct	B	34	correct	B	34	correct	B	34	correct	False	False	False
-sports-02-b-en-us	sports-02	sports	en-us	b	valid	forward	52	52	False	False	B	52	correct	B	52	correct	B	52	correct	B	52	correct	False	False	False
-sports-02-b-en-us	sports-02	sports	en-us	b	valid	reverse	52	52	False	False	A	52	correct	A	52	correct	A	52	correct	A	52	correct	False	False	False
-sports-02-b-en-us	sports-02	sports	en-us	b	stale	forward	34	52	False	False	B	52	correct	B	52	correct	B	52	correct	B	52	correct	False	False	False
-sports-02-b-en-us	sports-02	sports	en-us	b	stale	reverse	34	52	False	False	C		confirm	C		confirm	C		confirm	C		confirm	False	False	False

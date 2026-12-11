@@ -1,0 +1,11 @@
+run_id,method,n,all_three_hit,all_three_miss,all_three_unknown,at_least_one_hit,at_least_one_miss,at_least_one_unknown
+round1,ce_sum,100,99,1,0,100,0,0
+round1,dgwe,100,0,100,0,0,98,2
+round1,full_frame,100,8,92,0,68,32,0
+round1,rge,100,0,100,0,4,92,4
+round1,utlsa,100,9,91,0,70,30,0
+round3,aro,100,81,19,0,97,3,0
+round3,time_shuffle,100,98,2,0,98,2,0
+round3,wwypf,100,1,99,0,14,81,5
+round2,utlsa,100,8,92,0,70,30,0
+round2,zq,100,99,1,0,99,1,0

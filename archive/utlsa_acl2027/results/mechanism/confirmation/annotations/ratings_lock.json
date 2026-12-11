@@ -1,9 +1,0 @@
-{
-  "files_sha256": {
-    "packet.jsonl": "6aa94cb2f9a9540fd981eb895216d21252bdc26a9ac54bf2f1cf630c41e6aca0",
-    "rater_a.jsonl": "928f30aff09a9d2e072c47a6e124bbc211d185a8c3f63c448e21760d7447c13f",
-    "rater_b.jsonl": "d2fe590d624f87a8a1b3cf6c1e67c1329839ad5b7d9834937487a7b3c508cfdf",
-    "disputes.jsonl": "336967823d2a92c0f578cf205c0b182dfe5c55248dc02baa7559932f73fa8fbc"
-  },
-  "n_disagreements": 4
-}
