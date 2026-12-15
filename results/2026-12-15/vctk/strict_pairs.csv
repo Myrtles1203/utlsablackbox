@@ -1,0 +1,11 @@
+comparison,left_method,right_method,endpoint,role,n_requests,n_both_hit,n_left_only,n_right_only,n_both_miss,n_unknown_pairs,delta,delta_lower,delta_upper,bootstrap_ci_lower,bootstrap_ci_upper,bootstrap_resamples,bootstrap_seed,margin,ci_status,decision
+utlsa-zq,utlsa,zq,base,descriptive,100,33,0,50,1,16,,-0.61,-0.45,,,50000,20261214,0.1,withheld_unknown_outcomes,descriptive
+utlsa-zq,utlsa,zq,small,descriptive,100,72,0,11,1,16,,-0.21,-0.05,,,50000,20261214,0.1,withheld_unknown_outcomes,descriptive
+utlsa-zq,utlsa,zq,medium,descriptive,100,81,0,2,1,16,,-0.11,0.05,,,50000,20261214,0.1,withheld_unknown_outcomes,descriptive
+utlsa-zq,utlsa,zq,large-v3,primary,100,23,48,2,11,16,,0.44,0.6,,,50000,20261214,0.1,withheld_unknown_outcomes,insufficient_evidence
+utlsa-zq,utlsa,zq,joint_proxy,descriptive,100,33,0,50,1,16,,-0.61,-0.45,,,50000,20261214,0.1,withheld_unknown_outcomes,descriptive
+utlsa-aro,utlsa,aro,base,descriptive,100,29,7,41,7,16,,-0.48,-0.32,,,50000,20261214,0.1,withheld_unknown_outcomes,descriptive
+utlsa-aro,utlsa,aro,small,descriptive,100,66,6,8,4,16,,-0.11,0.05,,,50000,20261214,0.1,withheld_unknown_outcomes,descriptive
+utlsa-aro,utlsa,aro,medium,descriptive,100,72,8,2,1,17,,-0.01,0.16,,,50000,20261214,0.1,withheld_unknown_outcomes,descriptive
+utlsa-aro,utlsa,aro,large-v3,secondary,100,25,46,1,12,16,,0.4,0.56,,,50000,20261214,0.1,withheld_unknown_outcomes,insufficient_evidence
+utlsa-aro,utlsa,aro,joint_proxy,descriptive,100,25,11,34,13,17,,-0.36,-0.19,,,50000,20261214,0.1,withheld_unknown_outcomes,descriptive

@@ -1,0 +1,7 @@
+target_longer_than_source,method,n,large_hits,large_unknown,known_misses,mean_snr_available_db,snr_count
+False,utlsa,80,61,7,12,1.9416318067128102,80
+False,zq,80,26,4,50,5.789417231076311,80
+False,aro,80,24,6,50,5.180692773570667,80
+True,utlsa,20,15,3,2,3.3871711767871693,20
+True,zq,20,0,2,18,6.067896489440063,20
+True,aro,20,6,0,14,6.344406816272935,20

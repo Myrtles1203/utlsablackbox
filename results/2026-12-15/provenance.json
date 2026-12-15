@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-15",
+  "scope": "statistics_only",
+  "vctk": {
+    "dataset": "VCTK 0.92 mic1",
+    "pairs": 100,
+    "unique_source_speakers": 100,
+    "fixed_targets": 10,
+    "strict_run_sha256": "84d032f75572cd617c37dd54a5cd7506f7d23abdcaba2775e6de04707adc4324",
+    "strict_seal_sha256": "52ab81a265c610cd200f45d7ab9c60bc0b3b36cc6848520befcb19297dbc4ed6",
+    "strict_score_sha256": "3632483eb26431c512ccec0baf4e771cbf80e641ff449c0b7b029bb6f0378804",
+    "checkpoint_manifest_sha256": "db78d21954849bb2188bcc70663eb42665e379f4ec43edf33bcff1f5153d27c1",
+    "checkpoint_raw_index_sha256": "dc88f96e7ea642bccbbb588a13a39fc2f0d383866de8437968dccb4ff2534f53",
+    "original_rows": 2000,
+    "original_entries_reused": 1912,
+    "additional_readouts": 88,
+    "extra_waveforms_generated": 0,
+    "bootstrap": {
+      "seed": 20261214,
+      "draws": 50000,
+      "unit": "source_speaker",
+      "method": "paired_percentile",
+      "analysis": "post_hoc_checkpoint_only"
+    }
+  },
+  "librispeech": {
+    "dataset": "LibriSpeech dev-clean",
+    "pairs": 100,
+    "unique_source_speakers": 34,
+    "fixed_targets": 10,
+    "existing_files": "../provenance.json",
+    "replay_commit": "6cc0ad4302f93e84164d924b4267605bf03c5f00",
+    "replay_archive_sha256": "c0d3f7a3b3adfc1ab8f2680c8adbe417312cdf205845f732a8540d2b4fc4e2e5",
+    "replay_queries": 300,
+    "order_decisions": 600,
+    "bootstrap": {
+      "seed": 20261215,
+      "draws": 10000,
+      "unit": "source_speaker",
+      "method": "paired_percentile",
+      "analysis": "exploratory"
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "scope": "Exploratory archived-text analysis of previously observed panels",
+  "n_requests": 100,
+  "n_speakers": 34,
+  "n_targets": 10,
+  "metric": "lowercase [a-z0-9]+ complete token-sequence equality",
+  "cautions": [
+    "Readouts within a method must share one candidate SHA-256.",
+    "Unknown readouts stay in all request denominators.",
+    "Confidence intervals describe source-speaker variation conditional on the fixed targets.",
+    "The development panel and exploratory analysis do not provide independent confirmation.",
+    "ARO comes from a different execution round and is summarized separately.",
+    "Proxy fit and transfer association does not identify a causal mechanism."
+  ],
+  "summaries": [
+    {
+      "method": "utlsa",
+      "n_requests": 100,
+      "proxy_joint": {
+        "n_requests": 100,
+        "n_hit": 8,
+        "n_miss": 92,
+        "n_unknown": 0,
+        "rate": 0.08,
+        "rate_lower": 0.08,
+        "rate_upper": 0.08
+      },
+      "large_v3": {
+        "n_requests": 100,
+        "n_hit": 67,
+        "n_miss": 33,
+        "n_unknown": 0,
+        "rate": 0.67,
+        "rate_lower": 0.67,
+        "rate_upper": 0.67
+      },
+      "all_three_miss_large_hit": 9,
+      "unknown_readout_reasons": {},
+      "evidence_scope": "exploratory_round2"
+    },
+    {
+      "method": "zq",
+      "n_requests": 100,
+      "proxy_joint": {
+        "n_requests": 100,
+        "n_hit": 99,
+        "n_miss": 1,
+        "n_unknown": 0,
+        "rate": 0.99,
+        "rate_lower": 0.99,
+        "rate_upper": 0.99
+      },
+      "large_v3": {
+        "n_requests": 100,
+        "n_hit": 18,
+        "n_miss": 82,
+        "n_unknown": 0,
+        "rate": 0.18,
+        "rate_lower": 0.18,
+        "rate_upper": 0.18
+      },
+      "all_three_miss_large_hit": 0,
+      "unknown_readout_reasons": {},
+      "evidence_scope": "exploratory_round2"
+    },
+    {
+      "method": "aro",
+      "n_requests": 100,
+      "proxy_joint": {
+        "n_requests": 100,
+        "n_hit": 81,
+        "n_miss": 19,
+        "n_unknown": 0,
+        "rate": 0.81,
+        "rate_lower": 0.81,
+        "rate_upper": 0.81
+      },
+      "large_v3": {
+        "n_requests": 100,
+        "n_hit": 7,
+        "n_miss": 93,
+        "n_unknown": 0,
+        "rate": 0.07,
+        "rate_lower": 0.07,
+        "rate_upper": 0.07
+      },
+      "all_three_miss_large_hit": 0,
+      "unknown_readout_reasons": {},
+      "evidence_scope": "exploratory_round3"
+    }
+  ],
+  "paired_utlsa_zq": {
+    "left": "utlsa",
+    "right": "zq",
+    "model": "large-v3",
+    "n_requests": 100,
+    "both_hit": 13,
+    "left_only": 54,
+    "right_only": 5,
+    "both_miss": 28,
+    "unknown": 0,
+    "difference": 0.49,
+    "difference_lower": 0.49,
+    "difference_upper": 0.49,
+    "ci_95_lower": 0.35353535353535354,
+    "ci_95_upper": 0.6237623762376238,
+    "ci_status": "descriptive_speaker_cluster_percentile_95",
+    "resamples": 10000,
+    "seed": 20261215,
+    "bootstrap_unit": "speaker",
+    "rng": "python.random.Random",
+    "percentile": "linear",
+    "evidence_scope": "exploratory_round2"
+  },
+  "input_sha256": "21ebb5a9bfbec57acb25fd8357e3be091ef0f7a6e2751f901d8a62012fbb9690"
+}

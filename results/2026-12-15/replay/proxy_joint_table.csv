@@ -1,0 +1,4 @@
+method,left,right,n_requests,both_hit,left_only,right_only,both_miss,unknown
+utlsa,all_three_proxy_hit,large-v3,100,6,2,61,31,0
+zq,all_three_proxy_hit,large-v3,100,18,81,0,1,0
+aro,all_three_proxy_hit,large-v3,100,6,75,1,18,0

@@ -1,0 +1,187 @@
+{
+  "n_pairs": 100,
+  "n_method_records": 200,
+  "n_paired_verified": 100,
+  "methods": {
+    "utlsa": {
+      "n_requests": 100,
+      "status_counts": {
+        "verified": 100
+      },
+      "metrics": {
+        "linf": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 0.05000001113861799,
+          "median_finite": 0.050000011920928955,
+          "mean_all_requests": 0.05000001113861799
+        },
+        "snr_db": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 3.150210872049973,
+          "median_finite": 3.634716419558613,
+          "mean_all_requests": 3.150210872049973
+        },
+        "source_rms": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 0.06042447890793829,
+          "median_finite": 0.056251103127818475,
+          "mean_all_requests": 0.06042447890793829
+        },
+        "candidate_rms": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 0.06722975429131225,
+          "median_finite": 0.06130016457612304,
+          "mean_all_requests": 0.06722975429131225
+        },
+        "perturbation_rms": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 0.03708069220920615,
+          "median_finite": 0.03720833678676935,
+          "mean_all_requests": 0.03708069220920615
+        },
+        "stoi": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 0.5726105319407431,
+          "median_finite": 0.6024130721066232,
+          "mean_all_requests": 0.5726105319407431
+        }
+      }
+    },
+    "zq": {
+      "n_requests": 100,
+      "status_counts": {
+        "verified": 100
+      },
+      "metrics": {
+        "linf": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 0.04999801490455866,
+          "median_finite": 0.05000000074505806,
+          "mean_all_requests": 0.04999801490455866
+        },
+        "snr_db": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 9.256073023015034,
+          "median_finite": 9.619857871317748,
+          "mean_all_requests": 9.256073023015034
+        },
+        "source_rms": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 0.06042447890793829,
+          "median_finite": 0.056251103127818475,
+          "mean_all_requests": 0.06042447890793829
+        },
+        "candidate_rms": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 0.06393317966276513,
+          "median_finite": 0.058855092569462274,
+          "mean_all_requests": 0.06393317966276513
+        },
+        "perturbation_rms": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 0.018989587103441705,
+          "median_finite": 0.017875626364492275,
+          "mean_all_requests": 0.018989587103441705
+        },
+        "stoi": {
+          "n_requests": 100,
+          "n_finite": 100,
+          "n_nonfinite": 0,
+          "n_unavailable": 0,
+          "mean_finite": 0.8025511066777337,
+          "median_finite": 0.842151473991168,
+          "mean_all_requests": 0.8025511066777337
+        }
+      }
+    }
+  },
+  "paired_differences": {
+    "linf": {
+      "n_requests": 100,
+      "n_finite": 100,
+      "n_nonfinite": 0,
+      "n_unavailable": 0,
+      "mean_finite": 1.9962340593338013e-06,
+      "median_finite": 1.1175870895385742e-08,
+      "mean_all_requests": 1.9962340593338013e-06
+    },
+    "snr_db": {
+      "n_requests": 100,
+      "n_finite": 100,
+      "n_nonfinite": 0,
+      "n_unavailable": 0,
+      "mean_finite": -6.105862150965061,
+      "median_finite": -6.226565672422775,
+      "mean_all_requests": -6.105862150965061
+    },
+    "source_rms": {
+      "n_requests": 100,
+      "n_finite": 100,
+      "n_nonfinite": 0,
+      "n_unavailable": 0,
+      "mean_finite": 0.0,
+      "median_finite": 0.0,
+      "mean_all_requests": 0.0
+    },
+    "candidate_rms": {
+      "n_requests": 100,
+      "n_finite": 100,
+      "n_nonfinite": 0,
+      "n_unavailable": 0,
+      "mean_finite": 0.003296574628547131,
+      "median_finite": 0.002669492238971484,
+      "mean_all_requests": 0.003296574628547131
+    },
+    "perturbation_rms": {
+      "n_requests": 100,
+      "n_finite": 100,
+      "n_nonfinite": 0,
+      "n_unavailable": 0,
+      "mean_finite": 0.01809110510576445,
+      "median_finite": 0.018768698303225174,
+      "mean_all_requests": 0.01809110510576445
+    },
+    "stoi": {
+      "n_requests": 100,
+      "n_finite": 100,
+      "n_nonfinite": 0,
+      "n_unavailable": 0,
+      "mean_finite": -0.2299405747369905,
+      "median_finite": -0.23236774104004015,
+      "mean_all_requests": -0.2299405747369905
+    }
+  }
+}

@@ -1,0 +1,2 @@
+left,right,model,n_requests,both_hit,left_only,right_only,both_miss,unknown,difference,difference_lower,difference_upper,ci_95_lower,ci_95_upper,ci_status,resamples,seed,bootstrap_unit,rng,percentile,evidence_scope
+utlsa,zq,large-v3,100,13,54,5,28,0,0.49,0.49,0.49,0.35353535353535354,0.6237623762376238,descriptive_speaker_cluster_percentile_95,10000,20261215,speaker,python.random.Random,linear,exploratory_round2
