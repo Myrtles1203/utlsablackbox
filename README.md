@@ -1,5 +1,7 @@
 # UTLSA 音频定向转录研究
 
+**2026-12-16 更新**　[三项消融实验的详细设置](docs/ablation_design.md) · 六个对照条件、配对统计与判定规则。第一轮历史差异仅支持配置比较，单代理对照仍待补齐。
+
 **2026-12-15 更新**　[结果与证据边界](docs/evidence_summary.md) · [完整统计归档](results/2026-12-15/README.md) · [跨数据集 CSV](results/2026-12-15/comparison.csv) · [当前研究方案](docs/research_plan_method_focus.md)
 
 **在两套各 100 个请求的英语语音面板上，UTLSA 在 Whisper large-v3 上的整句命中率均高于本研究的 ZQ 适配版。** LibriSpeech 同轮比较相差 49 个百分点，VCTK 预算内检查点补评相差 54 个百分点。两组比较中，UTLSA 的平均信噪比也更低。当前证据能说明这两批请求上的迁移表现和质量代价，尚不能确定相同音质下的差距。

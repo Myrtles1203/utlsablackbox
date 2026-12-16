@@ -2,7 +2,8 @@
   "schema": 1,
   "files": {
     ".gitignore": "a444b77aebfa5aabecc035753d5a2ae7ba003265ad261b625fced3af7d35cf80",
-    "README.md": "d5a68d2598e697dc7704971a3a6ec13e4439ec12eea9b8ff469b42070e6302b4",
+    "README.md": "e12ce34b38682497ac71c2692d21ca510dd4d493f55195a85465979cb6a272d0",
+    "docs/ablation_design.md": "eb8e987927ec04e8abbf2ea6937815fbdc2ea590bd49867c21930d6cdbb6e547",
     "docs/earlier_evidence.md": "edb8bcd01b3c92d3e12426d510a4ab46de343138d4c261f285e3708e9323366d",
     "docs/evidence_summary.md": "6cbb0ffec01086f09cbc62eaa02732efbc448ebca617ef37bab3ebda33b1365f",
     "docs/module_a_results.md": "df21f0f42f7ff46cba08df77d77722c8cdf5cc5f3c853951249d3f5433879909",
