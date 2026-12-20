@@ -1,0 +1,25 @@
+{
+  "panel": "LibriSpeech dev-clean round2, exploratory",
+  "sha256": {
+    "results/inputs.json": "8c7750d2ba3602a99899319cb449bfea31133b2396a84e3a66685d93306eb589",
+    "results/raw_readouts.jsonl": "93ebf1e72d00ee44162b7634f001011b15a8dc82a491ff0d2d7e004f7a657e41"
+  },
+  "overall": {
+    "n": 100,
+    "utlsa": 67,
+    "zq": 18,
+    "difference_pp": 49.0
+  },
+  "leave_one_out": {
+    "target_id": {
+      "n_groups": 10,
+      "minimum_pp": 45.55555555555556,
+      "maximum_pp": 56.666666666666664
+    },
+    "speaker_id": {
+      "n_groups": 34,
+      "minimum_pp": 47.422680412371136,
+      "maximum_pp": 52.04081632653061
+    }
+  }
+}

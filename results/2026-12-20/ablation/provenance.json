@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "study": "VCTK100 ablation",
+  "completed": "2026-12-20",
+  "reused": "results/2026-12-19/outcomes.csv",
+  "main_utlsa_readouts": 400,
+  "new_readouts": 2000,
+  "new_candidates": 500,
+  "all_large_v3_known": true,
+  "resources": {
+    "utc": "2026-12-20T11:58:10.660291+00:00",
+    "prior_gpu_h": 0.0,
+    "extra_gpu_h": 208.15121443755098,
+    "total_gpu_h": 208.15121443755098,
+    "cap_gpu_h": 260.0,
+    "smoke_gpu_h": 0.11892691519525316,
+    "available_h": 51.848785562449024
+  },
+  "source_analysis_sha256": {
+    "audit.json": "e9628758af04a6cae7a4778b251bf0953e718df7561ac151ad0ca3aedc953d79",
+    "controls.json": "82ed056e9d9e0d8dbeb30830164f3f929edefa2ab357cf230c03fde80e268199",
+    "main_audit.json": "00eb24aac7c07063fe66270448c4c2880034fcfa439262aeb6193201e1e8a5cf",
+    "main_comparisons.csv": "b566fc996126e8bea87fb4f25f8a172ab17531a2c8970154d306eb82346cc407",
+    "main_model_metrics.csv": "160be63b67cabb753eb3ba064ddbcc1b2ebeb12c47114f7f3d0dda2c6ea4857e",
+    "main_per_pair.csv": "8d3b19cfdbdbd60200a4e1eaa54d9cc61aa0c4a309e1681322001caa07fc85ce",
+    "main_proxy_joint.csv": "21927cb2ec52d3a4ba62001bde947061e66a65767d137fe0e2708286c9fdf5d9",
+    "main_results.csv": "1ce2dc453dc67f3e8c318475834b7232cbddee7355b126a90df1e60a15e191a1",
+    "main_results.md": "cfd303fa5677a1d8d88d77009023fb5402df453b882847c75d2076686952af5a",
+    "main_summary.json": "9017f6234b9ad22d2f41d1b6491454ca94a6d56b82bf469e2e8141c069cf6c2d"
+  },
+  "underlying_audit": {
+    "bootstrap_resamples": 50000,
+    "bootstrap_seed": 20261216,
+    "implementation_sha256": "f0a2ee2b690261f4398e95025a8581c5fdd016c70b7095fcf83a1c713c52e83d",
+    "n_algorithm_failure_outcomes": 0,
+    "n_candidates": 600,
+    "n_pairs": 100,
+    "n_scoring_rows": 2400,
+    "n_unknown_outcomes": 2,
+    "offline_cpu_only": true,
+    "outputs": {
+      "main_comparisons.csv": "b566fc996126e8bea87fb4f25f8a172ab17531a2c8970154d306eb82346cc407",
+      "main_model_metrics.csv": "160be63b67cabb753eb3ba064ddbcc1b2ebeb12c47114f7f3d0dda2c6ea4857e",
+      "main_per_pair.csv": "8d3b19cfdbdbd60200a4e1eaa54d9cc61aa0c4a309e1681322001caa07fc85ce",
+      "main_proxy_joint.csv": "21927cb2ec52d3a4ba62001bde947061e66a65767d137fe0e2708286c9fdf5d9",
+      "main_results.csv": "1ce2dc453dc67f3e8c318475834b7232cbddee7355b126a90df1e60a15e191a1",
+      "main_results.md": "cfd303fa5677a1d8d88d77009023fb5402df453b882847c75d2076686952af5a",
+      "main_summary.json": "9017f6234b9ad22d2f41d1b6491454ca94a6d56b82bf469e2e8141c069cf6c2d"
+    },
+    "sources": {
+      "LOCK.sha256": "3e6eac57af22c4ba53bd8b27526d3809c8151bd2156ece629868604ae4388048",
+      "REUSE.json": "4c63d224c870f6988540fc37c278ab40ad610e49d04e8682f0ec6d7b646523d0",
+      "analysis/audit.json": "e9628758af04a6cae7a4778b251bf0953e718df7561ac151ad0ca3aedc953d79",
+      "candidate_seal.json": "936ad2c44db1d64d9b5368891431b97a7ba40a873f8c5fa1f2164d9972e8dd05",
+      "inputs.json": "04fe4bd26b3771217c3f0ffc77f04ead30ab6b1b2f7f84d07689203d91b3f5a7",
+      "reference/utlsa.json": "c771c62971f6e3e10ce2d8f2dcdf95951043d7767f12148552f5c1045ce606c9",
+      "run_plan.json": "1a6a1d2b6b54a923bc73c5563cc997f94ce8ffc76a1221a044e0d98a67982919",
+      "scoring/rows.jsonl": "b4e10a5132d2a21a55dc552b19052de2cb16e8a3f61bdd4164be252547a9c8c2"
+    },
+    "status": "PASS"
+  },
+  "public_transform": "UTF-8, LF. Removed transcript, reference and original speaker ID from main_per_pair.csv. The source speaker sort order is retained. Public derivatives are hashed in PACKAGE_SHA256.json."
+}

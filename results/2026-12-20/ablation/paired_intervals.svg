@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 376" width="1040" height="376" role="img" aria-labelledby="title description">
+<title id="title">VCTK100 ablations, UTLSA minus comparator</title>
+<desc id="description">Paired large-v3 hit rate differences in percentage points. The adjusted interval for the full-frame comparison includes zero.</desc>
+<rect width="1040" height="376" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="24" y="36" font-size="24" fill="#102f46" font-weight="700" text-anchor="start">VCTK100   /   Paired ablation results</text>
+<text x="24" y="64" font-size="16" fill="#425a70" font-weight="400" text-anchor="start">UTLSA minus comparator on held-out Whisper large-v3, in percentage points</text>
+<text x="25" y="106" font-size="15" fill="#425a70" font-weight="700" text-anchor="start">Comparator</text>
+<text x="814" y="106" font-size="15" fill="#425a70" font-weight="700" text-anchor="middle">Gap</text>
+<text x="942" y="106" font-size="15" fill="#425a70" font-weight="700" text-anchor="middle">98.33% CI</text>
+<rect x="14" y="181" width="1012" height="58" rx="4" fill="#fdf5ef"/>
+<line x1="276.0" y1="118" x2="276.0" y2="306" stroke="#425a70" stroke-width="1.8"/>
+<text x="276.0" y="106" font-size="15" fill="#425a70" font-weight="400" text-anchor="middle">0</text>
+<line x1="381.0" y1="118" x2="381.0" y2="306" stroke="#d7e2eb" stroke-width="1.2"/>
+<text x="381.0" y="106" font-size="15" fill="#425a70" font-weight="400" text-anchor="middle">20</text>
+<line x1="486.0" y1="118" x2="486.0" y2="306" stroke="#d7e2eb" stroke-width="1.2"/>
+<text x="486.0" y="106" font-size="15" fill="#425a70" font-weight="400" text-anchor="middle">40</text>
+<line x1="591.0" y1="118" x2="591.0" y2="306" stroke="#d7e2eb" stroke-width="1.2"/>
+<text x="591.0" y="106" font-size="15" fill="#425a70" font-weight="400" text-anchor="middle">60</text>
+<line x1="696.0" y1="118" x2="696.0" y2="306" stroke="#d7e2eb" stroke-width="1.2"/>
+<text x="696.0" y="106" font-size="15" fill="#425a70" font-weight="400" text-anchor="middle">80</text>
+<text x="24" y="154" font-size="15" fill="#006b79" font-weight="700" text-anchor="start">H1</text>
+<text x="62" y="154" font-size="17" fill="#102f46" font-weight="600" text-anchor="start">CE-sum</text>
+<line x1="633.0" y1="148" x2="743.25" y2="148" stroke="#006b79" stroke-width="2.5"/>
+<line x1="633.0" y1="139" x2="633.0" y2="157" stroke="#006b79" stroke-width="2.5"/>
+<line x1="743.25" y1="139" x2="743.25" y2="157" stroke="#006b79" stroke-width="2.5"/>
+<line x1="643.5" y1="148" x2="732.75" y2="148" stroke="#006b79" stroke-width="7"/>
+<circle cx="690.75" cy="148" r="7.5" fill="#006b79" stroke="#ffffff" stroke-width="2"/>
+<text x="814" y="154" font-size="17" fill="#006b79" font-weight="700" text-anchor="middle">+79</text>
+<text x="942" y="154" font-size="16" fill="#102f46" font-weight="400" text-anchor="middle">[68, 89]</text>
+<text x="24" y="216" font-size="15" fill="#a34713" font-weight="700" text-anchor="start">H2</text>
+<text x="62" y="216" font-size="17" fill="#102f46" font-weight="600" text-anchor="start">Full-frame</text>
+<line x1="276.0" y1="210" x2="354.75" y2="210" stroke="#a34713" stroke-width="2.5"/>
+<line x1="276.0" y1="201" x2="276.0" y2="219" stroke="#a34713" stroke-width="2.5"/>
+<line x1="354.75" y1="201" x2="354.75" y2="219" stroke="#a34713" stroke-width="2.5"/>
+<line x1="281.25" y1="210" x2="349.5" y2="210" stroke="#a34713" stroke-width="7"/>
+<circle cx="312.75" cy="210" r="7.5" fill="#a34713" stroke="#ffffff" stroke-width="2"/>
+<text x="814" y="216" font-size="17" fill="#a34713" font-weight="700" text-anchor="middle">+7</text>
+<text x="942" y="216" font-size="16" fill="#102f46" font-weight="400" text-anchor="middle">[0, 15]</text>
+<text x="24" y="278" font-size="15" fill="#006b79" font-weight="700" text-anchor="start">H3</text>
+<text x="62" y="278" font-size="17" fill="#102f46" font-weight="600" text-anchor="start">Single-proxy mean</text>
+<line x1="342.5" y1="272" x2="424.75" y2="272" stroke="#006b79" stroke-width="2.5"/>
+<line x1="342.5" y1="263" x2="342.5" y2="281" stroke="#006b79" stroke-width="2.5"/>
+<line x1="424.75" y1="263" x2="424.75" y2="281" stroke="#006b79" stroke-width="2.5"/>
+<line x1="349.5" y1="272" x2="417.75" y2="272" stroke="#006b79" stroke-width="7"/>
+<circle cx="382.75" cy="272" r="7.5" fill="#006b79" stroke="#ffffff" stroke-width="2"/>
+<text x="814" y="278" font-size="17" fill="#006b79" font-weight="700" text-anchor="middle">+20.33</text>
+<text x="942" y="278" font-size="16" fill="#102f46" font-weight="400" text-anchor="middle">[12.67, 28.33]</text>
+<line x1="22" y1="313" x2="1018" y2="313" stroke="#cbdae6" stroke-width="1.2"/>
+<line x1="27" y1="344" x2="73" y2="344" stroke="#006b79" stroke-width="7"/>
+<text x="87" y="349" font-size="15" fill="#425a70" font-weight="400" text-anchor="start">95% descriptive CI</text>
+<line x1="313" y1="344" x2="359" y2="344" stroke="#006b79" stroke-width="2.5"/>
+<line x1="313" y1="337" x2="313" y2="351" stroke="#006b79" stroke-width="2.5"/>
+<line x1="359" y1="337" x2="359" y2="351" stroke="#006b79" stroke-width="2.5"/>
+<text x="374" y="349" font-size="15" fill="#425a70" font-weight="400" text-anchor="start">98.33% adjusted CI</text>
+<text x="1014" y="349" font-size="15" fill="#425a70" font-weight="400" text-anchor="end">100 speakers  /  50,000 resamples</text>
+</g></svg>

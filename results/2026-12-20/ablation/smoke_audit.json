@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "split": "smoke",
+  "lock": "efd59d1614b3766baed47c59a2a72d0cd21a9c56556e91aad2b3498339247773",
+  "offline_cpu_only": true,
+  "n_pairs": 4,
+  "n_candidates": 24,
+  "n_scoring_rows": 96,
+  "candidate_statuses": {
+    "ok": 24
+  },
+  "n_truncated_readouts": 0,
+  "n_inclusive_late": 0,
+  "inputs_sha256": "2d13bed757ffed64e37695339b1354a88003a4b4d68b1dfe8a8c7b353637f17a",
+  "seal_sha256": "dbd4f7c62a6e244f150d60b8abce618da595c3722ea6428964b332c651ce75ab",
+  "scores_sha256": "cee3c9ccaa9982589ca94a0f14e4942824488c153107a90baf8d04ff006eb570",
+  "implementation_sha256": "fac6551fef88bde1fe0a9836994d9129b97a8dba6162ee171560cec76b33c060"
+}

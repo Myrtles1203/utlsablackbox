@@ -1,0 +1,9 @@
+{
+ "incomplete_accounting": false,
+ "known_failed_jobs": [],
+ "n_exit_receipts": 5,
+ "n_jobs": 5,
+ "recorded_process_gpu_hours": 0.10002216557661692,
+ "unknown_jobs": [],
+ "worker_timer_fallbacks": []
+}

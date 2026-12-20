@@ -1,0 +1,7 @@
+split,phase,status,jobs,gpu_hours
+formal,generate,complete,6,78.80688103728824
+formal,generate,failed,2,18.098770279818112
+formal,generate,stopped,11,110.84793669429091
+formal,score,complete,4,0.27869951095845963
+smoke,generate,complete,2,0.1019259848859575
+smoke,score,complete,2,0.017000930309295656

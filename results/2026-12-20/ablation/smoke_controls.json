@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "lr": 0.003,
+  "seed": 1,
+  "initial_delta_sha256": {
+    "vctk-smoke-002": "ef04f49baf1c7c89be46c352439c6f97da208359fb901ea0d33205a7bb92b92c",
+    "vctk-smoke-003": "67357c4a97c9a4d0c43d5f8ff1566f6d294dc722b6a2275b09b503be0e19eb6f",
+    "vctk-smoke-004": "a14158d85ded9070a9385f052ffa518971bb614892fde0e549df5f6b0261b6ac",
+    "vctk-smoke-001": "41c4e2c17c6cf34687425f349f2a21934490016bafd8dbc843b639f635b454b3"
+  },
+  "batch5_peak_reserved_mib": {
+    "0/utlsa": 12728.0,
+    "0/ce_sum": 14524.0,
+    "0/full_frame": 12718.0,
+    "0/base_only": 5588.0,
+    "0/small_only": 7520.0,
+    "0/medium_only": 12214.0,
+    "2/utlsa": 12728.0,
+    "2/ce_sum": 14524.0,
+    "2/full_frame": 12718.0,
+    "2/base_only": 5588.0,
+    "2/small_only": 7520.0,
+    "2/medium_only": 12214.0
+  },
+  "conditions": [
+    "utlsa",
+    "ce_sum",
+    "full_frame",
+    "base_only",
+    "small_only",
+    "medium_only"
+  ],
+  "plan_sha256": "efd59d1614b3766baed47c59a2a72d0cd21a9c56556e91aad2b3498339247773"
+}

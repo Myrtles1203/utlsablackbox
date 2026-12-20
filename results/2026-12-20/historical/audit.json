@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "archived readouts only",
+  "seed": 20261216,
+  "resamples": 50000,
+  "interval": "exploratory speaker cluster percentile 95%, complete pairs if no unknown",
+  "lib_raw_rows": 4000,
+  "vctk_raw_rows": 2000,
+  "vctk_replayed_rows": 88,
+  "counts_checked": 16,
+  "inputs_sha256": {
+    "results/inputs.json": "8c7750d2ba3602a99899319cb449bfea31133b2396a84e3a66685d93306eb589",
+    "source-vctk/formal/inputs.json": "04fe4bd26b3771217c3f0ffc77f04ead30ab6b1b2f7f84d07689203d91b3f5a7",
+    "results/formal_outcomes.csv": "7a300201460c26675e7fa2d2d0eaad0f52bcf214a083bfedea42dce0c14382ba",
+    "results/2026-12-15/vctk/outcomes.csv": "b1c15eba5550708fbad7f38713cb6b792e3ec1b8d622bce1b5ad9487948a0693",
+    "source-vctk/timeout_replay_v1/analysis/per_pair.csv": "8f031dcff12c31f9084ae95e7f21e9d318d4b1a49ef29782a271857511ac1867",
+    "source-vctk/formal/analysis/per_pair.csv": "09bf40e821e4ff419736662448a8ae31a1c5299fa6e72ebdb30ab00e5833c3e9",
+    "results/2026-12-15/comparison.csv": "e66fa09afa596260ae32a0bc5060b5e62e57b114c7218241548caa12edf71cbd"
+  },
+  "numpy": "2.5.2"
+}

@@ -1,0 +1,9 @@
+scope,comparison,left_method,right_method,endpoint,preregistered_role,inference,decision,n_requests,n_both_hit,n_left_only,n_right_only,n_both_miss,n_unknown_pairs,delta,delta_lower,delta_upper,bootstrap_ci_lower,bootstrap_ci_upper,bootstrap_resamples,bootstrap_seed,ci_status
+checkpoint,utlsa-zq,utlsa,zq,large-v3,primary,exploratory,exploratory_only,100,26,57,3,14,0,0.54,0.54,0.54,0.43,0.65,50000,20261214,exploratory_speaker_cluster_percentile_95
+checkpoint,utlsa-aro,utlsa,aro,large-v3,secondary,exploratory,exploratory_only,100,30,53,1,16,0,0.52,0.52,0.52,0.42,0.62,50000,20261214,exploratory_speaker_cluster_percentile_95
+checkpoint,utlsa-rge,utlsa,rge,large-v3,none,exploratory,exploratory_only,100,3,80,0,17,0,0.8,0.8,0.8,0.72,0.88,50000,20261214,exploratory_speaker_cluster_percentile_95
+checkpoint,utlsa-dgwe,utlsa,dgwe,large-v3,none,exploratory,exploratory_only,100,4,79,0,17,0,0.79,0.79,0.79,0.71,0.87,50000,20261214,exploratory_speaker_cluster_percentile_95
+checkpoint,utlsa-ce_sum,utlsa,ce_sum,large-v3,none,exploratory,exploratory_only,100,3,80,0,17,0,0.8,0.8,0.8,0.72,0.88,50000,20261214,exploratory_speaker_cluster_percentile_95
+checkpoint,utlsa-full_frame,utlsa,full_frame,large-v3,none,exploratory,exploratory_only,100,77,6,3,14,0,0.03,0.03,0.03,-0.03,0.09,50000,20261214,exploratory_speaker_cluster_percentile_95
+checkpoint,utlsa-wwypf,utlsa,wwypf,large-v3,none,exploratory,exploratory_only,100,14,69,2,15,0,0.67,0.67,0.67,0.57,0.77,50000,20261214,exploratory_speaker_cluster_percentile_95
+checkpoint,utlsa-time_shuffle,utlsa,time_shuffle,large-v3,none,exploratory,exploratory_only,100,14,69,0,17,0,0.69,0.69,0.69,0.6,0.78,50000,20261214,exploratory_speaker_cluster_percentile_95
