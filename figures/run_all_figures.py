@@ -1,5 +1,5 @@
 """
-Run all 5 publication figure scripts in sequence.
+Run all 9 publication figure scripts in sequence.
 """
 from __future__ import annotations
 
@@ -13,6 +13,10 @@ SCRIPTS = [
     "fig3_per_target_heatmap.py",
     "fig4_quality_vs_transfer_tradeoff.py",
     "fig5_downstream_agent_cascade.py",
+    "fig6_vctk_ablation.py",
+    "fig7_capacity_and_concordance.py",
+    "fig8_steps_efficiency.py",
+    "fig9_sensitivity_and_duration.py",
 ]
 
 
