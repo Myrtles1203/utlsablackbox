@@ -1,0 +1,44 @@
+{
+  "source": "https://www.modelscope.cn/datasets/myrtles/utlsablackbox",
+  "revision": "4606b1b974f9276c912239bb17acae11d0d95b21",
+  "directory": "experiments/vctk100_20261219",
+  "source_sha256": {
+    "README.md": "9d32f0f590e45b8852e0a46e42ce9555e8105ecffc8e9a9e13e8ea62583baa04",
+    "analysis/audit.json": "bdd387958bea426666feab6b232c589ab51600595b75259a0690196b4f1c2e6f",
+    "analysis/candidate_metrics.csv": "0f642705942bbaa36047003055cd0fef4dbfd96d0a6e55b1b78d90eba71d6962",
+    "analysis/joint_proxy.csv": "0e7e89666f7ad38c49d01e32a1c7bf366fc6281f12c0064f1d120a6f994b62b2",
+    "analysis/ledger.json": "07fe66030dabf8338004bc47c3cd1896e5df41d235f91d83e79ac92bc4fa830e",
+    "analysis/main_audit.json": "6cb913ed64c57a2dfc6c06d585c4d100777efbb1e837137fbb59e30280e1c155",
+    "analysis/main_comparisons.csv": "099735eb86be805ecf41087c982557bd04aaaf5a1f175b0518e6a96fb40021f3",
+    "analysis/main_provenance.csv": "2b9298cc051799e4781c58b3042d74459a61c2a979c8775654ff8666c7473dc3",
+    "analysis/main_results.csv": "277c3b4c240264b19eb4e31029b39e746bdda39d988f65327b50038ce213d88a",
+    "analysis/main_results.md": "184d31a9dd06f0309832557124500f18251d5e5506e9c71560510e5aa0ab39c5",
+    "analysis/main_summary.json": "539d088b98689ea0373651273b6e8c20c440a19b104d079fa3ebc60f1d520c49",
+    "analysis/method_model.csv": "5c25c492d6aaefd4dc60449b9dfa80382cf0a230ca7d2d8f9c1d0aef294e6269",
+    "analysis/scoring_run.json": "d5657064020775d0ac73ce8be97e4538e6b9d2ca6d64dbfde1995b919829cab6",
+    "audit_bundle.zip": "5d19c62b6e746a9356383c8a196089f11e46759028c842bb5737c387c5991a3c"
+  },
+  "scope": "checkpoint",
+  "verification": {
+    "status": "PASS",
+    "files": 504,
+    "inputs": 477,
+    "candidates": 900,
+    "additional_readouts": 2400,
+    "prior_readouts_with_controls": 2000,
+    "supplemental_readouts": 88,
+    "checkpoint_outcomes": 4400,
+    "gpu_hours": 375.956715
+  },
+  "original_readouts_checked_against": "results/2026-12-15/vctk/outcomes.csv",
+  "gpu_hours": {
+    "prior_gpu_h": 125.1220783267974,
+    "extra_gpu_h": 250.83463632702828,
+    "total_gpu_h": 375.95671465382566,
+    "cap_gpu_h": 400
+  },
+  "extension_jobs": 61,
+  "seconds_per_request": 1500,
+  "linf_budget": 0.05,
+  "bootstrap": "Paired by source speaker, ordered by speaker_order, NumPy default_rng, 50000 replicates, percentile 95%, seed 20261214, no multiplicity adjustment."
+}
