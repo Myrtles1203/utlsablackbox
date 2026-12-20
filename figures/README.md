@@ -1,26 +1,70 @@
-# UTLSA 论文数据图目录与说明（`figures/`）
+# UTLSA 论文数据图目录与分析说明（`figures/`）
 
 本目录汇总 UTLSA 论文的 **9 套出版级矢量数据图（PDF）与对应 Python 绘图脚本**，统一遵循 `figures4papers` 风格（语义蓝/红/绿/中性配色、去顶右边框、黑白打印友好的描边与纹理、内嵌矢量字体 `pdf.fonttype=42`）。
 
 ---
 
-## 一、各图简介与论文对应位置
+## 一、各图索引与论文对应位置
 
-| 编号 | 文件（PDF / 脚本） | 对应论文章节 | 图表内容简介 |
+| 编号 | 文件（PDF / 脚本） | 对应论文章节 | 图表主题 |
 |---|---|---|---|
-| **Fig. 1** | `fig1_main_nine_methods.{pdf,py}` | §5.1 / §5.3 主结果 | **双语料九方法主结果对比**：并排展示 LibriSpeech100 与 VCTK100 上全部 9 种方法在留出 `Whisper large-v3` 上的整句命中率，按表征对齐、解码器/外部基线、无梯度基线语义着色，并保留 unknown 虚线逻辑上界。 |
-| **Fig. 2** | `fig2_proxy_vs_transfer_reversal.{pdf,py}` | §1.2 / §5.2 引言与反转 | **代理过拟合 vs 留出迁移反转图**：双语料方向箭头图，直观对比三代理联合命中（`base & small & medium`）→ `large-v3` 命中率的剧烈反转（CE/ZQ/ARO/TS 断崖下滑 vs UTLSA/Full-frame 跨模型跃升）。 |
-| **Fig. 3** | `fig3_per_target_heatmap.{pdf,py}` | §5.4 目标异质性 | **20 个固定目标组逐目标热力图**：读取 `../results/2026-12-15/target_groups.csv`，展示 LibriSpeech（8 胜 1 平 1 负）与 VCTK（9 胜 1 负）上 UTLSA vs ZQ 的逐目标命中与差值 Δ，坦诚呈现 `LS-T01` 与 `VT-T06` 反例。 |
-| **Fig. 4** | `fig4_quality_vs_transfer_tradeoff.{pdf,py}` | §5.5 音质与代价 | **音质–迁移率双面板分析**：(a) 9 方法双语料平均 SNR vs `large-v3` 命中率分布（同方法虚线连接）；(b) 读取 `../results/2026-12-15/replay/quality_pairs.csv`，展示 LibriSpeech100 全部 100 对 UTLSA vs ZQ 的逐对 SNR × STOI 分布与均值准星。 |
-| **Fig. 5** | `fig5_downstream_agent_cascade.{pdf,py}` | §7 只读引文应用 | **只读引文智能体传导与防护边界**：(a) `Qwen2.5-7B-Instruct` 5 阶段传导折线（ASR 命中 → 检索 → 读取 → 错引 → 一致性检查后错引）；(b) 最终结局 100% 堆叠柱图（正确引用 / 目标错引 / 转确认）。 |
-| **Fig. 6** | `fig6_vctk_ablation.{pdf,py}` | §6 六条件消融 | **VCTK100 同学习率消融与配对森林图**：(a) 同 `lr=0.003` 下六条件 `large-v3` 命中率与平均目标 WER 柱状图（附单代理均值 62.7% 虚线）；(b) H1/H2/H3 主假设与三单代理辅助对比的配对增益森林图（含 95% CI、Bonferroni 98.33% 校正须线与 +10 pp 门槛线）。 |
-| **Fig. 7** | `fig7_capacity_and_concordance.{pdf,py}` | §1 / §5.2 / §6.3 机制 | **四模型容量缩放曲线 + 候选交叉四格图**：(a) 对比 `base→small→medium→large-v3` 曲线形态（CE/ZQ 平顶悬崖 vs UTLSA 与 `Base-only` 紧贴干净目标对照随容量爬升）；(b) 100 条请求在代理与留出模型上的 4 类交叉分解（双中、隐性迁移、仅代理过拟合、双未中）。 |
-| **Fig. 8** | `fig8_steps_efficiency.{pdf,py}` | §6.3 H3 算力效率 | **同预算优化步数 vs 迁移率效率图**：在相同 1,500 GPU 秒预算下，对数步数横轴展示 UTLSA 仅用 `Base-only` 1/13.4 的步数（2,829 vs 37,888）即取得 +33 pp 更高迁移率，位于左上角最优前沿。 |
-| **Fig. 9** | `fig9_sensitivity_and_duration.{pdf,py}` | §5.4 / §6.4 / 附录 F | **留一目标稳健性 + 源/目标时长分层图**：(a) 逐一剔除 10 个固定目标后的差值波动窄带（高亮反例目标 `VT-T06` / `LS-T01`）；(b) VCTK 消融按 `target_longer`（N=20）与 `source ≥ target`（N=80）分组的命中率对比。 |
+| **Fig. 1** | `fig1_main_nine_methods.{pdf,py}` | §5.1 / §5.3 主结果 | 双语料九方法主结果对比（LibriSpeech100 & VCTK100） |
+| **Fig. 2** | `fig2_proxy_vs_transfer_reversal.{pdf,py}` | §1.2 / §5.2 引言与反转 | 三代理联合命中 vs 留出 `large-v3` 迁移排名反转 |
+| **Fig. 3** | `fig3_per_target_heatmap.{pdf,py}` | §5.4 目标异质性 | 20 个固定目标组逐目标命中热力图（UTLSA vs ZQ） |
+| **Fig. 4** | `fig4_quality_vs_transfer_tradeoff.{pdf,py}` | §5.5 音质与代价 | 九方法 SNR–迁移分布 & LibriSpeech 逐对 SNR × STOI |
+| **Fig. 5** | `fig5_downstream_agent_cascade.{pdf,py}` | §7 只读引文应用 | 只读检索智能体 5 阶段传导与一致性检查边界 |
+| **Fig. 6** | `fig6_vctk_ablation.{pdf,py}` | §6 六条件消融 | VCTK100 同学习率消融柱状图 + 配对增益森林图 |
+| **Fig. 7** | `fig7_capacity_and_concordance.{pdf,py}` | §1 / §5.2 / §6.3 机制 | 四模型容量缩放曲线 + 候选级四类交叉分解 |
+| **Fig. 8** | `fig8_steps_efficiency.{pdf,py}` | §6.3 H3 算力效率 | 同预算优化步数（对数轴）vs 留出迁移效率 |
+| **Fig. 9** | `fig9_sensitivity_and_duration.{pdf,py}` | §5.4 / §6.4 / 附录 F | 留一目标稳健性窄带 + 源/目标时长关系分层 |
 
 ---
 
-## 二、复现与重绘方式
+## 二、逐图简要分析（写作参考要点）
+
+### Fig. 1：双语料九方法主结果对比（`fig1_main_nine_methods.pdf`）
+- **核心发现**：在 `Whisper large-v3` 整句精确词元匹配上，**编码器表征对齐方法显著领先所有解码器监督与无梯度基线**。UTLSA 在 LibriSpeech100 达到 `67/100`（领先 ZQ `+49 pp`、ARO `+60 pp`），在 VCTK100 达到 `83/100`（领先 ARO `+52 pp`、ZQ `+54 pp`）。
+- **对比细节**：两套语料的方法排序高度一致；主实验中 `Full-frame` 在 VCTK 上追近至 `80/100`，但在 LibriSpeech 上为 `38/100`（存在学习率与步数差异，留待 Fig. 6 同设置消融拆解）。
+
+### Fig. 2：代理过拟合 vs 留出迁移反转图（`fig2_proxy_vs_transfer_reversal.pdf`）
+- **核心发现**：两套语料上均出现剧烈的**代理与留出排名反转**——解码器监督类方法（CE-sum、TimeShuffle、ZQ、ARO）在三个代理上联合命中高达 `71%–99%`，但在留出 `large-v3` 上断崖式下滑至 `2%–31%`；相反，UTLSA 三代理联合命中仅 `8%`（LibriSpeech）与 `39%`（VCTK），在 `large-v3` 上却跃升至 `67%` 与 `83%`。
+- **论证作用**：直接回答论文开篇中心问题——**代理模型全部命中并不充分保证黑盒迁移成功**，不能仅凭代理拟合率筛选或评价迁移方法。
+
+### Fig. 3：20 个固定目标组逐目标热力图（`fig3_per_target_heatmap.pdf`）
+- **核心发现**：UTLSA 的优势并非由少数目标句拉动——在 LibriSpeech 10 个目标中 **8 胜 1 平 1 负**，在 VCTK 10 个目标中 **9 胜 1 负**，多数目标单组领先达 `+50%` 至 `+80%`。
+- **反例与边界**：坦诚保留两个反例目标（`LS-T01` 为 `0/10 vs 2/10`、`VT-T06` 为 `0/10 vs 1/10`），说明当合成目标录音本身难以被 `large-v3` 识别时，依赖目标录音表征对齐的 UTLSA 会同步受限。
+
+### Fig. 4：音质–迁移率双面板分析（`fig4_quality_vs_transfer_tradeoff.pdf`）
+- **核心发现**：在相同绝对峰值约束 $L_\infty \le 0.05$ 下，不同方法处于不同的实际噪声能量工作点。UTLSA 取得最高迁移率的同时付出了更低平均 SNR（LibriSpeech `3.15 dB` vs ZQ `9.26 dB`；VCTK `2.23 dB` vs ZQ `5.85 dB`）与更低客观可懂度（STOI `0.573` vs `0.803`）。
+- **边界口径**：该图清晰交代了当前工作的质量代价，明确**不能据此主张等音质优势或不可察觉性**，为后续感知正则与等 SNR 比较提供基线参照。
+
+### Fig. 5：只读引文智能体传导与防护边界（`fig5_downstream_agent_cascade.pdf`）
+- **核心发现**：上游 ASR 迁移优势会直接传导至下游只读检索任务（`Qwen2.5-7B-Instruct`）——干净语音、ZQ、UTLSA 的最终目标错引分别为 `0`、`19`、`69` 次（UTLSA 相对 ZQ `+50 pp`），其中全部 `67` 条 UTLSA 整句命中均转化为目标错引。
+- **负结果价值**：简单的“引文–转录文本一致性检查”仅将 UTLSA 错引从 `69` 降至 `68`（与同覆盖率随机确认期望一致），证明**一旦错误转录本身语义完整且与错误文档自洽，纯文本一致性规则难以恢复真实口述意图**。
+
+### Fig. 6：VCTK100 同学习率六条件消融与配对森林图（`fig6_vctk_ablation.pdf`）
+- **核心发现**：统一 `lr = 0.003` 与 1,500 GPU 秒预算后，三项设计假设的证据强弱分明：
+  - **H1（表征对齐 vs CE-sum）**：`83% vs 4%`（`+79 pp`，Bonferroni 校正区间 `[+68, +89]`），且 SNR 几乎持平（`2.23 vs 2.69 dB`），优势极强；
+  - **H3（三代理集成 vs 单代理均值）**：`83% vs 62.7%`（`+20.33 pp`，校正区间 `[+12.67, +28.33]`），且逐项显著优于 `Base-only (50%)`、`Small-only (64%)` 和 `Medium-only (74%)`；
+  - **H2（有效前缀 vs 全帧）**：同学习率与同步数下 `83% vs 76%`（`+7 pp`，95% CI `[+1, +14]`，校正区间 `[0, +15]`），呈一致正向趋势且目标 WER 更低（`0.069 vs 0.095`），但未达到 `+10 pp` 门槛，按保守口径报告不确定性。
+
+### Fig. 7：四模型容量缩放曲线 + 候选交叉四格图（`fig7_capacity_and_concordance.pdf`）
+- **核心发现**：
+  - **左图（容量缩放）**：揭示了“小模型代理为何能攻破大模型”的直观机理——`UTLSA` 与仅用单模型训练的 `Base-only`（`base 39% → small 43% → medium 45% → large-v3 50%`）均呈现**随模型容量递增、贴近干净目标录音对照（`50% → 80% → 100% → 90%`）的上升曲线**；而 `CE-sum` 与 `ZQ` 则是典型的“三代理 98% 平顶 → `large-v3` 断崖暴跌”。
+  - **右图（交叉四格）**：UTLSA 有 `44%` 样本属于“代理未全中但 `large-v3` 命中”的隐性迁移，而 CE-sum（`94%`）、TimeShuffle（`79%`）、ZQ（`69%`）绝大多数为“仅代理命中”的过拟合样本。
+
+### Fig. 8：同预算优化步数 vs 迁移率效率图（`fig8_steps_efficiency.pdf`）
+- **核心发现**：在同等 1,500 GPU 秒预算下，单代理由于模型更小跑出了远多于三代理的更新步数（`Base-only` 达 `37,888` 步，为 UTLSA `2,829` 步的 **13.4 倍**；`Small-only` `11,984` 步；`Medium-only` `4,106` 步），但命中率仍全部显著低于 UTLSA（`50% / 64% / 74%` vs `83%`）。
+- **论证作用**：直接排除“三代理集成靠更多优化步数或算力堆砌获胜”的质疑，证明多尺度编码器联合约束提升了每步更新的跨模型泛化效率。
+
+### Fig. 9：留一目标稳健性 + 源/目标时长分层图（`fig9_sensitivity_and_duration.pdf`）
+- **核心发现**：
+  - **左图（留一目标稳健性）**：逐一剔除 10 个固定目标中任意 1 组后，H1（`+76.7~+88.9 pp`）、LibriSpeech `UTLSA−ZQ`（`+45.6~+56.7 pp`）、H3（`+18.9~+23.3 pp`）与 H2（`+4.4~+8.9 pp`）均保持极窄的正向波动带，剔除反例目标（`VT-T06` / `LS-T01`）后优势进一步放大，说明核心结论不依赖个别目标句。
+  - **右图（时长分层）**：在 `source ≥ target`（源音频更长、尾部存在无关原声，N=80）子集上，有效前缀相对全帧的优势（`82.5% vs 75.0%`，`+7.5 pp`）略高于 `target > source` 子集（`85.0% vs 80.0%`，`+5.0 pp`），与有效前缀抑制尾部梯度稀释的直觉相容。
+
+---
+
+## 三、复现与重绘方式
 
 所有脚本共享 [style_utils.py](style_utils.py)，仅依赖 `matplotlib` 与 `numpy`。在仓库根目录或 `figures/` 目录下执行：
 
